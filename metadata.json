@@ -1,0 +1,145 @@
+{
+  "best_model": "Random Forest (Tuned)",
+  "best_params": {
+    "max_depth": 8,
+    "min_samples_split": 5,
+    "n_estimators": 200
+  },
+  "feature_names": [
+    "age",
+    "income",
+    "loan_amount",
+    "loan_term",
+    "credit_score",
+    "employment_years",
+    "debt_to_income",
+    "num_prev_loans",
+    "num_late_payments",
+    "has_mortgage",
+    "num_dependents",
+    "loan_to_income",
+    "credit_risk_score",
+    "payment_history_risk",
+    "monthly_installment",
+    "income_stability",
+    "education_enc",
+    "loan_purpose_enc",
+    "marital_status_enc"
+  ],
+  "model_metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.8575,
+      "f1": 0.1231,
+      "precision": 0.4444,
+      "recall": 0.0714,
+      "roc_auc": 0.7217,
+      "cv_mean": 0.8588,
+      "cv_std": 0.0091
+    },
+    "Decision Tree": {
+      "accuracy": 0.8125,
+      "f1": 0.1573,
+      "precision": 0.2121,
+      "recall": 0.125,
+      "roc_auc": 0.577,
+      "cv_mean": 0.8156,
+      "cv_std": 0.0091
+    },
+    "Random Forest": {
+      "accuracy": 0.865,
+      "f1": 0.069,
+      "precision": 1.0,
+      "recall": 0.0357,
+      "roc_auc": 0.6908,
+      "cv_mean": 0.8587,
+      "cv_std": 0.0041
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.855,
+      "f1": 0.1212,
+      "precision": 0.4,
+      "recall": 0.0714,
+      "roc_auc": 0.6653,
+      "cv_mean": 0.8425,
+      "cv_std": 0.01
+    },
+    "SVM": {
+      "accuracy": 0.86,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "roc_auc": 0.5849,
+      "cv_mean": 0.8612,
+      "cv_std": 0.0015
+    }
+  },
+  "feature_importance": {
+    "credit_score": 0.1045,
+    "credit_risk_score": 0.0968,
+    "loan_amount": 0.0731,
+    "loan_to_income": 0.0729,
+    "income_stability": 0.0721,
+    "monthly_installment": 0.0692,
+    "debt_to_income": 0.0684,
+    "income": 0.0671,
+    "employment_years": 0.065,
+    "num_late_payments": 0.0603,
+    "payment_history_risk": 0.0582,
+    "age": 0.0508,
+    "num_dependents": 0.027,
+    "num_prev_loans": 0.0266,
+    "loan_term": 0.0223
+  },
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        339,
+        5
+      ],
+      [
+        52,
+        4
+      ]
+    ],
+    "Decision Tree": [
+      [
+        318,
+        26
+      ],
+      [
+        49,
+        7
+      ]
+    ],
+    "Random Forest": [
+      [
+        344,
+        0
+      ],
+      [
+        54,
+        2
+      ]
+    ],
+    "Gradient Boosting": [
+      [
+        338,
+        6
+      ],
+      [
+        52,
+        4
+      ]
+    ],
+    "SVM": [
+      [
+        344,
+        0
+      ],
+      [
+        56,
+        0
+      ]
+    ]
+  }
+}

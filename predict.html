@@ -1,0 +1,274 @@
+{% extends "base.html" %}
+{% block title %}LoanIQ — Predict{% endblock %}
+{% block content %}
+
+<style>
+  .page-header { margin-bottom: 2rem; }
+  .page-header h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+  .page-header p  { color: var(--muted); font-size: 0.9rem; }
+
+  .predict-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 1.5rem;
+    align-items: start;
+  }
+  @media (max-width: 860px) { .predict-layout { grid-template-columns: 1fr; } }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+
+  .form-group { display: flex; flex-direction: column; }
+  .form-section-label {
+    grid-column: 1 / -1;
+    font-size: 0.72rem; font-weight: 700;
+    color: var(--accent); letter-spacing: 2px; text-transform: uppercase;
+    padding: 0.75rem 0 0.25rem;
+    border-top: 1px solid var(--border);
+  }
+  .form-section-label:first-child { border-top: none; padding-top: 0; }
+
+  .checkbox-row {
+    display: flex; align-items: center; gap: 0.75rem;
+    padding: 0.6rem 0;
+  }
+  .checkbox-row input { width: auto; }
+  .checkbox-row label {
+    margin: 0; text-transform: none;
+    font-size: 0.9rem; color: var(--text);
+    font-weight: 400; letter-spacing: 0;
+  }
+
+  /* Result card */
+  .result-card {
+    position: sticky;
+    top: 90px;
+  }
+  .result-verdict {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+  }
+  .result-verdict.safe {
+    background: rgba(0,229,160,0.08);
+    border: 1px solid rgba(0,229,160,0.25);
+  }
+  .result-verdict.danger {
+    background: rgba(255,77,109,0.08);
+    border: 1px solid rgba(255,77,109,0.25);
+  }
+  .result-verdict .icon { font-size: 3rem; margin-bottom: 0.75rem; }
+  .result-verdict .verdict-label {
+    font-family: var(--mono);
+    font-size: 0.8rem; letter-spacing: 2px;
+    color: var(--muted); margin-bottom: 0.5rem;
+  }
+  .result-verdict .verdict-text {
+    font-size: 1.1rem; font-weight: 700;
+    margin-bottom: 1rem;
+  }
+  .result-verdict.safe  .verdict-text { color: var(--green); }
+  .result-verdict.danger .verdict-text { color: var(--red);  }
+
+  .prob-bar-wrap { background: rgba(255,255,255,0.06); border-radius: 8px; height: 10px; overflow: hidden; }
+  .prob-bar { height: 100%; border-radius: 8px; transition: width 1s ease; }
+
+  .metric-rows { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem; }
+  .metric-row  { display: flex; justify-content: space-between; align-items: center; }
+  .metric-row .key { font-size: 0.82rem; color: var(--muted); }
+  .metric-row .val { font-family: var(--mono); font-size: 0.85rem; font-weight: 600; }
+
+  /* Placeholder */
+  .result-placeholder {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    color: var(--muted);
+  }
+  .result-placeholder .ph-icon { font-size: 3rem; margin-bottom: 1rem; opacity: 0.4; }
+
+  .error-box {
+    background: rgba(255,77,109,0.1);
+    border: 1px solid rgba(255,77,109,0.3);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    color: var(--red);
+    font-size: 0.88rem;
+    margin-bottom: 1rem;
+  }
+</style>
+
+<div class="page-header">
+  <h1>Loan Default Predictor</h1>
+  <p>Fill in applicant details to get an AI-powered default risk assessment</p>
+</div>
+
+<div class="predict-layout">
+
+  <!-- FORM -->
+  <div class="card">
+    {% if error %}
+    <div class="error-box">⚠️ {{ error }}</div>
+    {% endif %}
+
+    <form method="POST" action="/predict">
+      <div class="form-grid">
+
+        <div class="form-section-label">Applicant Profile</div>
+
+        <div class="form-group">
+          <label>Age</label>
+          <input type="number" name="age" min="18" max="80"
+                 value="{{ form.age if form else 35 }}" required>
+        </div>
+        <div class="form-group">
+          <label>Annual Income (₹)</label>
+          <input type="number" name="income" min="10000"
+                 value="{{ form.income if form else 600000 }}" required>
+        </div>
+        <div class="form-group">
+          <label>Education</label>
+          <select name="education">
+            {% for opt in ["High School","Bachelor","Master","PhD"] %}
+            <option value="{{ opt }}" {% if form and form.education==opt %}selected{% endif %}>{{ opt }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Marital Status</label>
+          <select name="marital_status">
+            {% for opt in ["Single","Married","Divorced"] %}
+            <option value="{{ opt }}" {% if form and form.marital_status==opt %}selected{% endif %}>{{ opt }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Employment Years</label>
+          <input type="number" name="employment_years" min="0" max="50"
+                 value="{{ form.employment_years if form else 5 }}" required>
+        </div>
+        <div class="form-group">
+          <label>Number of Dependents</label>
+          <input type="number" name="num_dependents" min="0" max="10"
+                 value="{{ form.num_dependents if form else 1 }}" required>
+        </div>
+
+        <div class="form-section-label">Loan Details</div>
+
+        <div class="form-group">
+          <label>Loan Amount (₹)</label>
+          <input type="number" name="loan_amount" min="1000"
+                 value="{{ form.loan_amount if form else 300000 }}" required>
+        </div>
+        <div class="form-group">
+          <label>Loan Term (months)</label>
+          <select name="loan_term">
+            {% for t in [12,24,36,48,60] %}
+            <option value="{{ t }}" {% if form and form.loan_term|string==t|string %}selected{% endif %}>{{ t }} months</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Loan Purpose</label>
+          <select name="loan_purpose">
+            {% for opt in ["Personal","Home","Auto","Business","Education"] %}
+            <option value="{{ opt }}" {% if form and form.loan_purpose==opt %}selected{% endif %}>{{ opt }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Debt-to-Income Ratio (0–1)</label>
+          <input type="number" name="debt_to_income" min="0.01" max="1" step="0.01"
+                 value="{{ form.debt_to_income if form else 0.25 }}" required>
+        </div>
+
+        <div class="form-section-label">Credit History</div>
+
+        <div class="form-group">
+          <label>Credit Score (300–850)</label>
+          <input type="number" name="credit_score" min="300" max="850"
+                 value="{{ form.credit_score if form else 680 }}" required>
+        </div>
+        <div class="form-group">
+          <label>Previous Loans Count</label>
+          <input type="number" name="num_prev_loans" min="0"
+                 value="{{ form.num_prev_loans if form else 2 }}" required>
+        </div>
+        <div class="form-group">
+          <label>Late Payments Count</label>
+          <input type="number" name="num_late_payments" min="0"
+                 value="{{ form.num_late_payments if form else 0 }}" required>
+        </div>
+        <div class="form-group" style="justify-content:flex-end;">
+          <div class="checkbox-row">
+            <input type="checkbox" name="has_mortgage" value="1"
+                   id="mort" {% if form and form.has_mortgage %}checked{% endif %}>
+            <label for="mort">Has Existing Mortgage</label>
+          </div>
+        </div>
+
+        <div style="grid-column:1/-1; padding-top:1rem; border-top:1px solid var(--border);">
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; padding:0.85rem;">
+            ⚡ Analyse Default Risk
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- RESULT PANEL -->
+  <div class="result-card">
+    {% if result %}
+    <div class="result-verdict {{ 'danger' if result.prediction == 1 else 'safe' }}">
+      <div class="icon">{{ '⚠️' if result.prediction == 1 else '✅' }}</div>
+      <div class="verdict-label">PREDICTION RESULT</div>
+      <div class="verdict-text">{{ result.label }}</div>
+      <div style="margin-bottom:0.5rem; font-size:0.82rem; color:var(--muted);">Default Probability</div>
+      <div class="prob-bar-wrap">
+        <div class="prob-bar"
+             style="width:{{ result.probability }}%;
+                    background: {{ '#ff4d6d' if result.prediction==1 else '#00e5a0' }};">
+        </div>
+      </div>
+      <div style="font-family:var(--mono); font-size:1.4rem; font-weight:700; margin-top:0.5rem;">
+        {{ result.probability }}%
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="section-title">Risk Assessment</p>
+      <div class="metric-rows">
+        <div class="metric-row">
+          <span class="key">Risk Tier</span>
+          <span class="badge badge-{{ 'green' if result.risk_color=='green' else ('red' if result.risk_color=='red' else 'orange') }}">
+            {{ result.risk_tier }}
+          </span>
+        </div>
+        <div class="metric-row">
+          <span class="key">Decision</span>
+          <span class="val" style="color: {{ '#00e5a0' if result.prediction==0 else '#ff4d6d' }};">
+            {{ 'APPROVE' if result.prediction==0 else 'DECLINE' }}
+          </span>
+        </div>
+        <div class="metric-row">
+          <span class="key">Confidence</span>
+          <span class="val">{{ result.probability }}%</span>
+        </div>
+      </div>
+    </div>
+
+    {% else %}
+    <div class="card result-placeholder">
+      <div class="ph-icon">🔍</div>
+      <p style="font-weight:600; margin-bottom:0.5rem;">No prediction yet</p>
+      <p class="muted">Fill in the form and click<br>"Analyse Default Risk"</p>
+    </div>
+    {% endif %}
+  </div>
+
+</div>
+{% endblock %}

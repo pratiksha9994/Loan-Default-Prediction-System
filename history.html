@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}LoanIQ — History{% endblock %}
+{% block content %}
+
+<div class="page-header" style="margin-bottom:2rem;">
+  <h1>Prediction History</h1>
+  <p class="muted">All predictions stored in SQLite database</p>
+</div>
+
+<div class="card">
+  {% if preds %}
+  <div style="overflow-x:auto;">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Timestamp</th><th>Age</th><th>Income</th>
+          <th>Loan Amount</th><th>Credit Score</th>
+          <th>Default Risk</th><th>Probability</th><th>Model</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in preds %}
+        <tr>
+          <td class="mono muted">{{ p.id }}</td>
+          <td class="mono" style="font-size:0.8rem; color:var(--muted);">{{ p.timestamp[:16] }}</td>
+          <td>{{ p.age or '—' }}</td>
+          <td>{% if p.income %}₹{{ "{:,}".format(p.income|int) }}{% else %}—{% endif %}</td>
+          <td>{% if p.loan_amount %}₹{{ "{:,}".format(p.loan_amount|int) }}{% else %}—{% endif %}</td>
+          <td>{{ p.credit_score or '—' }}</td>
+          <td>
+            {% if p.prediction == 0 %}
+              <span class="badge badge-green">✓ No Default</span>
+            {% else %}
+              <span class="badge badge-red">✗ Default</span>
+            {% endif %}
+          </td>
+          <td>
+            <div style="display:flex; align-items:center; gap:0.5rem;">
+              <span class="mono" style="font-size:0.85rem;">{{ (p.probability * 100)|round(1) }}%</span>
+            </div>
+          </td>
+          <td class="mono muted" style="font-size:0.78rem;">{{ p.model_used }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div style="text-align:center; padding:4rem; color:var(--muted);">
+    <div style="font-size:3rem; opacity:0.3; margin-bottom:1rem;">📭</div>
+    <p style="font-weight:600;">No predictions yet</p>
+    <p class="muted" style="margin-top:0.5rem;">Run your first prediction from the <a href="/predict" style="color:var(--accent);">Predict</a> page.</p>
+  </div>
+  {% endif %}
+</div>
+
+{% endblock %}

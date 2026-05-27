@@ -1,0 +1,2001 @@
+age,income,loan_amount,loan_term,credit_score,employment_years,debt_to_income,num_prev_loans,num_late_payments,education,loan_purpose,marital_status,has_mortgage,num_dependents,default
+24,,35161.0,48,655,10.0,0.301,5,5,Bachelor,Home,Married,1,2,0
+55,28068.0,85059.0,60,693,,0.115,3,6,Bachelor,Home,Married,0,0,0
+49,71677.0,8351.0,48,447,15.0,0.363,0,1,High School,Personal,Married,0,1,0
+40,79574.0,47407.0,36,496,19.0,0.136,5,1,High School,Education,Single,0,3,0
+40,123724.0,81091.0,36,819,7.0,0.084,5,0,Bachelor,Personal,Single,0,3,0
+58,36773.0,95532.0,24,768,23.0,0.324,1,3,High School,Home,Married,1,4,0
+24,76427.0,28884.0,24,527,19.0,0.41,2,3,Bachelor,Personal,Divorced,1,3,0
+51,39802.0,66825.0,48,432,4.0,0.52,0,0,PhD,Education,Divorced,0,1,0
+29,,23020.0,12,465,28.0,0.481,4,5,High School,Business,Divorced,1,3,0
+25,102196.0,16010.0,12,596,1.0,0.521,4,0,Bachelor,Home,Married,1,4,0
+44,84575.0,38537.0,24,611,19.0,0.468,0,6,Bachelor,Education,Divorced,0,3,1
+63,71080.0,89083.0,48,401,,0.437,4,5,Bachelor,Personal,Married,0,3,0
+53,39912.0,70500.0,48,336,19.0,0.056,2,6,High School,Business,Married,1,2,0
+54,139840.0,51480.0,36,572,23.0,0.394,3,0,High School,Personal,Divorced,0,4,0
+52,104195.0,31867.0,36,738,20.0,0.116,1,6,PhD,Home,Married,1,1,0
+55,61490.0,18455.0,12,383,19.0,0.082,4,4,High School,Personal,Married,0,2,0
+43,73811.0,30722.0,24,524,25.0,0.136,2,6,Bachelor,Education,Married,0,1,0
+26,114403.0,19505.0,12,388,21.0,0.503,5,5,Master,Education,Single,1,0,1
+57,113543.0,22773.0,48,433,24.0,0.459,0,5,High School,Auto,Married,1,3,0
+40,79942.0,70315.0,48,636,12.0,0.572,3,0,Bachelor,Personal,Married,1,0,0
+43,59377.0,17606.0,24,457,6.0,0.588,1,5,High School,Home,Married,0,1,1
+37,105793.0,9500.0,24,445,7.0,0.541,5,3,High School,Home,Single,1,3,1
+29,105570.0,56522.0,24,847,18.0,0.123,3,6,Bachelor,Home,Married,1,1,0
+61,97960.0,32226.0,60,394,15.0,0.533,4,5,PhD,Personal,Married,1,4,0
+55,29470.0,48198.0,36,404,2.0,0.511,0,0,High School,Auto,Married,1,0,0
+49,81461.0,18279.0,48,811,6.0,0.529,4,7,High School,Auto,Married,1,2,0
+38,99809.0,24947.0,36,602,29.0,0.133,0,0,Master,Education,Married,1,0,0
+57,143507.0,46902.0,48,323,21.0,0.114,2,2,High School,Home,Married,1,0,0
+44,,70552.0,36,533,22.0,0.558,1,1,Master,Home,Married,1,3,0
+40,64552.0,44363.0,24,610,5.0,0.146,0,7,Bachelor,Home,Married,1,0,0
+40,92253.0,56463.0,60,439,1.0,0.253,3,1,Bachelor,Personal,Married,1,4,0
+30,43040.0,54578.0,48,601,8.0,,1,6,Master,Auto,Married,1,2,1
+25,31790.0,30541.0,48,656,25.0,0.118,3,1,Bachelor,Business,Single,0,2,0
+45,108152.0,31565.0,60,437,15.0,0.061,4,5,High School,Personal,Married,0,4,0
+60,148203.0,45443.0,24,746,23.0,0.597,1,0,PhD,Home,Married,0,1,0
+23,129980.0,8044.0,12,549,14.0,0.532,4,3,PhD,Business,Married,1,1,0
+58,95876.0,70112.0,36,829,14.0,0.552,1,4,Master,Home,Divorced,0,2,0
+57,25232.0,63366.0,24,348,18.0,0.207,1,5,Bachelor,Home,Single,0,3,0
+33,148436.0,34082.0,36,478,28.0,0.171,3,6,Bachelor,Auto,Married,1,4,0
+48,78452.0,40503.0,24,696,13.0,,3,6,Bachelor,Auto,Single,0,2,0
+28,57656.0,36226.0,24,792,17.0,0.299,3,4,High School,Personal,Married,1,1,1
+54,136023.0,66876.0,24,421,27.0,0.053,1,2,Bachelor,Business,Married,1,4,0
+51,117032.0,77173.0,24,839,11.0,0.479,3,2,Bachelor,Education,Married,0,2,0
+36,117450.0,15323.0,48,406,25.0,0.598,1,7,Bachelor,Personal,Divorced,0,4,0
+23,56107.0,44265.0,36,528,16.0,0.341,1,4,Bachelor,Personal,Married,1,2,0
+63,148935.0,6308.0,36,473,26.0,0.264,5,7,Bachelor,Auto,Single,1,0,0
+40,78872.0,47963.0,12,533,14.0,0.266,0,3,Bachelor,Auto,Divorced,1,4,0
+60,89083.0,28587.0,36,796,18.0,0.103,2,3,Bachelor,Home,Divorced,0,3,0
+50,117624.0,36901.0,12,702,9.0,0.196,2,6,PhD,Home,Married,1,1,0
+55,105799.0,48371.0,24,738,19.0,0.326,1,5,Bachelor,Auto,Single,1,4,0
+54,42397.0,35753.0,36,439,9.0,0.288,4,1,High School,Home,Single,1,0,0
+29,59322.0,42436.0,12,820,18.0,0.35,2,4,High School,Personal,Married,0,4,0
+37,66954.0,77653.0,24,539,23.0,0.517,4,1,Bachelor,Personal,Divorced,1,2,0
+41,143179.0,81978.0,24,658,13.0,,2,6,Bachelor,Home,Married,1,2,0
+42,,5557.0,60,683,12.0,,5,0,Master,Education,Married,0,0,0
+22,67623.0,40894.0,60,664,9.0,0.071,4,6,High School,Auto,Single,1,0,0
+45,115513.0,85454.0,12,630,21.0,0.124,1,7,High School,Home,Married,1,3,0
+27,116006.0,55391.0,48,564,17.0,0.364,5,0,Bachelor,Education,Married,1,2,0
+53,71248.0,24501.0,48,656,15.0,,5,5,Bachelor,Home,Single,1,0,0
+51,72408.0,61383.0,24,797,0.0,0.538,3,0,PhD,Home,Single,0,3,0
+61,136258.0,18768.0,36,514,3.0,0.399,0,2,Master,Personal,Single,1,3,0
+53,93036.0,7073.0,48,580,0.0,0.272,3,2,Bachelor,Auto,Single,0,1,0
+37,39437.0,65080.0,24,399,25.0,0.135,4,4,Master,Auto,Married,1,3,0
+63,113571.0,53937.0,12,495,25.0,0.271,2,7,High School,Business,Married,0,4,0
+39,96643.0,76867.0,24,724,2.0,0.233,0,3,Bachelor,Home,Married,0,2,0
+35,86161.0,37758.0,24,652,1.0,0.529,3,3,Master,Home,Married,1,1,0
+60,114263.0,,24,416,23.0,0.318,4,0,Bachelor,Personal,Divorced,0,4,1
+37,137921.0,45021.0,24,600,15.0,0.174,1,7,PhD,Education,Married,1,4,1
+24,62956.0,75111.0,12,746,,0.209,2,2,High School,Personal,Married,0,2,0
+41,74509.0,14527.0,60,368,18.0,0.125,0,3,High School,Auto,Married,0,2,0
+56,44634.0,14229.0,12,334,7.0,0.555,4,0,Bachelor,Auto,Married,0,4,0
+29,104119.0,79367.0,48,515,5.0,0.078,5,2,Master,Personal,Married,0,0,1
+41,72352.0,84228.0,48,661,11.0,0.057,4,4,Bachelor,Home,Married,1,1,0
+26,64507.0,94528.0,48,472,26.0,0.151,2,7,Master,Personal,Married,0,2,0
+51,110548.0,35839.0,60,751,23.0,0.496,0,2,High School,Auto,Married,1,3,0
+41,,7115.0,12,765,5.0,0.338,2,4,Bachelor,Education,Married,1,3,0
+35,80367.0,98090.0,24,592,16.0,0.394,5,7,Bachelor,Home,Single,0,1,0
+30,77206.0,62130.0,12,508,26.0,0.247,0,2,High School,Education,Married,0,4,0
+45,53609.0,28476.0,36,322,28.0,0.088,1,2,Bachelor,Personal,Married,0,3,0
+50,36354.0,77565.0,48,751,22.0,0.521,5,0,Bachelor,Home,Married,0,2,0
+62,127540.0,90870.0,60,792,3.0,0.156,3,7,Bachelor,Education,Married,0,4,0
+40,31924.0,32056.0,24,543,7.0,,1,0,High School,Business,Single,1,0,0
+28,62234.0,78118.0,24,584,6.0,0.365,0,1,High School,Home,Single,1,3,0
+57,106773.0,79817.0,60,714,4.0,0.096,2,1,PhD,Auto,Married,1,4,0
+48,37068.0,52659.0,48,682,5.0,0.103,3,5,Bachelor,Business,Married,1,3,0
+51,105217.0,65073.0,48,374,9.0,0.49,5,2,Master,Business,Single,1,2,0
+25,115298.0,30604.0,36,669,16.0,0.32,5,5,Bachelor,Auto,Single,0,1,0
+34,106178.0,93270.0,36,808,11.0,0.183,2,4,Master,Personal,Single,0,1,0
+54,59654.0,98394.0,24,712,12.0,0.242,2,0,High School,Personal,Married,1,2,0
+57,22569.0,98195.0,48,564,7.0,0.451,5,2,Bachelor,Auto,Single,0,4,0
+40,135355.0,75026.0,24,587,4.0,0.086,4,0,Bachelor,Home,Married,0,2,0
+56,62451.0,9022.0,60,442,29.0,,1,0,High School,Personal,Married,1,0,0
+58,124650.0,39813.0,12,663,17.0,0.389,4,3,High School,Home,Divorced,0,2,0
+38,45715.0,47269.0,36,432,6.0,0.384,4,2,Bachelor,Home,Married,0,0,0
+60,41113.0,96185.0,24,488,24.0,0.585,1,0,Master,Home,Single,1,4,0
+33,121159.0,56963.0,48,445,24.0,0.256,5,3,Bachelor,Home,Married,0,2,0
+31,142165.0,55936.0,48,484,29.0,0.086,1,3,High School,Home,Married,0,1,0
+51,131881.0,18940.0,60,501,4.0,0.346,3,7,PhD,Personal,Single,0,3,1
+49,,80403.0,48,345,19.0,0.401,2,5,High School,Business,Divorced,0,2,0
+27,52068.0,36947.0,24,694,29.0,0.127,4,3,High School,Auto,Married,1,2,0
+57,138717.0,13727.0,24,542,24.0,0.354,5,3,PhD,Personal,Single,1,2,0
+29,106820.0,98826.0,60,822,6.0,0.159,2,0,Master,Home,Single,1,4,0
+56,42381.0,23056.0,36,399,26.0,0.515,2,3,PhD,Home,Divorced,0,4,0
+21,36817.0,6541.0,12,667,12.0,0.509,4,4,Master,Auto,Divorced,0,1,0
+56,133251.0,12394.0,60,398,14.0,0.286,5,0,Bachelor,Auto,Divorced,1,1,0
+55,55769.0,,48,600,16.0,0.582,5,7,High School,Auto,Single,0,4,1
+55,119566.0,14775.0,12,569,,0.589,4,4,Bachelor,Auto,Married,0,3,0
+50,38025.0,85052.0,48,546,3.0,0.121,4,6,PhD,Personal,Single,1,0,0
+41,56470.0,53682.0,48,660,16.0,0.252,4,2,Master,Home,Married,1,2,0
+52,56857.0,35770.0,48,755,24.0,0.38,5,6,Bachelor,Personal,Married,1,0,0
+33,56543.0,5299.0,60,474,16.0,0.097,0,2,Bachelor,Home,Divorced,1,0,0
+55,107715.0,50580.0,36,767,8.0,0.26,3,7,High School,Home,Married,1,0,0
+45,138870.0,19373.0,36,401,1.0,0.194,0,4,Bachelor,Auto,Married,1,1,0
+41,138342.0,97914.0,48,461,16.0,0.574,3,5,Master,Personal,Single,1,0,0
+43,116401.0,32653.0,12,470,21.0,0.276,2,1,High School,Auto,Married,0,4,1
+46,46327.0,50113.0,12,824,16.0,0.469,1,7,Bachelor,Home,Single,0,2,0
+22,144875.0,6769.0,60,365,29.0,0.263,5,1,PhD,Home,Divorced,0,2,0
+27,90470.0,17437.0,24,517,18.0,0.122,4,0,Bachelor,Auto,Single,1,4,0
+31,90975.0,24711.0,36,533,15.0,0.525,3,3,Bachelor,Personal,Married,1,4,0
+26,111180.0,9913.0,24,740,1.0,0.05,5,6,Bachelor,Home,Single,1,4,0
+40,119982.0,,24,567,16.0,0.081,0,7,High School,Home,Married,0,0,0
+50,143879.0,94814.0,36,831,5.0,0.25,3,6,High School,Auto,Single,1,3,0
+49,95709.0,98608.0,60,707,21.0,0.428,0,4,High School,Personal,Married,0,4,1
+41,,30251.0,36,687,4.0,0.238,1,7,High School,Education,Married,0,0,1
+58,116918.0,79930.0,12,714,27.0,0.086,1,3,High School,Education,Married,1,4,0
+45,53163.0,52886.0,24,388,9.0,0.225,3,3,Bachelor,Business,Divorced,1,4,0
+24,60002.0,9356.0,12,546,13.0,0.185,3,1,High School,Home,Single,1,4,0
+54,101312.0,13616.0,60,622,4.0,0.053,4,6,PhD,Auto,Married,0,1,0
+46,28336.0,57039.0,24,414,6.0,0.344,2,2,High School,Personal,Divorced,0,0,0
+48,61663.0,,24,365,27.0,0.114,5,1,Bachelor,Business,Single,1,3,1
+45,113339.0,5796.0,12,374,8.0,0.208,2,2,Master,Home,Divorced,0,3,0
+45,146896.0,93360.0,36,734,15.0,0.403,0,4,High School,Personal,Divorced,1,3,0
+24,87534.0,74382.0,60,661,29.0,0.449,0,2,Bachelor,Home,Married,0,1,0
+45,71957.0,52729.0,36,454,18.0,0.195,0,2,Master,Business,Married,0,0,0
+55,77248.0,98764.0,48,705,1.0,0.231,2,2,Bachelor,Business,Married,0,4,0
+34,109105.0,97257.0,12,682,10.0,0.186,2,4,High School,Home,Married,1,2,0
+47,90781.0,97525.0,12,749,11.0,0.576,5,5,Bachelor,Home,Married,1,4,0
+22,23019.0,29589.0,48,800,8.0,0.155,0,5,Bachelor,Business,Divorced,0,4,0
+36,90101.0,88684.0,12,785,7.0,0.151,1,1,Bachelor,Business,Single,0,2,1
+40,72007.0,52931.0,36,399,15.0,0.295,5,2,High School,Business,Married,1,1,0
+64,111104.0,73973.0,24,723,11.0,0.154,0,5,High School,Home,Married,1,4,1
+30,133763.0,86655.0,12,516,8.0,0.136,2,1,Master,Auto,Single,0,3,0
+33,145118.0,20516.0,36,521,12.0,0.103,1,0,Bachelor,Business,Married,0,3,0
+38,99329.0,47583.0,60,655,10.0,0.402,3,2,High School,Personal,Married,1,4,0
+64,67133.0,17245.0,12,631,6.0,0.387,5,5,Bachelor,Home,Married,1,1,0
+58,77712.0,31551.0,60,530,13.0,0.408,1,5,Master,Personal,Married,0,1,1
+22,42940.0,44284.0,36,849,28.0,0.475,2,1,High School,Home,Married,0,0,0
+31,141671.0,86270.0,48,396,15.0,0.229,2,5,High School,Business,Divorced,0,1,0
+57,130150.0,86953.0,12,353,17.0,0.555,4,1,Bachelor,Personal,Married,0,2,0
+23,131017.0,,60,315,29.0,0.453,5,5,Bachelor,Home,Married,0,2,1
+58,62656.0,36273.0,12,747,18.0,0.493,0,4,Bachelor,Personal,Single,0,0,0
+33,61888.0,55418.0,60,523,6.0,0.447,2,1,Master,Business,Married,0,4,0
+61,131359.0,91627.0,48,540,11.0,0.247,4,2,High School,Business,Divorced,0,2,0
+33,90791.0,97770.0,24,657,14.0,0.206,0,6,Bachelor,Home,Single,1,2,0
+40,111605.0,26542.0,12,539,14.0,0.282,4,3,Bachelor,Auto,Married,1,4,0
+50,83677.0,22715.0,48,615,4.0,0.103,1,5,Bachelor,Personal,Married,1,2,0
+26,77560.0,72143.0,12,332,,0.298,3,5,Bachelor,Business,Married,0,4,0
+45,102186.0,33633.0,48,385,10.0,0.074,5,0,Master,Auto,Divorced,1,1,0
+43,125687.0,23977.0,48,812,27.0,,3,7,Bachelor,Personal,Married,1,4,0
+55,63434.0,7951.0,24,547,21.0,0.562,5,2,Bachelor,Education,Divorced,1,4,0
+64,125188.0,43305.0,24,392,25.0,0.429,3,6,High School,Personal,Married,0,3,0
+50,51746.0,42224.0,24,503,5.0,0.359,1,3,Bachelor,Auto,Married,0,4,0
+39,72367.0,58490.0,24,484,12.0,0.238,4,4,Bachelor,Personal,Married,1,3,0
+38,138647.0,24017.0,12,450,17.0,0.364,3,2,Bachelor,Auto,Married,0,3,0
+39,144078.0,72864.0,24,461,13.0,0.54,1,6,High School,Personal,Single,0,3,0
+56,140103.0,69603.0,48,701,12.0,0.409,0,0,PhD,Personal,Married,0,4,0
+35,61085.0,48923.0,24,358,10.0,0.381,3,7,Master,Home,Married,1,3,0
+28,129631.0,22225.0,48,470,1.0,0.303,3,1,Master,Education,Married,1,3,0
+35,141691.0,53160.0,60,557,,0.24,4,7,Master,Home,Married,0,0,1
+21,147166.0,69107.0,48,597,27.0,0.434,0,0,High School,Auto,Married,1,4,0
+25,22717.0,40408.0,36,784,2.0,0.59,3,0,Bachelor,Home,Married,1,3,0
+24,116848.0,30030.0,24,807,12.0,0.284,4,0,Bachelor,Business,Single,0,0,0
+54,149576.0,53118.0,60,463,15.0,0.266,5,4,Master,Home,Married,0,1,1
+52,119406.0,38745.0,24,596,23.0,0.285,5,2,High School,Auto,Married,0,1,0
+51,50312.0,,36,312,29.0,,1,4,High School,Education,Single,1,1,0
+41,119136.0,38141.0,36,639,12.0,0.595,1,6,Bachelor,Home,Married,1,4,1
+52,33681.0,33829.0,48,384,,0.439,3,0,High School,Home,Married,1,2,0
+28,82478.0,73091.0,36,340,28.0,,2,4,Bachelor,Business,Married,1,2,0
+60,101409.0,,48,669,24.0,0.254,1,5,High School,Home,Married,0,3,0
+43,79338.0,49318.0,60,397,8.0,0.287,0,3,Bachelor,Home,Single,1,1,0
+62,110978.0,67043.0,24,562,24.0,0.07,0,7,Master,Home,Married,1,4,1
+27,51229.0,,60,355,12.0,0.34,2,5,Bachelor,Business,Married,1,3,0
+42,98808.0,14598.0,12,710,0.0,,4,0,High School,Education,Married,1,1,0
+51,103826.0,85999.0,60,720,22.0,0.413,0,4,High School,Auto,Single,0,3,0
+42,102393.0,10291.0,12,616,25.0,0.159,0,3,High School,Auto,Divorced,0,2,0
+40,57611.0,59335.0,60,759,10.0,0.45,1,1,High School,Home,Single,0,1,0
+28,59699.0,30253.0,24,540,13.0,0.446,5,7,Bachelor,Personal,Single,1,4,0
+37,53515.0,25313.0,60,402,10.0,0.194,5,1,Bachelor,Personal,Married,1,1,0
+31,80031.0,8985.0,12,383,3.0,0.393,2,0,High School,Personal,Married,1,0,0
+34,96174.0,90508.0,36,420,29.0,0.386,0,1,High School,Personal,Married,0,2,0
+51,67129.0,45774.0,60,410,0.0,0.512,0,6,PhD,Auto,Single,0,2,0
+48,73297.0,37551.0,12,477,16.0,,5,4,High School,Personal,Married,0,0,1
+47,57233.0,75416.0,24,417,0.0,0.157,2,6,Bachelor,Personal,Married,1,3,1
+36,48451.0,8703.0,12,625,20.0,0.317,0,3,Bachelor,Home,Divorced,1,1,0
+63,105466.0,58632.0,24,381,27.0,0.074,5,0,High School,Personal,Divorced,1,0,0
+24,126087.0,51987.0,24,641,19.0,0.279,3,3,Master,Personal,Married,1,2,0
+36,57791.0,57576.0,48,483,18.0,0.484,2,1,High School,Personal,Single,1,0,0
+26,131874.0,16774.0,24,677,24.0,0.132,2,4,Bachelor,Home,Single,0,3,0
+35,94227.0,95491.0,12,582,29.0,0.303,1,2,Bachelor,Home,Divorced,0,0,0
+63,41800.0,27654.0,12,797,25.0,0.594,5,7,Master,Business,Married,0,2,0
+37,67579.0,69452.0,60,541,6.0,0.328,4,3,Bachelor,Business,Married,0,0,1
+60,20975.0,,60,462,16.0,0.324,1,2,Master,Business,Divorced,1,1,0
+42,25092.0,37678.0,24,624,24.0,0.357,4,7,Bachelor,Auto,Divorced,0,4,0
+51,63696.0,17421.0,12,662,8.0,0.152,1,4,Bachelor,Education,Married,1,3,0
+41,79080.0,33183.0,12,541,20.0,0.131,2,1,Bachelor,Home,Divorced,1,2,0
+32,123676.0,81659.0,60,607,0.0,0.423,4,3,Bachelor,Auto,Single,1,0,0
+54,,91117.0,48,558,26.0,0.268,0,2,Bachelor,Home,Married,1,1,0
+63,129092.0,94006.0,48,468,18.0,0.209,4,5,High School,Home,Divorced,0,1,1
+32,50487.0,26499.0,24,472,22.0,0.067,1,4,High School,Home,Single,1,2,0
+55,37982.0,62620.0,48,799,24.0,0.515,4,5,Bachelor,Personal,Single,0,1,0
+32,110986.0,19348.0,12,671,6.0,0.068,2,7,High School,Business,Married,1,4,0
+52,120663.0,72484.0,48,352,13.0,0.462,0,5,Bachelor,Personal,Married,1,3,0
+55,98638.0,44507.0,36,829,25.0,0.26,4,2,High School,Auto,Single,0,1,0
+40,35041.0,,24,691,4.0,0.379,1,1,Bachelor,Business,Single,0,0,0
+53,34994.0,70087.0,48,327,24.0,0.186,5,4,Bachelor,Home,Single,1,2,0
+32,70708.0,99316.0,48,700,8.0,,5,3,Bachelor,Personal,Single,1,2,0
+24,78578.0,51421.0,36,624,17.0,0.343,1,2,Bachelor,Home,Divorced,1,3,0
+25,149819.0,37446.0,12,803,15.0,0.433,3,6,High School,Home,Married,0,2,1
+40,57241.0,55041.0,12,569,20.0,0.158,2,7,High School,Education,Married,1,3,1
+60,45036.0,20471.0,60,585,25.0,0.29,3,3,Bachelor,Auto,Single,1,4,0
+26,142967.0,15617.0,24,473,10.0,0.295,3,5,Master,Auto,Married,0,2,0
+41,,54320.0,24,476,5.0,0.169,1,7,Bachelor,Home,Single,1,3,0
+51,23432.0,83413.0,48,639,12.0,0.361,3,0,Bachelor,Auto,Divorced,1,1,0
+29,74964.0,55658.0,24,755,18.0,0.13,1,2,Bachelor,Auto,Divorced,1,4,0
+52,72140.0,79282.0,24,789,,0.33,5,5,Bachelor,Personal,Married,0,2,0
+34,100556.0,21901.0,48,723,22.0,0.112,5,3,Bachelor,Personal,Divorced,0,3,0
+56,,47692.0,36,635,10.0,0.317,0,6,Bachelor,Personal,Single,1,4,0
+46,141277.0,63245.0,48,575,28.0,0.221,4,3,High School,Home,Single,1,1,0
+45,57653.0,,12,486,2.0,0.299,5,0,High School,Business,Married,0,0,0
+28,147506.0,6341.0,36,722,3.0,,0,3,Bachelor,Auto,Married,1,1,0
+41,102245.0,11977.0,36,474,0.0,0.549,4,3,Bachelor,Home,Divorced,0,1,1
+58,29053.0,93128.0,48,447,27.0,0.319,5,6,Master,Education,Single,1,0,0
+21,141998.0,62488.0,12,777,5.0,0.5,1,1,Bachelor,Personal,Married,0,2,0
+54,37939.0,30134.0,12,624,18.0,0.174,3,1,High School,Personal,Single,0,1,0
+42,96517.0,29587.0,48,494,24.0,0.244,4,1,Master,Education,Single,1,0,0
+52,,8758.0,48,775,,0.091,2,4,High School,Education,Married,0,0,0
+50,52426.0,94753.0,60,829,28.0,0.281,1,7,Master,Auto,Divorced,1,1,0
+40,55182.0,15283.0,24,474,1.0,0.418,2,4,High School,Personal,Married,1,1,0
+34,81903.0,77148.0,60,586,12.0,0.511,2,6,Bachelor,Education,Married,0,4,1
+48,135030.0,27823.0,24,565,15.0,0.361,4,6,Bachelor,Business,Single,1,3,0
+27,49068.0,36884.0,48,685,20.0,0.402,2,4,High School,Auto,Single,1,3,0
+46,106248.0,31021.0,12,823,18.0,0.147,2,4,High School,Personal,Single,1,3,0
+25,78836.0,83329.0,60,601,16.0,0.07,5,1,High School,Home,Married,1,4,0
+49,34539.0,8116.0,24,739,9.0,0.485,3,7,Bachelor,Business,Single,0,1,0
+48,112413.0,38467.0,60,627,3.0,0.142,5,6,Bachelor,Business,Single,0,0,0
+24,128228.0,31538.0,24,787,12.0,0.1,4,6,Master,Auto,Married,0,2,0
+54,,30930.0,48,522,7.0,0.566,5,7,High School,Home,Married,1,0,0
+39,42926.0,23329.0,36,511,16.0,0.58,1,2,Bachelor,Auto,Married,0,1,0
+55,40244.0,91682.0,12,532,23.0,0.389,5,1,High School,Home,Single,0,3,0
+22,75054.0,40968.0,12,848,16.0,0.258,5,6,PhD,Home,Married,1,2,1
+28,85834.0,44729.0,48,636,17.0,0.508,0,3,Master,Personal,Married,0,3,0
+42,91784.0,41590.0,12,383,1.0,0.163,2,7,PhD,Personal,Single,1,2,1
+29,51675.0,98120.0,24,322,,0.286,2,5,Master,Business,Married,1,2,0
+35,85099.0,37205.0,36,585,13.0,0.246,2,2,Bachelor,Personal,Single,0,1,1
+50,58360.0,37460.0,24,743,3.0,0.552,4,2,Bachelor,Personal,Divorced,0,1,0
+27,,36152.0,12,563,6.0,0.556,4,4,Bachelor,Education,Divorced,0,1,1
+50,123541.0,36061.0,48,608,23.0,,1,3,Master,Auto,Single,1,3,0
+25,104849.0,13524.0,48,739,27.0,,3,2,Bachelor,Personal,Married,0,4,0
+28,20162.0,62406.0,48,583,15.0,0.315,5,1,Bachelor,Home,Married,1,0,1
+46,148965.0,7394.0,60,799,29.0,0.185,2,5,Master,Business,Married,1,2,0
+55,23089.0,26465.0,12,650,5.0,0.537,5,0,Master,Home,Married,0,2,0
+28,149924.0,24200.0,36,702,8.0,0.126,3,0,PhD,Home,Married,1,2,0
+34,24130.0,32691.0,24,729,27.0,0.08,5,0,High School,Home,Single,1,1,0
+61,87139.0,76881.0,60,644,5.0,0.437,5,5,High School,Personal,Single,0,0,0
+64,33776.0,61952.0,36,327,19.0,0.299,0,0,Bachelor,Auto,Married,1,1,0
+46,32375.0,99126.0,12,535,6.0,0.511,4,3,Bachelor,Personal,Married,0,0,1
+40,108841.0,38363.0,48,377,9.0,0.091,1,0,Bachelor,Home,Married,1,0,0
+36,114619.0,93209.0,12,580,14.0,0.491,4,4,High School,Personal,Married,0,1,0
+47,35370.0,9266.0,24,378,10.0,0.071,4,0,Master,Personal,Married,1,3,0
+47,,52900.0,48,580,26.0,0.065,1,0,High School,Personal,Married,1,4,0
+33,,80890.0,36,489,,0.304,0,3,Bachelor,Business,Divorced,1,3,0
+22,61382.0,55523.0,48,311,15.0,0.172,2,5,Master,Personal,Married,1,0,0
+27,58607.0,93664.0,36,368,15.0,0.377,1,0,Bachelor,Home,Divorced,0,1,0
+63,79957.0,34885.0,60,576,1.0,0.064,3,3,Bachelor,Personal,Divorced,1,1,0
+39,43118.0,8166.0,36,343,7.0,0.069,0,6,High School,Auto,Married,0,1,0
+42,,78524.0,12,770,1.0,0.45,0,5,High School,Home,Married,0,4,0
+41,,11460.0,12,717,25.0,0.166,2,6,Bachelor,Education,Married,0,3,0
+55,26684.0,77651.0,48,690,6.0,0.411,4,2,Bachelor,Auto,Single,1,2,0
+23,67935.0,74674.0,12,394,10.0,0.462,1,7,High School,Home,Married,1,2,0
+24,107394.0,85205.0,24,737,25.0,0.083,1,1,PhD,Auto,Married,0,1,0
+33,119201.0,50497.0,12,649,21.0,0.473,0,4,Bachelor,Personal,Married,1,2,0
+42,65933.0,90072.0,24,514,18.0,0.198,1,3,Master,Education,Single,1,3,0
+50,62087.0,21134.0,36,300,1.0,0.264,1,0,Bachelor,Education,Married,0,4,0
+42,122370.0,46263.0,12,590,16.0,0.098,1,7,PhD,Home,Married,1,2,0
+40,108554.0,16574.0,36,737,16.0,0.511,2,5,High School,Auto,Married,1,0,0
+62,128175.0,77853.0,60,318,9.0,0.358,1,1,High School,Personal,Single,1,4,0
+28,137793.0,72855.0,12,328,,0.328,4,0,Master,Home,Married,1,1,0
+46,126760.0,81607.0,12,510,27.0,0.583,2,5,Master,Business,Single,1,0,0
+44,141743.0,77612.0,24,581,7.0,,4,4,Bachelor,Education,Single,0,2,0
+41,74166.0,34303.0,60,560,9.0,0.54,3,0,High School,Home,Married,1,3,0
+56,,11466.0,36,534,9.0,0.446,3,7,Bachelor,Auto,Divorced,0,1,0
+32,61800.0,93278.0,48,440,25.0,0.561,3,5,Master,Auto,Married,0,1,0
+62,50578.0,,12,332,2.0,0.549,5,3,Master,Personal,Married,0,1,0
+35,,13962.0,48,317,26.0,0.595,1,1,Bachelor,Auto,Divorced,1,4,0
+44,112878.0,93071.0,12,354,23.0,0.122,5,2,High School,Auto,Married,0,4,1
+43,124180.0,99455.0,48,679,14.0,0.488,1,3,Bachelor,Business,Divorced,0,4,0
+58,41760.0,47322.0,12,732,17.0,0.492,0,0,Bachelor,Education,Single,0,1,1
+40,83863.0,78158.0,60,539,26.0,,4,2,Bachelor,Personal,Married,1,4,0
+33,48854.0,8448.0,24,342,23.0,0.203,5,1,Bachelor,Personal,Single,0,1,0
+21,136094.0,13860.0,12,528,8.0,0.581,0,0,PhD,Personal,Married,0,4,0
+37,54763.0,31273.0,24,842,1.0,0.162,3,1,High School,Personal,Divorced,0,4,0
+57,38708.0,67341.0,12,437,19.0,0.325,3,2,Bachelor,Home,Married,1,3,0
+21,94082.0,17675.0,12,570,4.0,0.337,1,3,Bachelor,Business,Married,0,4,0
+60,134278.0,8247.0,36,595,2.0,,3,2,Bachelor,Home,Single,0,0,0
+44,139045.0,68533.0,24,481,29.0,0.447,4,5,Master,Auto,Divorced,1,3,0
+27,32492.0,78167.0,24,540,14.0,0.099,3,4,Bachelor,Home,Married,1,0,0
+34,62366.0,75225.0,60,559,19.0,0.431,3,1,Bachelor,Home,Single,1,3,0
+45,39958.0,80926.0,12,560,6.0,0.517,5,7,High School,Business,Divorced,1,1,1
+34,60022.0,81270.0,24,694,3.0,0.242,1,5,Bachelor,Auto,Married,1,4,0
+25,89399.0,62228.0,12,619,1.0,0.44,3,3,High School,Home,Married,1,2,0
+50,56474.0,54344.0,36,329,10.0,0.136,1,0,High School,Education,Single,1,3,0
+50,28777.0,86401.0,24,303,0.0,0.515,5,7,Bachelor,Home,Single,1,1,0
+26,86303.0,38062.0,12,525,12.0,0.574,1,5,Bachelor,Personal,Married,1,0,0
+33,26864.0,,12,799,9.0,,5,3,PhD,Home,Married,1,3,0
+31,49470.0,76436.0,60,320,15.0,0.431,3,1,Bachelor,Auto,Divorced,0,1,0
+50,20067.0,31212.0,12,339,17.0,0.328,1,0,Master,Home,Single,1,3,0
+53,31286.0,97991.0,48,673,9.0,0.342,4,2,Bachelor,Business,Married,1,2,0
+52,76721.0,44346.0,60,548,13.0,0.439,1,1,Bachelor,Home,Married,1,4,0
+62,130592.0,85920.0,36,426,2.0,0.319,1,1,PhD,Home,Married,0,1,0
+54,120701.0,9033.0,24,414,9.0,0.38,2,3,Bachelor,Business,Married,0,2,0
+35,32847.0,67626.0,48,665,29.0,0.177,4,0,Master,Home,Married,1,3,0
+25,24528.0,47580.0,60,588,29.0,0.258,2,2,Bachelor,Home,Married,1,3,0
+48,63951.0,48947.0,12,651,,0.526,3,6,High School,Personal,Divorced,0,0,0
+61,104793.0,30195.0,60,454,28.0,0.11,3,6,Bachelor,Home,Single,1,3,1
+63,117075.0,97263.0,60,589,15.0,0.379,1,0,High School,Home,Married,0,2,0
+31,,42309.0,12,773,3.0,0.151,1,5,High School,Personal,Married,1,4,0
+31,64486.0,85795.0,12,474,26.0,0.516,1,7,High School,Auto,Single,1,3,0
+22,,45384.0,48,517,12.0,0.368,1,4,High School,Personal,Single,1,3,1
+27,23425.0,9586.0,12,390,18.0,0.272,5,3,Bachelor,Personal,Divorced,0,1,0
+45,39092.0,88544.0,48,651,19.0,0.187,2,3,Master,Auto,Single,0,1,0
+45,28471.0,22585.0,12,317,9.0,0.29,2,1,Bachelor,Home,Single,0,3,0
+37,131904.0,30682.0,48,436,22.0,0.577,4,3,Master,Auto,Married,1,0,0
+34,54893.0,86805.0,24,692,15.0,0.33,4,7,Bachelor,Auto,Single,1,2,1
+57,127006.0,89905.0,12,310,10.0,0.308,4,4,High School,Home,Single,1,4,0
+41,91910.0,92091.0,12,843,8.0,0.46,3,3,High School,Personal,Single,1,4,0
+56,90062.0,45467.0,12,522,22.0,0.258,5,0,PhD,Home,Single,0,3,0
+63,79123.0,76912.0,36,519,7.0,0.285,5,7,Bachelor,Personal,Married,0,2,0
+34,126495.0,36141.0,12,595,3.0,0.235,1,1,Master,Home,Married,1,4,0
+29,25648.0,75337.0,60,651,26.0,0.133,0,5,Bachelor,Auto,Single,1,0,0
+62,32058.0,52738.0,48,552,9.0,0.443,2,2,Bachelor,Auto,Married,0,3,0
+48,75040.0,9936.0,24,786,19.0,0.53,5,2,Master,Home,Married,1,0,0
+33,71282.0,44685.0,60,829,21.0,0.548,5,1,PhD,Education,Single,1,3,0
+48,90927.0,49434.0,48,410,25.0,,4,3,High School,Personal,Married,0,1,0
+43,115913.0,29450.0,48,688,18.0,0.298,4,5,PhD,Business,Married,0,3,0
+60,96380.0,40574.0,12,465,,0.206,1,3,Bachelor,Business,Single,1,3,0
+32,53468.0,52754.0,48,847,25.0,0.401,3,0,Master,Home,Married,0,4,0
+64,62547.0,9721.0,36,439,28.0,0.575,1,2,Bachelor,Personal,Single,0,3,0
+62,117802.0,19421.0,60,462,1.0,0.45,3,1,Bachelor,Personal,Divorced,1,4,0
+28,46190.0,77844.0,36,692,22.0,0.322,1,3,Bachelor,Education,Divorced,1,0,0
+28,85543.0,38433.0,48,733,5.0,0.429,0,7,Master,Personal,Divorced,0,1,0
+44,90042.0,62796.0,24,370,26.0,0.475,5,7,High School,Business,Single,0,2,0
+22,,58750.0,12,605,1.0,0.556,5,7,Bachelor,Home,Married,1,0,0
+34,112866.0,57365.0,12,490,7.0,0.47,4,0,Bachelor,Home,Married,0,0,0
+40,80408.0,44273.0,60,636,,0.288,3,3,Bachelor,Auto,Single,1,0,0
+63,60191.0,,48,606,18.0,0.2,1,0,Bachelor,Personal,Divorced,1,3,0
+64,,,24,842,,0.325,3,3,Bachelor,Home,Married,0,2,0
+27,73506.0,96679.0,48,813,0.0,0.23,4,4,Bachelor,Education,Single,1,3,0
+60,,29388.0,12,659,15.0,0.569,3,6,Bachelor,Personal,Divorced,0,4,1
+25,101302.0,68600.0,12,673,29.0,0.329,1,2,Bachelor,Education,Single,1,0,0
+53,47089.0,97128.0,36,794,15.0,0.31,2,0,Bachelor,Education,Married,1,4,0
+58,104328.0,5720.0,48,400,13.0,0.242,5,3,Master,Personal,Single,0,1,0
+60,117693.0,79548.0,60,699,19.0,0.402,1,3,Bachelor,Home,Single,0,2,0
+30,145039.0,52197.0,48,724,16.0,0.336,5,4,High School,Personal,Divorced,1,4,0
+60,35458.0,96921.0,24,370,11.0,0.121,4,0,Bachelor,Auto,Married,1,1,0
+26,118765.0,59935.0,60,784,17.0,0.528,5,4,High School,Education,Single,0,4,0
+43,31177.0,84622.0,36,684,0.0,0.247,3,3,High School,Business,Married,0,2,0
+41,63842.0,20771.0,60,490,7.0,0.288,1,5,Master,Education,Divorced,0,0,0
+34,42917.0,18499.0,12,566,20.0,0.163,0,7,Bachelor,Personal,Divorced,1,4,0
+21,41096.0,93025.0,12,569,10.0,0.354,3,1,Bachelor,Home,Divorced,0,0,1
+54,42795.0,55013.0,12,805,,0.436,2,6,PhD,Personal,Divorced,0,3,0
+35,25711.0,58042.0,60,833,3.0,0.535,0,1,High School,Business,Married,0,2,0
+50,127003.0,21147.0,12,743,25.0,,5,7,High School,Personal,Single,1,0,0
+39,27946.0,26539.0,60,658,9.0,0.585,5,3,High School,Personal,Divorced,1,2,0
+37,71805.0,82731.0,48,357,0.0,0.437,2,5,High School,Personal,Single,1,1,0
+59,110891.0,33816.0,12,803,21.0,0.206,4,6,Bachelor,Personal,Single,1,0,0
+25,148750.0,60495.0,60,373,15.0,0.162,2,4,Master,Personal,Married,1,2,0
+53,130981.0,35070.0,12,391,13.0,0.213,2,3,Bachelor,Personal,Single,0,0,0
+53,37837.0,30027.0,12,338,26.0,0.532,3,6,High School,Business,Married,0,2,0
+37,148406.0,20771.0,36,821,9.0,0.21,2,3,Bachelor,Business,Divorced,0,1,0
+32,104960.0,93311.0,24,571,17.0,0.305,4,5,High School,Home,Married,0,4,0
+21,,94305.0,24,429,22.0,0.438,1,4,Bachelor,Business,Married,1,4,0
+62,78334.0,15942.0,12,344,18.0,0.53,4,3,Bachelor,Home,Married,0,4,0
+62,139324.0,38558.0,48,526,6.0,0.412,5,0,High School,Business,Married,1,4,0
+31,71079.0,58566.0,12,698,,0.464,5,2,Master,Home,Single,0,0,1
+22,,41412.0,24,847,22.0,0.145,0,7,Master,Auto,Single,1,2,0
+26,133760.0,73498.0,36,603,,0.533,0,4,Bachelor,Home,Married,0,1,0
+23,143886.0,29721.0,36,633,4.0,0.202,3,5,Bachelor,Personal,Married,0,0,0
+57,146827.0,10590.0,48,759,20.0,0.121,5,2,Bachelor,Auto,Married,0,1,0
+60,144242.0,37008.0,24,796,3.0,0.587,5,5,High School,Business,Single,1,2,1
+27,133471.0,61796.0,48,453,26.0,0.161,5,3,High School,Business,Single,1,1,0
+53,79083.0,22160.0,48,845,3.0,0.125,0,1,Bachelor,Home,Married,1,0,0
+28,44999.0,82510.0,24,585,29.0,0.394,3,1,PhD,Home,Married,1,2,0
+37,100230.0,6163.0,24,811,20.0,0.225,4,3,Bachelor,Business,Married,1,0,0
+47,48703.0,11415.0,36,364,,0.123,3,4,Bachelor,Personal,Divorced,1,0,0
+52,81510.0,53339.0,36,353,8.0,0.381,4,2,Bachelor,Personal,Married,0,2,0
+59,105289.0,53663.0,12,786,10.0,0.467,1,1,Bachelor,Home,Single,0,0,0
+22,143055.0,33014.0,36,669,22.0,0.486,2,2,High School,Personal,Married,0,4,0
+29,57580.0,29562.0,12,396,22.0,0.136,2,2,Bachelor,Home,Single,1,4,0
+33,52748.0,11632.0,36,792,6.0,0.356,5,5,Master,Personal,Single,1,4,0
+34,115514.0,67977.0,60,356,16.0,0.498,1,3,Master,Auto,Married,1,0,0
+64,20839.0,41007.0,36,675,29.0,0.139,1,3,Master,Auto,Single,1,2,0
+55,93634.0,16274.0,48,412,7.0,0.164,0,1,High School,Business,Single,0,4,0
+35,116969.0,42984.0,24,338,,0.051,0,4,Bachelor,Auto,Divorced,1,2,1
+63,91618.0,94019.0,60,743,5.0,0.339,5,7,Bachelor,Home,Married,1,1,0
+42,69914.0,,60,766,25.0,0.157,5,5,High School,Education,Divorced,1,4,0
+43,127711.0,,60,358,5.0,0.448,1,3,High School,Auto,Divorced,0,1,0
+40,68234.0,29580.0,48,351,8.0,0.579,4,2,Master,Home,Single,0,4,0
+27,112369.0,22667.0,48,637,13.0,0.165,3,2,Bachelor,Personal,Married,0,0,0
+62,80338.0,29761.0,36,315,11.0,0.407,5,0,Bachelor,Auto,Married,1,3,0
+21,23455.0,35710.0,60,710,5.0,0.167,1,0,High School,Auto,Married,1,0,0
+28,88967.0,16457.0,60,803,19.0,0.06,5,6,Bachelor,Auto,Single,0,4,0
+31,26429.0,60825.0,36,713,0.0,0.467,2,6,High School,Business,Single,1,1,1
+33,141024.0,36677.0,12,426,29.0,0.289,4,7,High School,Education,Single,1,0,0
+26,98202.0,73215.0,12,404,1.0,0.571,2,5,Bachelor,Education,Married,1,4,1
+21,68364.0,51644.0,24,674,10.0,0.344,4,7,Bachelor,Auto,Single,1,4,0
+50,83204.0,47052.0,12,333,27.0,0.137,2,3,PhD,Education,Married,1,4,0
+63,100493.0,49744.0,24,595,,0.297,5,2,Bachelor,Education,Divorced,1,2,0
+26,53824.0,19847.0,12,546,2.0,0.162,3,1,High School,Personal,Married,1,0,0
+34,57491.0,72723.0,60,709,22.0,0.533,1,1,High School,Auto,Married,0,1,0
+43,74425.0,14894.0,12,411,2.0,0.43,5,5,Bachelor,Personal,Single,0,0,0
+61,53614.0,73545.0,48,719,26.0,0.238,4,0,High School,Home,Divorced,1,0,0
+51,118528.0,99977.0,24,684,,0.34,2,7,High School,Home,Married,1,0,1
+54,33496.0,77579.0,12,431,26.0,0.418,0,6,Bachelor,Home,Married,1,2,0
+46,127459.0,48258.0,48,496,7.0,0.481,5,3,High School,Personal,Divorced,1,3,0
+39,65308.0,34875.0,60,336,4.0,0.094,4,5,Bachelor,Personal,Single,1,2,0
+29,92958.0,87890.0,48,547,28.0,0.062,4,1,Bachelor,Personal,Married,0,1,0
+59,40508.0,29433.0,60,443,22.0,0.113,4,3,High School,Auto,Single,0,3,0
+56,70098.0,50825.0,36,362,,0.267,3,0,Master,Business,Single,0,1,0
+22,118097.0,78232.0,48,607,9.0,,1,0,Bachelor,Education,Married,0,2,0
+52,55190.0,92623.0,12,612,12.0,0.125,1,0,Bachelor,Home,Married,0,4,0
+24,37195.0,92490.0,60,347,17.0,0.276,0,6,High School,Home,Single,1,0,1
+53,87849.0,13337.0,48,402,13.0,0.293,0,5,Bachelor,Business,Married,0,4,0
+57,41123.0,90335.0,24,345,7.0,0.11,4,7,High School,Personal,Married,1,1,1
+26,,15831.0,24,673,11.0,0.554,5,7,Bachelor,Education,Divorced,1,3,0
+40,78559.0,60525.0,48,485,18.0,0.38,0,7,High School,Auto,Single,0,1,0
+26,93332.0,93315.0,12,339,1.0,0.264,3,7,PhD,Home,Married,1,0,1
+45,103118.0,67206.0,60,405,10.0,0.329,0,0,High School,Personal,Single,1,2,0
+61,107964.0,95011.0,24,836,8.0,0.223,2,6,Master,Personal,Married,1,1,0
+24,129757.0,37711.0,12,440,2.0,0.52,4,5,Master,Home,Married,1,2,1
+38,28590.0,34898.0,24,676,3.0,0.366,4,1,Bachelor,Home,Married,0,1,0
+63,,,60,557,14.0,,5,1,Bachelor,Business,Single,0,4,0
+34,20138.0,38740.0,24,399,3.0,0.551,1,7,Bachelor,Auto,Married,1,3,0
+26,21227.0,,36,469,10.0,0.511,5,7,PhD,Home,Single,0,4,0
+42,47596.0,47982.0,60,307,16.0,0.497,4,2,Bachelor,Personal,Single,1,3,0
+43,97758.0,75055.0,12,710,26.0,0.174,2,0,Bachelor,Home,Married,0,3,0
+50,136286.0,44535.0,48,483,2.0,0.134,1,2,High School,Personal,Single,1,0,0
+34,120560.0,34233.0,24,574,13.0,0.43,0,0,Master,Auto,Married,1,2,0
+63,104017.0,23054.0,48,384,3.0,0.308,5,5,High School,Auto,Married,0,4,1
+43,121161.0,57350.0,12,753,12.0,0.426,1,3,High School,Business,Married,0,0,0
+33,42354.0,90345.0,12,420,14.0,0.468,1,0,High School,Home,Married,0,2,0
+63,129178.0,86601.0,48,611,23.0,0.212,2,7,Bachelor,Home,Married,1,0,0
+61,135734.0,29064.0,60,780,13.0,,0,6,Master,Business,Divorced,1,3,0
+42,32357.0,50375.0,60,692,,0.32,4,7,Master,Auto,Single,0,4,0
+22,81094.0,72000.0,48,631,4.0,0.2,4,7,High School,Auto,Married,1,0,1
+47,127904.0,63180.0,36,788,1.0,,0,0,Bachelor,Home,Married,0,4,0
+45,81891.0,11379.0,12,397,0.0,0.461,0,6,Master,Business,Single,1,1,0
+27,129261.0,61150.0,24,829,10.0,0.31,0,6,Bachelor,Personal,Single,1,4,1
+48,141620.0,8681.0,48,606,5.0,0.448,5,6,High School,Home,Single,1,0,0
+57,81706.0,16067.0,24,525,2.0,0.331,2,2,Bachelor,Business,Married,1,0,0
+25,27733.0,67104.0,36,440,7.0,0.442,3,3,Bachelor,Personal,Married,0,3,0
+52,64206.0,14741.0,12,709,29.0,0.174,0,7,PhD,Business,Married,0,3,0
+27,47973.0,37206.0,36,836,24.0,0.456,1,0,Bachelor,Home,Married,1,0,0
+53,81634.0,60900.0,24,679,0.0,0.443,3,5,High School,Personal,Married,0,0,0
+39,96150.0,67268.0,12,318,27.0,0.197,1,6,Bachelor,Personal,Single,0,1,0
+21,80306.0,47344.0,12,557,6.0,,3,6,High School,Business,Married,0,0,1
+63,45413.0,13932.0,36,702,12.0,0.52,5,4,Master,Business,Married,1,3,0
+28,59151.0,80914.0,24,518,9.0,0.187,1,6,Bachelor,Home,Single,1,3,0
+47,108338.0,95235.0,12,725,12.0,0.455,3,7,High School,Personal,Single,1,3,0
+28,23507.0,89428.0,36,689,22.0,0.575,5,6,Bachelor,Personal,Single,0,2,1
+62,47831.0,76108.0,12,336,21.0,0.526,5,0,High School,Personal,Divorced,0,3,0
+53,136004.0,43210.0,12,606,17.0,0.271,0,1,High School,Auto,Single,0,2,0
+56,32890.0,88245.0,12,394,18.0,0.384,0,2,Bachelor,Personal,Single,1,3,0
+40,73916.0,51376.0,36,567,21.0,0.595,5,2,Master,Personal,Single,0,2,1
+41,46908.0,17964.0,60,511,5.0,0.363,5,2,Master,Personal,Single,1,3,0
+48,33604.0,85802.0,24,743,11.0,0.113,1,1,Bachelor,Auto,Married,1,3,0
+55,74955.0,35415.0,24,777,3.0,0.075,3,5,High School,Auto,Married,1,3,1
+58,87787.0,94176.0,24,553,21.0,0.485,3,0,Bachelor,Auto,Married,1,4,1
+21,42897.0,39992.0,24,595,13.0,0.283,4,6,Bachelor,Auto,Married,1,1,0
+50,30113.0,87592.0,48,644,19.0,0.186,4,5,High School,Education,Single,1,4,0
+25,37509.0,56031.0,24,660,16.0,0.241,2,7,Master,Home,Married,0,0,0
+33,104700.0,49402.0,48,649,8.0,0.467,5,0,PhD,Business,Married,1,2,0
+57,131836.0,33202.0,60,730,4.0,,0,2,High School,Auto,Married,1,2,0
+32,43437.0,84391.0,60,840,29.0,0.528,0,7,Master,Personal,Divorced,1,4,0
+56,61651.0,10759.0,36,755,8.0,,5,3,Bachelor,Business,Single,0,0,0
+41,64696.0,49542.0,48,374,3.0,,1,4,High School,Auto,Married,1,1,0
+31,66898.0,40043.0,60,561,9.0,0.539,5,0,Bachelor,Auto,Married,1,2,0
+35,51759.0,56622.0,48,553,27.0,0.19,1,6,High School,Personal,Single,1,4,0
+44,27185.0,29182.0,24,579,7.0,,2,2,High School,Home,Married,1,2,0
+54,88270.0,68136.0,12,590,29.0,0.061,0,7,PhD,Business,Single,1,3,0
+47,66458.0,41662.0,12,694,13.0,0.595,5,2,Bachelor,Personal,Single,0,0,0
+62,64493.0,22872.0,60,531,25.0,0.194,2,1,High School,Personal,Married,1,4,0
+59,54424.0,23711.0,36,444,19.0,0.416,1,4,Bachelor,Home,Married,0,3,1
+54,140814.0,71168.0,24,551,1.0,0.517,2,3,PhD,Home,Divorced,1,0,0
+47,99363.0,29880.0,24,769,15.0,0.138,0,3,Bachelor,Business,Divorced,1,3,0
+33,74429.0,34189.0,24,471,12.0,,4,7,Master,Auto,Single,0,0,0
+39,46700.0,64560.0,60,311,6.0,,0,2,Master,Education,Married,0,2,1
+26,124146.0,36329.0,48,836,16.0,0.293,2,3,Bachelor,Home,Divorced,1,3,0
+37,135487.0,41874.0,60,407,3.0,0.31,2,4,Bachelor,Home,Single,1,4,0
+61,24201.0,28225.0,24,631,20.0,0.256,0,1,Bachelor,Personal,Married,1,0,0
+39,140856.0,37811.0,36,740,24.0,0.373,0,6,Master,Personal,Divorced,0,1,0
+26,110924.0,70814.0,12,450,2.0,0.553,3,1,Bachelor,Auto,Single,1,3,0
+49,32978.0,55721.0,60,487,14.0,0.23,2,1,High School,Personal,Divorced,0,1,0
+63,117910.0,99765.0,36,454,,0.369,0,0,High School,Personal,Married,0,3,0
+59,33962.0,78326.0,36,382,1.0,0.533,0,2,Bachelor,Business,Divorced,1,0,0
+33,26612.0,6599.0,36,384,11.0,0.475,4,4,Master,Auto,Married,0,0,0
+40,34992.0,40992.0,24,402,7.0,0.072,4,5,Master,Personal,Married,1,2,0
+44,79778.0,32535.0,60,551,1.0,0.569,3,7,Bachelor,Auto,Married,0,3,1
+31,100544.0,60814.0,36,591,24.0,0.076,5,6,High School,Home,Single,0,1,0
+32,72952.0,30237.0,48,308,13.0,0.374,0,2,High School,Business,Married,1,4,0
+31,35855.0,96789.0,12,765,22.0,0.366,4,6,Master,Auto,Divorced,0,4,1
+64,45891.0,33440.0,24,671,17.0,0.483,4,1,Bachelor,Personal,Divorced,0,0,0
+53,130809.0,54588.0,60,338,26.0,0.132,1,1,Master,Personal,Divorced,0,1,0
+57,145141.0,16676.0,12,763,29.0,0.149,3,2,High School,Home,Married,0,2,0
+56,118055.0,91430.0,12,316,18.0,0.464,4,4,Bachelor,Auto,Married,1,2,1
+63,33443.0,91625.0,60,608,10.0,0.132,3,1,Master,Home,Married,0,1,0
+25,126575.0,80398.0,24,555,,0.308,1,7,High School,Auto,Married,1,2,1
+59,,38404.0,24,576,24.0,0.452,3,2,High School,Home,Married,1,4,0
+23,88387.0,10578.0,36,825,,0.408,4,3,Bachelor,Home,Single,1,1,0
+41,38621.0,72541.0,12,809,15.0,0.166,0,4,Bachelor,Personal,Single,1,1,0
+47,149568.0,45764.0,12,453,5.0,0.217,3,3,PhD,Personal,Married,1,3,0
+36,77538.0,99085.0,12,618,29.0,0.583,3,3,Master,Home,Single,1,2,0
+27,25742.0,71340.0,12,827,19.0,0.297,2,7,Bachelor,Auto,Single,0,3,1
+29,,56170.0,12,700,9.0,0.074,0,3,High School,Education,Single,1,3,0
+57,72164.0,98737.0,48,788,17.0,0.171,0,0,Bachelor,Personal,Married,0,3,0
+35,28102.0,81044.0,24,539,12.0,,4,5,Master,Auto,Divorced,1,3,0
+34,62111.0,48545.0,12,455,4.0,0.6,4,5,Bachelor,Personal,Married,1,3,0
+61,80892.0,6791.0,12,580,26.0,0.216,2,1,PhD,Auto,Divorced,0,2,0
+27,143323.0,13814.0,36,749,26.0,0.065,5,6,Bachelor,Personal,Divorced,0,2,0
+61,31228.0,47153.0,60,810,25.0,0.332,5,3,High School,Auto,Single,0,1,0
+61,94991.0,58390.0,24,677,11.0,0.096,3,1,Bachelor,Personal,Single,0,2,0
+47,139048.0,7864.0,12,688,7.0,0.201,3,1,Bachelor,Personal,Single,1,3,0
+28,124804.0,17023.0,24,581,1.0,0.596,5,5,High School,Auto,Single,0,3,1
+27,140242.0,71908.0,36,475,21.0,,3,1,Bachelor,Home,Married,1,3,0
+33,42144.0,76394.0,12,532,9.0,0.078,5,3,Bachelor,Home,Single,1,1,0
+46,124174.0,7832.0,60,573,26.0,0.297,5,5,High School,Home,Divorced,0,3,0
+27,147222.0,53229.0,48,748,26.0,0.144,1,6,Bachelor,Education,Married,0,2,0
+41,62384.0,12692.0,24,605,,0.118,3,3,Bachelor,Home,Married,0,1,1
+26,84823.0,73725.0,60,736,,0.373,4,7,Master,Home,Divorced,1,0,0
+44,89009.0,84236.0,24,315,4.0,0.328,4,2,Bachelor,Business,Divorced,0,1,1
+21,84177.0,,12,716,14.0,0.459,2,6,PhD,Auto,Married,0,3,0
+52,,61826.0,60,578,14.0,0.541,5,2,Master,Home,Married,1,1,0
+23,146215.0,64750.0,60,849,28.0,0.186,2,0,Bachelor,Auto,Divorced,1,0,0
+29,144344.0,,24,559,19.0,0.558,2,5,High School,Personal,Married,0,1,0
+28,69495.0,63181.0,36,563,26.0,0.335,0,6,Master,Home,Divorced,1,4,0
+57,124687.0,47396.0,12,370,17.0,0.192,1,7,High School,Home,Single,1,0,0
+23,71678.0,,48,743,24.0,0.515,5,7,Master,Business,Married,1,0,0
+39,123325.0,61129.0,48,685,25.0,0.07,4,0,Bachelor,Business,Married,0,2,0
+47,96017.0,85033.0,48,774,25.0,0.358,4,4,Bachelor,Personal,Single,1,1,0
+43,81122.0,54846.0,36,351,12.0,0.447,5,5,Bachelor,Personal,Single,0,4,0
+50,36646.0,87560.0,48,416,11.0,0.204,1,4,Bachelor,Home,Single,1,1,0
+56,105096.0,9262.0,36,782,29.0,,3,0,Master,Home,Single,0,2,0
+38,61741.0,8460.0,60,323,22.0,0.182,2,0,High School,Home,Single,1,1,0
+57,48191.0,14408.0,12,579,27.0,0.512,5,5,Master,Auto,Married,1,1,0
+34,45117.0,57838.0,36,522,17.0,0.093,2,6,High School,Home,Married,1,1,0
+64,147644.0,72352.0,36,816,27.0,0.138,5,1,Master,Education,Married,1,1,0
+43,33426.0,25545.0,36,771,21.0,0.26,4,0,Master,Home,Married,0,3,0
+53,,19796.0,12,793,22.0,0.52,4,3,Bachelor,Personal,Single,0,3,0
+59,132598.0,86732.0,24,459,5.0,0.13,5,2,High School,Home,Married,1,0,0
+55,24036.0,76301.0,60,623,17.0,0.531,4,7,Master,Auto,Single,0,2,0
+58,,66597.0,12,685,21.0,0.176,1,7,Master,Home,Single,0,1,0
+44,95062.0,51394.0,48,832,22.0,0.299,3,4,Bachelor,Home,Married,1,4,0
+22,66627.0,44921.0,48,304,28.0,0.244,2,7,Bachelor,Home,Divorced,0,0,0
+42,,6950.0,36,837,9.0,0.115,0,1,Master,Auto,Divorced,0,2,0
+28,73127.0,22869.0,12,495,9.0,0.569,3,7,High School,Education,Married,1,1,0
+60,77159.0,90214.0,12,370,29.0,0.291,2,3,Bachelor,Home,Married,1,1,0
+31,76097.0,37207.0,24,638,,0.43,2,3,Bachelor,Personal,Married,1,4,1
+31,124087.0,71931.0,12,729,,,0,0,High School,Home,Married,0,2,0
+31,102309.0,71858.0,12,371,11.0,0.326,3,1,Master,Home,Single,1,1,1
+49,69276.0,34395.0,12,322,28.0,0.389,3,1,Bachelor,Education,Single,1,4,0
+46,140480.0,24414.0,12,793,5.0,0.544,0,3,PhD,Home,Divorced,0,3,0
+62,124267.0,70708.0,60,813,23.0,0.435,3,1,Bachelor,Auto,Divorced,1,0,0
+39,141261.0,13890.0,48,385,3.0,0.343,1,0,Bachelor,Education,Single,1,2,0
+33,114965.0,52008.0,12,797,5.0,0.405,0,4,Bachelor,Auto,Single,1,2,0
+23,70893.0,89362.0,48,800,23.0,0.384,2,6,Bachelor,Personal,Single,0,2,0
+21,120482.0,72576.0,12,848,,0.288,2,0,Master,Auto,Married,1,1,0
+37,62804.0,77599.0,36,419,16.0,0.394,5,4,Bachelor,Home,Single,0,4,1
+61,55220.0,12910.0,12,618,25.0,0.294,0,7,Master,Home,Married,0,4,0
+44,78636.0,23980.0,12,846,9.0,0.467,2,3,Bachelor,Education,Single,0,0,0
+60,146009.0,31134.0,12,796,15.0,0.583,4,1,High School,Home,Single,1,4,0
+25,93831.0,32769.0,36,632,18.0,0.578,1,0,High School,Home,Single,0,4,1
+25,69880.0,23437.0,36,408,,0.501,5,7,Master,Personal,Married,1,1,0
+57,80036.0,97346.0,24,346,9.0,0.381,4,3,Bachelor,Personal,Single,1,2,0
+25,57858.0,20670.0,48,442,19.0,0.462,5,0,Bachelor,Auto,Married,0,0,0
+23,105637.0,72277.0,48,335,13.0,0.148,5,6,Bachelor,Business,Married,1,1,1
+38,65555.0,60741.0,48,407,,0.313,0,6,Bachelor,Auto,Married,1,1,0
+61,92071.0,62999.0,36,341,25.0,0.192,2,5,Bachelor,Home,Single,0,4,1
+51,68076.0,25392.0,36,719,11.0,,4,0,Bachelor,Personal,Married,1,0,0
+25,61693.0,34224.0,36,624,20.0,0.582,0,0,PhD,Home,Single,1,1,0
+57,146130.0,62617.0,24,584,28.0,0.525,2,1,High School,Home,Married,1,2,0
+58,64945.0,33416.0,36,745,22.0,0.333,4,1,Bachelor,Business,Married,1,4,0
+56,,70940.0,12,525,29.0,0.19,4,4,High School,Auto,Divorced,1,4,0
+60,69217.0,8754.0,60,521,17.0,0.431,2,3,Master,Business,Divorced,1,4,0
+31,89178.0,,24,413,,0.289,5,6,Bachelor,Business,Married,0,1,0
+64,32303.0,74205.0,48,544,29.0,0.492,4,0,Bachelor,Home,Divorced,0,1,0
+35,59738.0,63592.0,60,395,19.0,0.6,0,5,Master,Auto,Single,1,2,0
+56,41588.0,9101.0,36,624,7.0,0.242,1,7,Bachelor,Auto,Married,0,1,0
+46,85084.0,90408.0,60,848,9.0,0.184,5,1,High School,Education,Single,0,0,0
+55,114004.0,5461.0,36,593,7.0,0.197,0,5,Bachelor,Home,Single,0,4,0
+48,145902.0,95777.0,12,464,25.0,0.101,0,4,High School,Auto,Married,1,0,0
+49,70582.0,74302.0,12,678,2.0,0.267,2,0,Master,Home,Married,1,0,0
+48,132223.0,98873.0,12,751,22.0,0.06,5,2,Bachelor,Auto,Married,0,4,0
+55,47890.0,95143.0,60,559,16.0,,4,6,Master,Education,Divorced,0,3,0
+53,121464.0,34746.0,36,437,2.0,0.199,0,6,Master,Education,Married,0,3,0
+26,93147.0,76867.0,24,692,18.0,0.138,2,2,Master,Personal,Divorced,0,0,0
+57,118562.0,25036.0,36,402,22.0,0.453,5,0,Bachelor,Personal,Divorced,1,1,0
+44,118220.0,49805.0,24,848,21.0,0.108,1,1,High School,Business,Married,0,1,0
+35,89216.0,27810.0,60,474,15.0,0.526,3,6,Bachelor,Auto,Single,1,3,1
+43,53464.0,51174.0,60,492,10.0,0.172,2,4,PhD,Education,Married,0,2,0
+63,88403.0,87872.0,12,699,4.0,0.11,4,3,PhD,Home,Married,0,1,0
+58,127482.0,46432.0,48,306,0.0,0.056,4,0,Master,Business,Divorced,1,3,0
+57,146185.0,,24,411,10.0,0.443,4,6,High School,Auto,Single,0,3,0
+41,140575.0,35841.0,12,369,18.0,0.191,0,3,High School,Personal,Single,0,3,0
+55,43590.0,79719.0,60,515,1.0,0.33,2,4,Master,Personal,Single,0,0,0
+37,97661.0,54562.0,12,604,29.0,0.111,4,6,High School,Auto,Single,1,3,0
+51,33597.0,58217.0,24,398,17.0,0.592,2,4,Bachelor,Personal,Married,0,1,0
+49,106963.0,45959.0,12,489,8.0,0.119,4,7,Bachelor,Business,Single,1,1,0
+31,149003.0,,36,724,28.0,0.277,3,4,Bachelor,Auto,Married,1,4,0
+32,26834.0,61825.0,36,816,5.0,0.518,2,2,Bachelor,Home,Married,1,2,0
+23,105354.0,65143.0,24,307,28.0,0.185,0,7,PhD,Home,Married,1,3,1
+27,142917.0,90321.0,12,645,8.0,0.197,5,5,Master,Education,Single,1,1,0
+40,130133.0,63689.0,12,314,11.0,,4,6,Bachelor,Auto,Married,1,4,1
+42,71023.0,99525.0,60,586,12.0,0.2,5,1,Bachelor,Business,Married,1,1,0
+28,33509.0,83524.0,60,783,29.0,0.052,1,5,Master,Business,Divorced,1,0,0
+39,140107.0,12480.0,60,738,7.0,0.285,1,4,Bachelor,Auto,Married,1,1,0
+47,,42256.0,36,427,29.0,0.057,1,0,Bachelor,Education,Divorced,0,0,0
+31,95267.0,41544.0,36,442,10.0,,0,2,Bachelor,Auto,Single,1,2,0
+35,147256.0,5286.0,48,730,,0.403,1,7,High School,Home,Married,0,0,0
+37,20600.0,22167.0,48,750,19.0,0.371,1,4,High School,Home,Married,1,1,0
+43,100159.0,77407.0,36,454,20.0,,5,6,Master,Home,Married,0,3,0
+37,25010.0,38451.0,24,301,10.0,0.435,1,1,Bachelor,Auto,Married,0,0,0
+53,141640.0,19048.0,36,544,4.0,0.422,3,1,High School,Home,Single,0,2,0
+35,108454.0,32309.0,12,640,11.0,0.083,3,7,High School,Auto,Single,0,3,0
+40,138745.0,31096.0,12,544,16.0,0.534,2,3,PhD,Education,Married,0,2,0
+37,93146.0,21581.0,48,814,1.0,0.369,5,7,Bachelor,Home,Married,0,0,0
+29,30824.0,14613.0,60,747,2.0,0.486,0,6,Bachelor,Personal,Single,1,0,0
+51,23449.0,77587.0,12,733,27.0,0.195,5,2,High School,Auto,Married,0,4,0
+31,63624.0,83329.0,12,311,1.0,0.117,4,7,PhD,Personal,Married,1,3,1
+34,116649.0,52147.0,12,769,12.0,0.436,1,6,Master,Business,Married,1,1,0
+55,39634.0,63469.0,48,715,22.0,,4,1,Bachelor,Home,Single,0,4,0
+62,130778.0,92328.0,24,518,9.0,0.262,2,0,Bachelor,Home,Divorced,0,0,0
+50,51132.0,85053.0,24,624,,0.063,5,1,Bachelor,Auto,Married,0,0,0
+61,84534.0,8096.0,12,753,2.0,0.5,0,5,Master,Home,Married,0,4,1
+58,46400.0,95530.0,60,798,23.0,0.163,0,1,Master,Home,Married,1,3,0
+42,80548.0,11362.0,36,602,,0.236,3,2,PhD,Home,Married,1,2,0
+54,,7524.0,48,322,25.0,0.396,5,3,Bachelor,Home,Single,1,1,1
+35,20711.0,43310.0,48,640,25.0,0.105,0,1,Bachelor,Business,Divorced,0,4,0
+41,93815.0,75856.0,12,674,10.0,0.09,4,2,Bachelor,Personal,Single,1,3,0
+44,122264.0,12626.0,60,332,1.0,0.064,5,5,Master,Home,Married,0,2,0
+63,141715.0,32833.0,36,749,10.0,0.554,2,7,High School,Personal,Divorced,1,1,1
+58,,29959.0,48,410,4.0,0.221,5,3,High School,Home,Married,1,1,0
+42,134476.0,42751.0,24,789,,0.413,4,5,Bachelor,Personal,Married,0,2,1
+49,134239.0,98672.0,60,603,4.0,0.594,1,4,Bachelor,Business,Single,1,3,1
+29,148489.0,36484.0,60,477,27.0,0.418,5,3,Master,Personal,Married,1,4,1
+56,68497.0,24851.0,36,332,18.0,0.339,4,4,High School,Auto,Married,1,2,0
+45,130615.0,16619.0,12,309,7.0,0.337,0,7,Bachelor,Home,Single,0,1,1
+44,93460.0,23821.0,60,707,27.0,0.257,3,0,High School,Home,Single,1,2,0
+54,27575.0,17648.0,60,507,23.0,,3,4,Bachelor,Personal,Divorced,0,2,0
+48,55144.0,59495.0,36,762,13.0,0.577,4,0,Master,Auto,Single,0,1,0
+24,107366.0,44948.0,36,426,4.0,0.483,4,7,Bachelor,Education,Single,1,0,0
+33,40876.0,52309.0,24,806,10.0,0.283,2,4,Bachelor,Personal,Single,0,1,0
+28,76515.0,84053.0,12,817,17.0,0.233,1,0,High School,Education,Married,0,0,0
+53,120738.0,60141.0,60,355,22.0,0.536,1,4,Bachelor,Home,Married,1,0,0
+22,39468.0,19741.0,36,655,7.0,0.125,0,3,PhD,Auto,Married,0,4,0
+29,84556.0,40789.0,24,816,22.0,0.517,3,0,Master,Auto,Married,1,3,0
+47,47931.0,34695.0,48,477,,0.19,5,7,High School,Personal,Single,1,0,0
+51,89743.0,83542.0,12,337,7.0,0.444,0,3,Bachelor,Home,Married,0,1,0
+43,51292.0,34167.0,12,781,13.0,0.493,4,0,High School,Personal,Single,1,1,0
+58,145504.0,18165.0,24,560,4.0,0.312,3,4,High School,Auto,Married,1,4,0
+61,29971.0,74920.0,36,314,12.0,0.156,1,3,High School,Home,Single,1,2,0
+26,,45697.0,24,762,10.0,0.515,1,5,High School,Business,Single,1,1,0
+62,122943.0,14106.0,12,673,8.0,0.252,1,1,High School,Home,Married,1,3,0
+48,131233.0,70527.0,24,338,23.0,0.226,4,6,Master,Education,Single,1,2,0
+48,130696.0,24998.0,24,442,9.0,0.331,1,3,High School,Personal,Married,0,0,0
+25,44389.0,87482.0,36,310,20.0,0.289,4,3,Master,Auto,Married,0,1,0
+48,141041.0,84083.0,36,825,21.0,0.426,2,6,PhD,Home,Divorced,1,0,0
+52,97255.0,40109.0,60,313,19.0,0.125,0,4,Bachelor,Personal,Single,1,3,0
+46,145080.0,57781.0,60,737,8.0,0.29,0,0,Bachelor,Personal,Married,1,4,0
+24,134159.0,58935.0,24,581,24.0,0.54,2,4,Master,Auto,Married,0,4,0
+44,95349.0,67075.0,60,620,7.0,0.07,2,5,High School,Personal,Single,1,1,0
+62,68680.0,11568.0,36,746,8.0,0.302,4,2,Bachelor,Auto,Married,0,2,0
+52,35247.0,35860.0,12,792,26.0,0.413,2,1,Bachelor,Education,Divorced,0,0,0
+27,33143.0,21180.0,24,370,,,0,0,Master,Home,Married,1,1,0
+63,70662.0,71262.0,48,309,20.0,0.377,1,6,Master,Personal,Divorced,0,0,0
+63,125425.0,11568.0,60,368,1.0,0.503,3,0,Master,Personal,Married,1,3,0
+28,85694.0,54111.0,24,675,18.0,0.172,2,4,Bachelor,Personal,Married,0,4,0
+56,82629.0,74148.0,12,612,26.0,0.244,4,6,Bachelor,Home,Divorced,1,0,0
+38,51778.0,95095.0,12,346,21.0,0.568,5,2,Master,Auto,Single,1,3,0
+47,93371.0,32365.0,12,428,17.0,0.537,2,1,Master,Home,Married,0,2,0
+40,102949.0,5757.0,48,595,25.0,0.357,3,5,Bachelor,Personal,Married,1,2,0
+55,147678.0,73755.0,36,701,8.0,0.312,4,5,PhD,Auto,Divorced,1,3,0
+64,114824.0,5146.0,36,488,11.0,0.298,1,0,Master,Home,Divorced,0,3,0
+55,98937.0,11307.0,48,822,2.0,0.082,3,4,Bachelor,Auto,Single,1,1,0
+61,138309.0,99096.0,60,845,20.0,0.541,1,0,High School,Education,Married,1,3,0
+62,75247.0,86942.0,48,721,21.0,0.5,3,3,High School,Home,Single,0,3,0
+24,141543.0,72216.0,12,549,22.0,0.301,4,2,Master,Home,Married,1,1,0
+32,68097.0,84375.0,36,782,22.0,0.204,0,6,High School,Business,Married,0,3,0
+52,36611.0,12158.0,60,700,3.0,0.239,1,7,Bachelor,Auto,Single,0,3,0
+46,,13448.0,48,585,19.0,0.118,0,5,Bachelor,Business,Married,0,0,0
+23,36739.0,33578.0,24,544,22.0,0.447,0,5,Master,Business,Married,1,0,0
+25,35391.0,7256.0,24,757,6.0,0.356,0,0,Master,Home,Married,1,1,0
+43,134557.0,89389.0,60,606,14.0,0.179,4,0,Master,Home,Divorced,0,0,0
+48,123317.0,10347.0,12,400,27.0,0.393,5,6,Bachelor,Auto,Married,0,2,0
+28,48757.0,56683.0,36,849,12.0,0.589,2,3,High School,Auto,Married,0,2,0
+28,128903.0,86094.0,12,337,22.0,0.117,5,4,Bachelor,Auto,Single,1,3,0
+26,28957.0,74823.0,60,682,15.0,0.302,4,5,High School,Home,Single,0,0,0
+45,56971.0,27296.0,12,660,19.0,0.322,4,2,Bachelor,Business,Single,0,2,0
+21,111793.0,49681.0,12,622,18.0,,4,5,PhD,Personal,Single,0,3,0
+46,59493.0,57085.0,24,328,19.0,,1,5,Bachelor,Personal,Single,1,2,0
+41,114965.0,77952.0,24,570,23.0,0.383,3,1,Bachelor,Home,Married,1,4,0
+41,133663.0,45493.0,36,790,27.0,0.137,3,5,Bachelor,Home,Married,1,1,0
+50,28588.0,32078.0,24,431,8.0,0.135,3,1,Master,Auto,Single,0,2,0
+43,,80574.0,24,680,27.0,0.521,4,2,Bachelor,Personal,Married,1,0,0
+53,142200.0,89215.0,36,772,18.0,0.221,0,6,Bachelor,Auto,Divorced,1,2,0
+54,87659.0,51445.0,36,823,17.0,0.397,4,7,High School,Home,Single,1,0,0
+61,85841.0,7661.0,60,583,9.0,0.395,4,0,Bachelor,Personal,Married,0,4,0
+56,80277.0,52562.0,36,472,12.0,0.512,0,5,High School,Home,Single,0,1,1
+43,76369.0,89482.0,36,684,19.0,0.457,2,4,Bachelor,Home,Married,1,4,0
+42,109716.0,98963.0,48,567,10.0,0.512,5,4,Master,Auto,Married,0,0,0
+31,95366.0,43098.0,12,644,8.0,,0,6,High School,Home,Single,1,1,1
+47,41240.0,19262.0,48,707,24.0,0.297,0,0,Bachelor,Personal,Single,0,0,0
+27,101463.0,59355.0,60,690,12.0,0.266,4,5,High School,Home,Divorced,0,1,0
+61,106882.0,83916.0,24,433,19.0,0.258,1,2,High School,Personal,Single,1,3,1
+58,34768.0,94775.0,12,715,0.0,0.28,4,1,High School,Personal,Married,0,2,0
+26,68975.0,9916.0,24,598,2.0,0.121,5,3,High School,Education,Married,0,3,0
+55,122765.0,32602.0,24,811,25.0,0.283,2,0,PhD,Personal,Single,1,4,0
+26,100432.0,,36,662,4.0,0.264,2,5,PhD,Personal,Married,0,0,0
+52,37728.0,14334.0,60,790,23.0,0.069,2,4,Bachelor,Business,Married,1,2,1
+24,25212.0,89201.0,36,838,27.0,0.201,2,4,Bachelor,Auto,Single,0,2,0
+42,,15656.0,12,846,14.0,0.464,2,0,Master,Home,Divorced,1,2,0
+49,80024.0,68195.0,24,709,26.0,0.368,3,6,Master,Auto,Married,1,0,1
+53,144936.0,92269.0,48,628,12.0,0.493,5,0,Bachelor,Education,Married,0,1,0
+39,87892.0,70095.0,24,364,28.0,0.348,5,2,High School,Personal,Single,1,1,0
+61,141093.0,77504.0,36,512,7.0,0.52,5,3,Bachelor,Personal,Single,1,3,0
+55,47862.0,30015.0,48,561,12.0,0.488,0,5,PhD,Business,Married,1,4,0
+30,78153.0,83609.0,24,729,11.0,0.104,1,3,High School,Business,Married,0,1,0
+50,38151.0,44764.0,48,623,23.0,0.587,4,6,Bachelor,Education,Single,1,2,0
+53,94649.0,,24,541,1.0,0.058,3,7,Bachelor,Home,Married,1,1,0
+35,44501.0,39825.0,12,380,24.0,0.378,2,6,Bachelor,Education,Married,1,0,1
+53,83994.0,,24,693,0.0,0.486,1,0,Bachelor,Home,Single,1,1,0
+60,64738.0,54537.0,36,537,9.0,,0,6,Bachelor,Auto,Married,1,1,1
+56,44144.0,30158.0,12,319,17.0,0.379,1,1,PhD,Business,Married,1,0,0
+54,32585.0,48911.0,60,456,4.0,0.249,2,7,Master,Personal,Married,1,3,1
+48,86566.0,,36,783,14.0,0.083,2,7,High School,Personal,Married,1,1,0
+32,143151.0,36055.0,12,365,29.0,0.055,3,0,Master,Auto,Married,1,1,0
+55,45837.0,71141.0,60,523,24.0,0.102,1,0,Master,Business,Divorced,0,1,0
+37,72649.0,34020.0,60,581,0.0,0.104,1,5,Bachelor,Personal,Married,1,4,0
+44,49198.0,77749.0,12,346,17.0,0.386,5,1,Bachelor,Business,Married,0,3,0
+34,125166.0,28831.0,12,391,17.0,0.339,2,7,Master,Home,Married,1,2,1
+34,73937.0,87163.0,24,817,2.0,0.301,1,4,Bachelor,Home,Divorced,1,4,0
+27,146674.0,39679.0,36,624,19.0,0.431,3,4,High School,Home,Divorced,1,0,0
+63,,8866.0,48,415,15.0,,3,6,Bachelor,Education,Single,0,1,0
+27,30495.0,19244.0,36,393,20.0,0.199,3,1,High School,Personal,Single,1,2,0
+24,95727.0,81594.0,48,534,8.0,0.478,1,4,Bachelor,Auto,Married,0,2,0
+62,104717.0,,12,697,7.0,0.55,4,7,High School,Personal,Divorced,1,3,0
+45,148796.0,25138.0,48,701,22.0,0.291,1,0,Bachelor,Education,Divorced,1,3,0
+40,133283.0,62201.0,60,407,21.0,0.095,5,1,Bachelor,Business,Married,1,2,0
+53,134942.0,59562.0,36,699,4.0,0.489,2,1,Master,Personal,Single,0,4,0
+37,102450.0,17709.0,36,792,6.0,0.537,2,2,Bachelor,Home,Divorced,1,4,0
+26,66775.0,47939.0,24,424,17.0,,2,1,Master,Home,Single,1,2,0
+53,75773.0,70916.0,60,314,24.0,0.184,2,1,Master,Home,Married,1,4,0
+28,37386.0,96876.0,12,827,6.0,0.074,3,6,High School,Business,Married,1,3,0
+45,76039.0,85528.0,24,587,6.0,,2,3,Bachelor,Auto,Married,1,0,0
+62,67377.0,14294.0,12,727,24.0,0.55,0,2,High School,Home,Married,0,0,0
+62,24666.0,27565.0,60,476,20.0,0.423,3,3,Master,Auto,Single,0,0,0
+36,46580.0,46487.0,36,464,27.0,0.224,1,7,Bachelor,Home,Single,1,1,0
+55,89498.0,19307.0,60,423,23.0,0.404,0,3,High School,Personal,Married,1,1,0
+47,68014.0,59215.0,48,419,28.0,0.508,5,3,High School,Personal,Single,0,0,0
+42,149160.0,5818.0,36,559,5.0,0.312,1,7,Bachelor,Home,Married,1,3,0
+27,82208.0,15784.0,36,358,8.0,0.501,3,0,Master,Auto,Single,0,2,0
+37,,9488.0,24,763,7.0,0.266,1,3,Master,Personal,Single,0,3,0
+49,105892.0,33071.0,36,581,1.0,0.242,2,5,High School,Auto,Single,1,2,0
+64,25251.0,77413.0,48,803,23.0,0.371,2,4,Bachelor,Home,Married,1,1,0
+21,46447.0,21840.0,60,576,19.0,0.306,0,6,Bachelor,Auto,Married,1,3,0
+52,111753.0,98782.0,36,466,2.0,0.587,5,7,Bachelor,Personal,Single,0,4,0
+58,,30606.0,60,583,5.0,0.334,1,2,High School,Home,Married,1,1,0
+62,59229.0,9263.0,60,384,,0.262,3,6,Bachelor,Personal,Single,1,1,0
+39,87871.0,,36,753,12.0,0.267,3,1,Master,Home,Married,1,2,0
+26,137388.0,76066.0,36,696,13.0,0.351,2,1,Bachelor,Personal,Single,0,4,0
+32,70532.0,15131.0,12,380,8.0,0.245,3,7,Bachelor,Home,Divorced,1,2,1
+58,25864.0,11826.0,24,620,27.0,0.448,3,0,Bachelor,Business,Single,0,4,0
+59,60424.0,85687.0,60,595,6.0,0.259,0,2,Bachelor,Personal,Married,1,0,0
+49,141663.0,61252.0,12,410,,,4,5,Bachelor,Auto,Married,1,0,0
+26,119031.0,37608.0,24,367,13.0,0.389,0,3,High School,Auto,Married,0,2,0
+26,128871.0,76827.0,48,718,11.0,0.083,2,6,High School,Home,Married,0,1,1
+42,138508.0,85210.0,24,445,24.0,0.41,2,2,PhD,Auto,Single,1,0,0
+46,35275.0,39124.0,60,585,29.0,0.328,2,4,Master,Home,Married,1,1,0
+22,56747.0,58312.0,48,436,0.0,0.299,0,1,Bachelor,Auto,Divorced,0,1,0
+51,27777.0,6038.0,12,659,13.0,,4,1,High School,Business,Divorced,0,4,0
+44,20615.0,34082.0,24,326,3.0,0.467,2,1,High School,Business,Married,1,3,1
+21,128511.0,61542.0,48,497,13.0,0.515,0,5,High School,Home,Married,0,1,0
+25,141803.0,23724.0,60,600,18.0,0.256,0,1,PhD,Auto,Married,1,4,0
+40,40248.0,99168.0,60,541,,0.23,3,5,Master,Personal,Married,1,4,1
+52,113881.0,97258.0,60,636,9.0,0.443,3,2,Bachelor,Home,Divorced,0,1,0
+57,89536.0,29473.0,12,399,,0.37,3,4,PhD,Personal,Married,1,2,0
+39,28999.0,42654.0,48,542,8.0,0.397,4,6,High School,Personal,Married,1,4,0
+33,139046.0,23001.0,12,716,9.0,0.356,4,6,Bachelor,Auto,Married,1,2,0
+63,133261.0,52875.0,12,483,11.0,0.475,5,0,High School,Business,Married,1,1,0
+41,93768.0,16772.0,48,386,20.0,0.155,5,6,Bachelor,Personal,Single,0,4,1
+34,112025.0,42140.0,36,766,2.0,0.356,5,7,PhD,Auto,Married,0,3,1
+40,71640.0,57749.0,48,728,1.0,0.137,4,5,Master,Auto,Married,1,2,0
+21,123069.0,63125.0,60,674,15.0,0.274,2,1,High School,Education,Single,1,4,0
+34,77852.0,61662.0,12,738,,0.415,3,5,High School,Auto,Married,0,3,0
+43,148592.0,26034.0,36,728,7.0,0.321,3,5,Bachelor,Personal,Single,0,1,0
+61,28205.0,80265.0,60,710,6.0,0.259,1,5,High School,Personal,Single,1,2,0
+53,42379.0,70716.0,36,580,18.0,0.537,4,3,Bachelor,Auto,Married,0,0,0
+55,145937.0,76541.0,36,310,11.0,0.475,3,4,Bachelor,Personal,Married,1,0,0
+44,57541.0,49446.0,36,628,22.0,0.339,3,5,High School,Education,Married,1,4,1
+25,60385.0,89791.0,60,450,4.0,0.573,5,3,High School,Education,Single,0,0,1
+38,122865.0,42036.0,12,725,3.0,0.283,4,6,High School,Education,Married,1,4,1
+64,44617.0,81548.0,60,557,16.0,0.483,5,5,PhD,Home,Single,0,1,0
+22,86760.0,24335.0,60,797,11.0,,5,2,Bachelor,Auto,Divorced,1,2,0
+59,57186.0,28490.0,60,627,21.0,,4,4,Bachelor,Auto,Single,1,3,0
+51,45731.0,55040.0,36,602,,0.236,1,6,Bachelor,Personal,Divorced,1,4,1
+33,145368.0,57808.0,36,805,10.0,0.108,1,3,Bachelor,Home,Single,1,1,0
+55,45986.0,75890.0,24,561,4.0,0.326,1,5,High School,Personal,Single,1,4,0
+57,32257.0,33254.0,24,506,,0.156,4,1,High School,Home,Married,1,2,0
+22,107611.0,87901.0,60,504,22.0,0.399,5,3,Bachelor,Education,Married,1,4,0
+25,132749.0,36329.0,36,781,6.0,0.155,5,5,Bachelor,Business,Divorced,0,0,0
+50,36574.0,55747.0,48,715,15.0,0.118,4,7,High School,Home,Married,1,1,1
+64,112019.0,93534.0,12,389,24.0,0.583,4,5,Bachelor,Home,Married,1,3,0
+22,90302.0,,48,570,26.0,0.412,5,5,PhD,Personal,Single,0,3,0
+50,127902.0,69780.0,48,504,8.0,0.565,4,2,High School,Home,Married,1,4,0
+27,36504.0,91319.0,60,655,3.0,0.319,0,5,High School,Personal,Married,1,1,0
+49,146866.0,97586.0,12,328,,0.068,3,2,Bachelor,Auto,Divorced,1,3,0
+48,100484.0,52443.0,36,692,20.0,0.366,2,0,High School,Auto,Married,0,3,0
+24,129480.0,44606.0,36,708,9.0,0.357,3,1,Bachelor,Business,Married,1,4,1
+50,67055.0,23708.0,36,424,17.0,0.058,3,4,Bachelor,Business,Married,1,0,0
+60,142639.0,,12,382,5.0,0.524,1,7,Bachelor,Personal,Single,0,0,0
+58,101427.0,92242.0,36,645,21.0,0.391,1,3,Bachelor,Auto,Married,1,2,0
+22,36501.0,51275.0,24,441,,0.46,0,6,Bachelor,Personal,Divorced,1,0,0
+31,139977.0,,48,817,8.0,0.322,1,6,Master,Home,Married,0,0,0
+31,123452.0,15192.0,24,726,14.0,0.39,4,4,High School,Home,Married,1,2,0
+40,59026.0,42024.0,36,825,10.0,0.192,3,6,Bachelor,Personal,Divorced,0,1,0
+27,90937.0,27486.0,48,594,,0.586,5,3,Bachelor,Personal,Single,1,1,0
+58,70447.0,97787.0,12,816,3.0,0.27,5,3,Bachelor,Home,Divorced,1,1,0
+55,90654.0,55125.0,48,307,28.0,0.139,5,5,High School,Personal,Married,1,3,0
+56,145498.0,18013.0,48,459,13.0,0.081,1,5,Bachelor,Education,Married,1,1,0
+29,136859.0,11400.0,12,301,4.0,0.4,2,4,Bachelor,Home,Single,0,3,1
+21,48020.0,85820.0,12,672,1.0,0.591,0,3,High School,Home,Married,0,0,0
+61,146334.0,93488.0,60,580,,0.543,0,7,Bachelor,Education,Single,1,0,1
+33,76932.0,77485.0,24,458,29.0,0.436,1,0,Master,Auto,Single,0,0,0
+49,111628.0,16765.0,60,467,11.0,0.595,1,0,Bachelor,Home,Married,0,4,0
+61,119349.0,14337.0,36,654,29.0,0.448,0,3,High School,Education,Single,0,1,0
+22,82781.0,23808.0,24,399,14.0,0.237,5,0,Master,Personal,Married,1,0,0
+21,79365.0,76357.0,24,583,22.0,0.381,3,2,High School,Personal,Single,1,1,0
+21,79332.0,77705.0,48,637,23.0,0.094,3,4,Master,Home,Single,0,3,0
+27,132131.0,,12,431,0.0,0.172,3,3,Bachelor,Home,Single,0,1,0
+23,70224.0,14208.0,36,425,,0.28,5,1,High School,Business,Married,0,1,0
+57,56390.0,19555.0,24,494,27.0,0.161,0,2,Master,Personal,Single,0,0,0
+47,67007.0,90526.0,12,625,27.0,0.574,2,4,Bachelor,Auto,Single,0,3,0
+64,45334.0,93230.0,24,439,,0.598,1,7,Bachelor,Auto,Married,1,1,0
+56,70895.0,73941.0,36,508,19.0,0.254,3,6,Bachelor,Education,Married,1,0,0
+63,34830.0,15073.0,48,598,27.0,0.44,3,4,Bachelor,Personal,Married,0,3,0
+31,31667.0,11518.0,12,402,28.0,0.274,4,1,Bachelor,Personal,Single,1,4,0
+33,114100.0,10280.0,60,612,,0.127,3,1,Master,Education,Divorced,1,3,0
+58,30066.0,70725.0,60,375,24.0,,1,3,High School,Auto,Married,0,4,0
+31,93866.0,85366.0,48,378,19.0,0.178,3,1,Bachelor,Personal,Married,0,2,0
+23,121383.0,65004.0,60,430,27.0,,5,5,Bachelor,Personal,Single,1,2,0
+50,114182.0,29899.0,36,457,4.0,0.168,3,2,Bachelor,Business,Single,0,1,0
+56,77989.0,76948.0,60,316,18.0,0.112,3,6,Bachelor,Auto,Married,1,2,0
+63,45172.0,10617.0,48,828,,0.17,1,2,Bachelor,Auto,Single,1,4,0
+61,140988.0,83678.0,36,469,10.0,0.548,0,3,Master,Business,Married,1,3,0
+26,128570.0,89728.0,12,742,0.0,0.097,1,5,Bachelor,Personal,Single,0,0,0
+54,99588.0,73243.0,36,796,13.0,0.229,0,1,High School,Personal,Single,0,2,1
+58,31279.0,88530.0,60,740,24.0,0.341,2,6,Bachelor,Auto,Single,1,1,0
+51,24572.0,60686.0,60,757,19.0,0.245,5,4,High School,Business,Single,1,2,0
+57,60978.0,49494.0,36,355,9.0,0.335,2,5,High School,Home,Married,0,2,1
+57,40478.0,35634.0,24,504,12.0,0.074,3,3,High School,Auto,Single,1,2,0
+40,131846.0,92562.0,48,710,11.0,0.407,5,7,Bachelor,Personal,Married,0,4,0
+22,46756.0,71240.0,12,616,21.0,0.36,4,6,PhD,Personal,Single,1,4,0
+41,56744.0,23096.0,12,303,7.0,0.425,3,1,Bachelor,Education,Married,1,4,0
+29,146845.0,95912.0,36,612,2.0,0.362,4,4,High School,Personal,Divorced,1,3,1
+26,126373.0,10624.0,60,742,15.0,0.291,1,7,Master,Personal,Divorced,1,1,0
+26,48431.0,60814.0,24,755,24.0,0.243,2,2,High School,Business,Married,1,0,0
+51,69860.0,23101.0,36,511,14.0,0.175,2,4,PhD,Home,Married,1,4,0
+43,87048.0,68112.0,24,429,6.0,0.325,4,6,Bachelor,Home,Married,0,4,1
+44,106355.0,44201.0,36,470,1.0,0.064,2,2,High School,Business,Divorced,1,0,0
+53,141703.0,46527.0,12,463,28.0,0.231,5,4,Bachelor,Personal,Married,0,1,0
+45,133246.0,68796.0,36,490,22.0,0.423,1,4,Bachelor,Auto,Single,0,3,1
+48,147035.0,76831.0,36,465,4.0,0.11,1,1,Master,Home,Married,1,0,0
+24,25283.0,41104.0,24,551,2.0,0.085,4,1,High School,Personal,Single,0,0,0
+58,50726.0,99778.0,24,322,3.0,0.409,4,4,Master,Auto,Married,0,4,0
+40,,52354.0,48,451,11.0,,4,1,Master,Home,Single,1,0,0
+27,26385.0,20236.0,12,473,24.0,0.491,1,7,Master,Business,Single,0,1,0
+56,66194.0,5607.0,12,384,4.0,0.566,0,4,Master,Education,Married,1,4,1
+53,39968.0,24228.0,12,782,24.0,0.576,1,5,High School,Business,Married,0,0,0
+23,141279.0,70653.0,60,671,0.0,0.284,2,3,Bachelor,Home,Married,1,3,0
+29,28232.0,56246.0,24,801,22.0,0.195,2,2,Master,Personal,Married,1,2,0
+21,39292.0,37093.0,12,608,8.0,0.385,5,3,Bachelor,Business,Divorced,0,2,0
+32,45366.0,50730.0,60,360,28.0,0.396,5,5,High School,Home,Married,1,4,1
+25,39317.0,84621.0,12,797,14.0,0.392,4,3,High School,Auto,Divorced,0,0,0
+52,93914.0,59299.0,24,551,8.0,0.227,0,2,High School,Business,Married,0,0,0
+43,67365.0,10519.0,12,676,7.0,0.085,0,1,Master,Home,Single,0,0,0
+64,138618.0,,48,509,24.0,0.166,2,4,Bachelor,Personal,Married,0,2,0
+53,53906.0,50794.0,48,571,12.0,0.135,3,5,Bachelor,Auto,Married,0,4,0
+47,89838.0,43406.0,48,569,10.0,0.118,4,4,PhD,Auto,Divorced,1,0,0
+43,105811.0,85797.0,24,456,22.0,0.559,1,2,High School,Home,Single,1,2,0
+23,101378.0,60382.0,24,605,16.0,0.058,0,1,Master,Auto,Single,1,2,0
+24,123529.0,76901.0,60,703,19.0,0.381,1,3,High School,Business,Single,1,0,1
+48,46242.0,60593.0,60,311,13.0,0.571,4,2,High School,Home,Married,0,1,1
+21,85969.0,37801.0,12,372,1.0,0.248,5,1,High School,Personal,Married,0,1,0
+22,124075.0,67446.0,48,763,0.0,0.34,5,7,Bachelor,Auto,Married,0,0,0
+30,132192.0,64035.0,60,613,1.0,0.433,3,2,Bachelor,Business,Single,1,2,0
+59,100312.0,73420.0,36,835,17.0,0.224,0,2,Bachelor,Education,Married,1,4,0
+41,104745.0,22977.0,48,632,15.0,0.313,5,4,High School,Personal,Single,0,2,0
+52,132337.0,65946.0,12,659,22.0,0.499,0,6,High School,Business,Married,0,3,1
+39,101233.0,32119.0,12,794,26.0,0.46,1,3,Bachelor,Business,Married,0,3,1
+28,143349.0,80073.0,12,663,5.0,0.495,5,5,High School,Auto,Single,1,4,0
+37,36587.0,80859.0,12,481,28.0,0.593,3,0,Master,Home,Married,1,4,0
+25,65227.0,,60,590,27.0,0.254,1,4,Master,Personal,Married,1,4,1
+54,,94936.0,48,429,18.0,0.461,3,0,Bachelor,Home,Single,1,4,1
+29,31775.0,56063.0,48,483,15.0,0.382,0,1,Bachelor,Home,Married,0,4,0
+37,81352.0,7388.0,24,674,5.0,0.417,1,4,Bachelor,Home,Married,0,4,0
+64,49370.0,62588.0,60,381,5.0,0.457,5,1,Bachelor,Education,Married,1,3,0
+47,72930.0,78881.0,12,669,0.0,0.462,1,0,PhD,Personal,Single,1,2,0
+41,76919.0,14613.0,60,621,19.0,0.537,5,1,PhD,Education,Single,0,1,0
+44,,14937.0,12,469,12.0,0.242,3,6,Bachelor,Home,Married,0,2,1
+55,142940.0,30949.0,12,324,5.0,0.409,3,4,Bachelor,Business,Single,0,4,0
+32,,85203.0,12,687,4.0,0.204,4,3,Master,Home,Married,0,3,0
+49,69180.0,55102.0,48,753,1.0,0.377,3,7,High School,Auto,Married,0,2,1
+59,62326.0,97761.0,24,701,19.0,0.463,0,3,Bachelor,Auto,Married,0,0,0
+46,120200.0,87933.0,36,531,20.0,0.485,5,7,Bachelor,Education,Married,1,1,1
+40,36074.0,57709.0,36,659,18.0,0.281,2,2,Bachelor,Personal,Married,1,2,0
+27,90261.0,69509.0,48,528,3.0,0.33,3,0,Bachelor,Personal,Single,1,1,0
+31,,36445.0,24,497,1.0,0.234,3,0,High School,Education,Single,1,2,0
+62,43765.0,,12,479,3.0,,3,2,High School,Personal,Married,1,1,0
+44,100138.0,42880.0,24,415,22.0,0.193,2,1,Bachelor,Auto,Married,1,0,0
+34,61695.0,61266.0,24,833,22.0,0.552,5,1,Master,Personal,Married,0,2,0
+39,44127.0,22308.0,48,666,8.0,0.22,1,3,Master,Personal,Married,0,2,0
+46,104914.0,26065.0,48,396,1.0,0.586,3,7,Bachelor,Auto,Married,0,3,1
+44,42645.0,6424.0,12,775,9.0,0.183,3,1,High School,Auto,Single,1,0,0
+51,107470.0,74731.0,48,383,24.0,0.448,3,1,Master,Auto,Single,0,2,0
+32,41072.0,90445.0,12,626,4.0,0.366,0,7,Bachelor,Home,Married,0,4,1
+49,76518.0,83606.0,48,391,23.0,0.433,2,1,Bachelor,Auto,Single,1,1,1
+40,125039.0,41099.0,24,498,13.0,0.404,0,6,Bachelor,Education,Divorced,1,1,0
+62,49723.0,61378.0,24,662,4.0,0.439,3,4,High School,Home,Single,1,0,0
+27,119791.0,,36,849,28.0,0.548,4,7,Master,Home,Married,1,2,0
+27,113847.0,61179.0,24,845,15.0,0.36,3,4,Bachelor,Home,Single,1,4,1
+41,137345.0,,48,792,20.0,0.087,4,4,Bachelor,Business,Married,1,2,0
+43,41953.0,37166.0,60,429,2.0,0.199,2,1,Master,Home,Single,0,2,0
+51,112965.0,74077.0,60,351,11.0,0.44,1,4,Bachelor,Auto,Married,1,3,1
+38,141767.0,47393.0,36,798,18.0,0.322,2,5,Master,Home,Divorced,1,2,0
+61,119192.0,84544.0,36,807,,0.352,1,7,Bachelor,Auto,Married,0,1,0
+41,44427.0,87090.0,36,453,1.0,0.378,4,0,Bachelor,Business,Single,1,3,1
+26,,8404.0,48,310,18.0,0.26,4,1,PhD,Home,Married,1,1,0
+26,33950.0,73715.0,36,656,28.0,0.476,2,0,PhD,Home,Married,1,4,0
+63,96549.0,40146.0,36,341,23.0,0.448,4,6,PhD,Home,Single,1,1,0
+26,84694.0,54376.0,36,322,6.0,0.443,0,0,Master,Home,Married,0,2,0
+62,89040.0,30155.0,24,815,,0.443,0,7,Bachelor,Home,Married,0,1,0
+33,87541.0,39982.0,36,572,20.0,0.54,1,2,High School,Business,Married,0,3,0
+25,24091.0,36386.0,48,361,,0.377,2,2,Bachelor,Home,Married,1,2,0
+34,86065.0,9786.0,36,660,3.0,0.582,1,7,PhD,Personal,Married,1,1,1
+48,141776.0,79363.0,60,503,27.0,0.116,3,5,Bachelor,Personal,Married,1,3,0
+39,76766.0,18585.0,60,594,6.0,0.398,4,4,Master,Home,Single,1,4,0
+55,55998.0,40700.0,36,794,2.0,0.444,2,7,Master,Education,Married,1,0,0
+47,149325.0,23337.0,60,430,13.0,0.312,2,6,PhD,Home,Married,0,2,0
+38,32869.0,20257.0,12,655,15.0,0.209,0,5,PhD,Home,Single,0,3,0
+48,83216.0,40471.0,60,755,17.0,0.353,1,2,Bachelor,Home,Single,1,3,0
+63,,92282.0,24,533,19.0,0.251,4,7,Bachelor,Education,Divorced,1,1,0
+39,82133.0,94693.0,36,833,29.0,0.55,4,5,PhD,Business,Single,0,0,0
+27,139824.0,41261.0,24,546,22.0,0.246,0,7,High School,Personal,Single,1,2,0
+38,74829.0,52989.0,36,552,0.0,0.147,0,7,High School,Auto,Single,1,3,1
+57,146529.0,98641.0,24,786,2.0,0.367,4,4,PhD,Business,Single,0,1,0
+30,28687.0,,48,649,0.0,0.268,1,2,Bachelor,Business,Divorced,1,1,0
+62,115411.0,94747.0,12,777,11.0,0.103,3,7,Bachelor,Home,Married,1,2,0
+46,97084.0,15046.0,60,734,10.0,0.361,4,7,High School,Auto,Married,1,2,0
+47,51270.0,26456.0,60,691,28.0,0.346,4,0,Bachelor,Auto,Married,0,2,0
+34,,37139.0,36,432,10.0,0.145,3,5,PhD,Personal,Married,0,3,0
+61,113558.0,8522.0,36,519,0.0,0.379,2,4,Bachelor,Personal,Married,0,4,0
+22,102889.0,82494.0,48,775,26.0,0.362,4,5,Bachelor,Home,Divorced,1,3,0
+34,99452.0,86264.0,12,638,7.0,0.475,4,7,Bachelor,Personal,Married,1,0,0
+39,26608.0,41417.0,48,454,27.0,0.249,5,2,Master,Home,Married,1,1,0
+42,97724.0,84456.0,24,480,23.0,0.187,3,7,Master,Business,Married,1,0,0
+41,147580.0,78388.0,48,726,26.0,0.573,5,5,Bachelor,Business,Married,0,4,0
+27,22252.0,81133.0,24,398,24.0,0.359,4,0,Bachelor,Personal,Single,1,3,0
+30,80970.0,81256.0,48,361,4.0,0.065,0,4,High School,Personal,Married,0,1,1
+25,84269.0,59480.0,48,720,18.0,0.501,1,1,Bachelor,Auto,Married,0,4,0
+46,136578.0,15527.0,24,458,12.0,0.158,4,7,High School,Home,Married,1,2,0
+36,56769.0,,48,720,18.0,0.482,0,6,Bachelor,Personal,Divorced,1,0,0
+45,81822.0,62822.0,36,593,22.0,0.438,4,7,Bachelor,Business,Married,1,0,0
+46,113234.0,90620.0,24,848,15.0,0.583,2,4,Bachelor,Personal,Single,1,4,0
+51,27843.0,96114.0,36,588,9.0,0.581,1,3,High School,Personal,Married,0,1,0
+45,124141.0,22780.0,60,777,27.0,0.201,3,3,High School,Auto,Divorced,0,2,0
+49,126887.0,43203.0,12,767,19.0,0.472,5,7,High School,Auto,Married,0,4,0
+46,113554.0,23286.0,60,416,26.0,0.224,5,1,Bachelor,Home,Divorced,1,1,0
+49,104263.0,9839.0,60,847,7.0,0.396,2,7,High School,Auto,Married,1,0,0
+48,117189.0,,36,710,25.0,0.379,0,3,High School,Education,Divorced,0,0,0
+34,121628.0,92713.0,48,358,9.0,0.08,5,4,PhD,Personal,Single,1,4,0
+31,137441.0,93515.0,24,303,13.0,0.053,5,5,High School,Auto,Married,1,2,0
+55,75662.0,88948.0,12,449,25.0,0.082,3,0,Master,Personal,Married,1,1,0
+36,79287.0,66633.0,36,308,10.0,0.12,3,1,Bachelor,Home,Divorced,0,0,0
+45,102931.0,54603.0,60,496,7.0,0.192,3,1,Bachelor,Home,Single,0,3,0
+29,45101.0,99190.0,24,847,27.0,0.549,0,6,Bachelor,Home,Single,1,0,1
+39,131309.0,,48,563,28.0,0.335,0,0,High School,Personal,Single,1,0,0
+44,120166.0,66030.0,48,313,9.0,0.488,0,4,Master,Business,Married,0,2,1
+48,102038.0,25115.0,48,571,9.0,,5,0,Master,Home,Divorced,0,3,0
+44,59214.0,75937.0,24,420,6.0,0.454,0,6,Bachelor,Business,Married,1,2,1
+36,65197.0,82847.0,24,770,0.0,0.265,3,7,Master,Home,Single,1,4,0
+63,76546.0,69460.0,36,349,16.0,0.525,2,3,Bachelor,Business,Single,0,1,0
+43,106128.0,52367.0,60,723,7.0,0.458,0,1,Master,Home,Divorced,1,2,0
+56,121144.0,23797.0,60,545,25.0,0.459,5,3,Master,Home,Single,1,1,0
+53,107341.0,8218.0,36,310,5.0,0.546,0,5,High School,Auto,Single,0,1,1
+45,,64594.0,60,670,19.0,0.379,5,5,Master,Business,Single,0,0,1
+60,144876.0,,36,550,15.0,0.341,4,5,PhD,Home,Married,1,3,0
+26,111637.0,78398.0,24,724,18.0,0.54,4,4,Bachelor,Home,Married,1,3,0
+61,68218.0,95297.0,12,639,3.0,0.3,0,5,High School,Auto,Single,0,3,0
+58,97878.0,52249.0,48,732,13.0,0.496,5,1,Master,Auto,Single,1,0,0
+43,75260.0,83769.0,48,553,18.0,0.08,3,1,Bachelor,Home,Divorced,1,0,0
+53,101782.0,73047.0,60,304,10.0,0.051,2,7,Bachelor,Business,Married,1,3,0
+43,125575.0,31333.0,48,371,26.0,0.341,4,4,Master,Home,Married,0,3,0
+32,68013.0,85286.0,12,552,15.0,0.09,2,6,Bachelor,Home,Single,0,0,0
+56,85749.0,10065.0,36,518,10.0,0.587,1,5,Master,Auto,Single,0,3,0
+31,25932.0,61894.0,48,736,0.0,0.053,1,3,Bachelor,Education,Married,1,4,0
+34,115754.0,94333.0,36,526,5.0,0.445,3,4,High School,Home,Married,1,3,1
+43,,67601.0,36,773,14.0,0.184,3,5,PhD,Personal,Married,1,1,0
+57,79762.0,94020.0,60,403,12.0,0.582,1,1,Bachelor,Personal,Divorced,0,1,0
+37,89215.0,10335.0,48,511,26.0,0.26,1,3,Bachelor,Auto,Married,1,3,0
+42,48014.0,55579.0,48,715,23.0,0.065,5,5,Bachelor,Home,Divorced,1,2,0
+22,97735.0,79158.0,36,368,4.0,0.065,3,0,High School,Home,Single,1,3,0
+26,116876.0,66020.0,24,476,17.0,0.354,5,0,Bachelor,Personal,Single,0,4,0
+23,65457.0,,36,713,13.0,0.593,1,1,Bachelor,Business,Divorced,1,2,0
+24,37050.0,48947.0,60,623,3.0,0.589,1,4,PhD,Home,Divorced,0,2,0
+59,70288.0,69847.0,48,727,19.0,,1,1,PhD,Auto,Married,0,2,0
+58,,44877.0,48,583,16.0,0.315,3,3,Master,Personal,Married,1,2,1
+57,68612.0,87851.0,12,772,2.0,0.105,4,1,High School,Personal,Married,0,0,0
+23,101487.0,16347.0,60,782,14.0,0.337,3,2,Bachelor,Personal,Married,0,4,0
+24,34741.0,29141.0,24,836,21.0,0.38,1,0,High School,Home,Single,1,2,0
+33,117145.0,14191.0,60,367,9.0,0.188,5,6,Master,Home,Married,0,1,0
+45,49199.0,71699.0,36,625,10.0,0.387,3,3,Bachelor,Personal,Married,1,2,1
+35,136309.0,27109.0,60,362,3.0,,2,1,PhD,Home,Married,1,1,1
+42,115217.0,35128.0,60,425,6.0,0.051,0,4,Bachelor,Personal,Divorced,1,4,1
+28,55436.0,84480.0,48,465,29.0,0.176,3,7,High School,Home,Married,0,3,0
+53,93219.0,39217.0,60,655,18.0,0.165,3,6,PhD,Personal,Single,1,1,0
+34,34394.0,18854.0,48,537,5.0,0.118,5,7,Bachelor,Personal,Single,1,3,0
+23,32966.0,6992.0,60,775,14.0,0.141,1,3,Master,Personal,Married,0,0,0
+53,144286.0,26536.0,12,464,5.0,,0,2,Master,Auto,Single,1,4,0
+60,124316.0,91895.0,12,639,,0.106,5,2,Bachelor,Education,Divorced,1,2,0
+21,40075.0,57118.0,36,719,4.0,0.456,3,2,Bachelor,Auto,Single,0,3,0
+40,56749.0,99509.0,60,839,18.0,0.538,0,7,Bachelor,Personal,Married,0,3,0
+57,45696.0,25437.0,48,434,17.0,0.56,0,1,Master,Education,Married,1,1,0
+52,71370.0,38390.0,36,703,19.0,0.413,2,6,PhD,Education,Married,1,3,0
+58,57872.0,20504.0,36,346,13.0,0.159,3,7,Bachelor,Home,Married,1,1,0
+39,62648.0,42846.0,48,598,8.0,0.097,1,6,Bachelor,Personal,Single,0,3,0
+37,88820.0,,60,527,7.0,0.178,2,5,High School,Auto,Married,0,0,1
+52,44576.0,81772.0,60,827,6.0,0.579,4,6,Bachelor,Education,Married,1,0,0
+27,134767.0,39968.0,12,725,12.0,0.579,5,0,Master,Business,Divorced,1,4,0
+31,114594.0,78295.0,36,809,13.0,0.26,2,6,Master,Auto,Single,0,3,0
+47,118870.0,64485.0,24,767,20.0,0.229,2,4,Bachelor,Auto,Single,1,0,0
+50,42032.0,32722.0,48,525,1.0,0.331,2,7,Bachelor,Education,Married,0,1,0
+26,112060.0,91659.0,36,703,8.0,0.21,0,0,High School,Personal,Divorced,0,2,0
+43,128711.0,46253.0,60,316,25.0,0.589,0,7,High School,Personal,Married,1,0,1
+37,42773.0,19344.0,36,606,27.0,0.172,5,4,Bachelor,Business,Married,0,2,0
+43,117666.0,96456.0,48,326,27.0,0.253,0,0,Master,Personal,Married,1,1,0
+63,66498.0,91776.0,12,698,9.0,0.286,4,4,Bachelor,Home,Married,0,0,0
+24,122385.0,9706.0,60,831,4.0,0.119,1,0,Bachelor,Home,Divorced,1,1,0
+64,,90736.0,12,674,5.0,,4,0,Bachelor,Personal,Divorced,0,1,0
+40,124287.0,95000.0,24,761,3.0,0.521,5,4,High School,Personal,Married,1,0,0
+54,39165.0,83763.0,60,428,,0.127,4,6,High School,Auto,Married,1,3,0
+39,70580.0,29224.0,60,846,26.0,0.371,4,0,PhD,Home,Divorced,0,1,0
+34,55545.0,64972.0,36,602,24.0,0.274,1,2,High School,Auto,Single,0,0,0
+54,52287.0,56132.0,36,670,,0.144,3,3,Bachelor,Home,Single,1,0,0
+51,,63913.0,12,723,10.0,0.057,3,4,Bachelor,Education,Divorced,0,4,0
+27,,63562.0,60,651,14.0,0.2,2,0,High School,Auto,Married,1,0,0
+52,,65725.0,12,474,25.0,0.084,0,5,High School,Education,Single,1,4,0
+54,111920.0,53830.0,12,636,24.0,0.257,5,3,High School,Home,Married,1,0,0
+38,91531.0,70597.0,36,659,15.0,0.496,1,7,Bachelor,Personal,Married,0,0,0
+61,127805.0,55027.0,12,771,25.0,0.446,5,2,Master,Business,Married,0,2,0
+49,111653.0,6565.0,12,564,10.0,0.571,5,3,Bachelor,Business,Married,0,4,0
+35,39375.0,8351.0,48,575,,0.285,0,0,Bachelor,Personal,Single,0,0,0
+21,,96018.0,48,576,25.0,0.439,4,7,Bachelor,Auto,Married,0,1,0
+50,74965.0,91378.0,24,362,11.0,0.416,3,6,PhD,Auto,Single,1,3,1
+30,82546.0,60632.0,48,349,22.0,0.169,1,2,High School,Personal,Divorced,0,0,0
+54,51232.0,21586.0,48,311,13.0,,4,3,Master,Auto,Single,0,0,0
+44,121687.0,79239.0,24,666,8.0,0.341,0,6,Bachelor,Personal,Married,0,1,1
+41,95605.0,18612.0,48,530,6.0,0.488,1,2,PhD,Personal,Married,0,4,1
+28,117238.0,40841.0,36,776,18.0,0.304,5,1,Bachelor,Business,Married,1,4,0
+52,34171.0,36336.0,60,686,14.0,0.175,4,1,High School,Home,Married,0,3,0
+28,125959.0,6177.0,12,377,11.0,0.596,0,5,Bachelor,Business,Married,1,3,0
+39,,81665.0,24,355,22.0,0.114,0,1,High School,Auto,Married,1,0,0
+57,78271.0,53424.0,24,501,0.0,0.576,1,0,Master,Education,Single,0,1,0
+61,77118.0,35044.0,24,806,2.0,0.495,0,1,Bachelor,Home,Married,1,4,0
+64,126672.0,53183.0,60,326,28.0,0.511,1,7,Bachelor,Home,Married,0,3,0
+63,55990.0,5000.0,48,403,19.0,0.487,3,6,High School,Home,Single,0,1,0
+45,51297.0,46513.0,36,316,16.0,0.164,0,7,Bachelor,Auto,Married,1,3,1
+29,64151.0,54360.0,36,527,0.0,0.398,1,2,Bachelor,Home,Single,1,3,1
+57,66905.0,37273.0,60,844,17.0,0.466,1,3,PhD,Auto,Married,0,3,0
+56,43619.0,83886.0,36,676,13.0,0.46,5,3,Bachelor,Home,Single,1,4,0
+64,42926.0,28733.0,24,571,17.0,0.199,5,4,Bachelor,Personal,Married,0,2,0
+49,50074.0,18093.0,12,379,1.0,0.15,5,0,Master,Business,Single,1,0,0
+27,80772.0,55116.0,24,495,16.0,0.23,2,4,Bachelor,Business,Married,1,4,0
+43,64636.0,89291.0,48,588,17.0,0.314,3,0,Bachelor,Home,Single,0,0,0
+40,70967.0,40651.0,36,451,8.0,0.366,3,2,High School,Auto,Married,1,3,0
+58,113477.0,9429.0,36,687,1.0,0.51,5,2,Bachelor,Home,Single,1,3,0
+38,,97143.0,36,839,29.0,0.473,4,5,Bachelor,Business,Married,0,0,0
+35,138286.0,47208.0,60,413,21.0,0.422,5,7,High School,Home,Married,1,3,0
+24,117731.0,21428.0,60,438,18.0,0.195,3,5,Master,Home,Divorced,1,4,0
+57,42709.0,63483.0,12,369,23.0,0.313,5,3,High School,Personal,Married,0,3,0
+54,60800.0,35368.0,12,699,20.0,0.234,4,4,Bachelor,Personal,Married,1,1,0
+22,43861.0,94090.0,24,553,4.0,0.179,4,4,High School,Business,Married,1,1,0
+40,55464.0,32926.0,60,456,13.0,0.056,3,1,Bachelor,Home,Single,1,3,0
+42,67514.0,57262.0,36,420,26.0,,2,7,Master,Personal,Married,0,0,0
+41,37015.0,56614.0,60,338,8.0,0.191,3,7,High School,Personal,Married,1,3,0
+61,21876.0,28031.0,48,561,29.0,0.365,2,1,Bachelor,Home,Married,1,0,0
+27,77046.0,52431.0,36,675,1.0,0.084,3,0,Bachelor,Auto,Single,1,1,0
+34,111128.0,15361.0,24,429,9.0,0.199,1,1,Master,Home,Married,0,2,0
+28,59385.0,66155.0,24,300,10.0,0.075,4,5,High School,Auto,Married,1,0,0
+31,131859.0,77040.0,12,560,18.0,0.403,3,0,Master,Business,Married,1,3,0
+60,68005.0,95250.0,36,671,5.0,0.363,4,0,Bachelor,Home,Single,0,3,0
+62,137103.0,35949.0,24,489,6.0,0.236,1,5,Bachelor,Business,Married,0,0,0
+22,,32096.0,24,437,19.0,0.131,4,1,Bachelor,Personal,Married,1,4,0
+48,90113.0,57136.0,12,384,8.0,0.577,4,0,Bachelor,Home,Single,1,3,1
+31,119210.0,70813.0,48,710,,0.371,0,0,Bachelor,Personal,Married,1,4,0
+29,27675.0,,60,773,26.0,0.424,2,5,High School,Personal,Divorced,0,3,0
+33,140900.0,7378.0,36,723,9.0,0.342,4,2,Bachelor,Personal,Divorced,1,3,0
+29,67444.0,27639.0,36,585,16.0,0.494,5,2,Bachelor,Personal,Single,0,1,0
+42,84731.0,29926.0,60,698,9.0,0.543,4,5,Bachelor,Business,Married,1,1,1
+64,101697.0,29261.0,36,518,10.0,0.26,2,1,High School,Home,Single,0,1,0
+46,103589.0,49053.0,48,313,20.0,0.43,1,4,Bachelor,Education,Divorced,0,1,0
+52,23076.0,87926.0,36,502,8.0,0.176,5,3,Bachelor,Home,Married,1,1,0
+42,132732.0,7944.0,36,687,4.0,0.409,5,5,Bachelor,Auto,Married,1,3,0
+21,101068.0,82504.0,36,656,7.0,0.27,5,4,Master,Personal,Single,0,2,1
+24,149847.0,63678.0,48,844,27.0,0.054,1,5,Bachelor,Home,Married,0,2,0
+32,81296.0,63443.0,48,848,7.0,0.576,2,1,Bachelor,Home,Single,1,3,0
+31,99757.0,69439.0,36,433,10.0,0.528,1,1,High School,Education,Married,1,3,0
+57,77338.0,15963.0,12,305,18.0,0.21,5,4,PhD,Education,Married,0,4,1
+58,135671.0,75939.0,60,450,3.0,0.599,5,0,Bachelor,Personal,Married,1,1,1
+58,128210.0,28572.0,60,781,8.0,0.224,1,3,Bachelor,Auto,Married,0,1,0
+49,138119.0,54074.0,12,747,5.0,0.302,1,5,High School,Auto,Single,1,0,0
+45,,69303.0,24,354,27.0,,3,6,High School,Auto,Single,0,0,1
+49,122888.0,62374.0,60,388,27.0,0.218,2,5,Master,Personal,Married,0,3,0
+38,66643.0,35696.0,24,609,22.0,0.298,2,7,High School,Auto,Married,1,4,0
+50,79921.0,42626.0,60,663,,0.416,2,4,High School,Business,Single,0,3,0
+55,118828.0,50268.0,48,840,18.0,0.122,4,3,High School,Home,Married,1,4,0
+54,30550.0,8919.0,60,715,,0.282,5,1,PhD,Home,Married,0,3,0
+48,112363.0,73974.0,12,416,26.0,0.22,5,5,Master,Personal,Married,0,4,0
+23,22054.0,14495.0,36,320,4.0,0.422,2,6,Master,Education,Married,1,1,0
+52,,48565.0,36,648,22.0,0.125,4,2,Master,Personal,Single,1,1,0
+37,82036.0,67224.0,60,604,5.0,0.178,4,0,Master,Personal,Single,0,4,0
+53,80928.0,12637.0,24,806,17.0,0.441,1,0,Bachelor,Home,Married,1,3,0
+44,84260.0,99577.0,24,616,26.0,0.136,4,5,High School,Business,Married,0,2,0
+59,83951.0,40836.0,12,575,1.0,0.282,2,5,Bachelor,Auto,Married,1,4,0
+35,,6501.0,48,466,4.0,,3,0,High School,Personal,Divorced,0,3,0
+61,78676.0,67570.0,60,347,24.0,0.471,4,0,Bachelor,Personal,Single,1,1,0
+58,93861.0,57970.0,12,781,0.0,0.102,5,5,High School,Business,Married,0,3,0
+35,119250.0,65831.0,24,754,20.0,,5,3,High School,Home,Married,1,1,1
+42,91781.0,76345.0,24,389,15.0,0.448,4,3,Bachelor,Personal,Single,1,2,1
+44,103527.0,50185.0,60,687,10.0,0.237,3,2,High School,Education,Divorced,1,4,0
+54,128759.0,,36,500,25.0,0.47,2,5,High School,Personal,Divorced,0,3,0
+51,,40164.0,24,540,25.0,0.451,2,5,High School,Home,Single,0,0,0
+58,34125.0,56794.0,24,766,9.0,0.38,5,0,Bachelor,Personal,Divorced,0,2,0
+37,112680.0,20058.0,36,763,0.0,0.357,1,0,High School,Auto,Single,1,3,0
+43,49273.0,63892.0,24,404,3.0,0.454,3,4,High School,Business,Divorced,0,2,0
+39,45581.0,29851.0,12,469,3.0,0.6,4,4,High School,Home,Married,1,1,1
+61,123090.0,71188.0,60,751,29.0,0.368,0,1,Master,Auto,Single,0,3,0
+34,28929.0,81100.0,36,804,17.0,0.495,3,1,High School,Education,Married,1,4,0
+46,130218.0,86601.0,24,343,20.0,0.459,1,5,High School,Business,Married,1,0,0
+26,120170.0,,48,758,6.0,0.521,1,3,Master,Home,Single,1,3,0
+58,149327.0,16617.0,48,569,25.0,0.575,3,0,Master,Home,Married,1,4,0
+37,106832.0,18109.0,12,624,21.0,,0,4,High School,Business,Married,1,2,0
+35,133478.0,92987.0,12,341,22.0,0.141,0,0,High School,Personal,Single,1,1,0
+46,35409.0,41178.0,12,674,14.0,0.372,2,1,High School,Personal,Single,1,1,0
+42,135686.0,7471.0,48,672,20.0,0.297,3,5,Bachelor,Personal,Single,1,1,0
+58,40842.0,32264.0,48,664,16.0,0.364,0,1,High School,Business,Married,0,1,0
+44,60865.0,84438.0,48,734,11.0,0.489,2,0,PhD,Personal,Married,0,3,0
+43,36665.0,38724.0,48,820,17.0,0.562,1,7,Master,Home,Married,1,0,0
+25,72216.0,12290.0,36,767,9.0,0.28,3,1,Bachelor,Auto,Single,1,1,0
+21,,73600.0,36,709,28.0,0.445,1,4,High School,Personal,Single,0,4,0
+38,54851.0,23489.0,48,839,21.0,0.158,0,6,Master,Home,Married,0,4,0
+64,126885.0,38516.0,24,670,22.0,0.344,3,7,Bachelor,Home,Single,1,1,0
+61,98818.0,5369.0,60,669,21.0,0.062,5,6,Master,Personal,Married,0,2,0
+48,101760.0,62189.0,60,598,13.0,0.327,3,2,High School,Education,Married,1,2,0
+48,142044.0,47299.0,60,722,28.0,0.35,2,6,Bachelor,Personal,Married,1,1,0
+38,76139.0,87369.0,60,339,6.0,0.454,2,0,Master,Business,Married,0,0,0
+28,64803.0,,24,578,17.0,0.407,0,2,PhD,Home,Married,0,0,0
+21,149292.0,,12,533,2.0,0.247,1,1,Bachelor,Personal,Single,0,3,0
+35,92410.0,20769.0,36,802,8.0,0.053,2,4,Bachelor,Personal,Divorced,0,0,1
+34,99898.0,24015.0,48,339,17.0,0.114,3,7,Bachelor,Home,Single,1,3,1
+29,58518.0,47853.0,48,654,14.0,0.585,2,6,Bachelor,Home,Single,1,0,0
+32,48006.0,13280.0,24,401,28.0,0.557,5,7,Master,Personal,Married,1,0,0
+22,42073.0,43225.0,24,785,18.0,0.229,3,1,Bachelor,Education,Single,0,0,0
+47,49062.0,86194.0,36,768,12.0,0.192,0,6,High School,Home,Married,1,1,0
+61,45374.0,77927.0,60,429,12.0,0.29,3,5,High School,Education,Married,0,1,0
+51,117073.0,65539.0,12,779,18.0,0.429,3,3,Bachelor,Personal,Married,1,1,0
+40,27532.0,89847.0,24,573,23.0,0.246,0,0,Master,Personal,Married,0,1,0
+39,101819.0,79120.0,24,834,8.0,0.087,2,0,High School,Auto,Divorced,1,4,0
+34,143408.0,66993.0,60,701,17.0,0.272,5,7,Bachelor,Home,Married,1,2,0
+27,119521.0,86991.0,36,318,17.0,0.193,2,2,PhD,Personal,Single,0,4,0
+47,72374.0,16818.0,12,411,0.0,0.229,2,5,Bachelor,Personal,Married,1,1,0
+45,27722.0,82734.0,24,521,27.0,0.14,1,7,High School,Personal,Single,0,2,0
+21,128435.0,33062.0,12,416,17.0,0.412,0,3,Bachelor,Business,Single,0,0,0
+39,20409.0,74640.0,36,372,7.0,0.34,1,1,Bachelor,Home,Single,1,1,1
+33,108572.0,91765.0,60,837,19.0,0.199,4,3,High School,Education,Single,1,0,0
+28,107223.0,,36,777,20.0,0.355,5,1,Bachelor,Personal,Single,0,0,0
+51,44949.0,13429.0,60,539,27.0,0.321,3,1,Bachelor,Home,Single,0,0,0
+44,116183.0,,48,418,1.0,0.488,4,6,Bachelor,Home,Married,0,0,0
+48,42810.0,43651.0,60,399,12.0,0.576,3,2,Bachelor,Home,Married,1,1,0
+52,49334.0,93989.0,24,803,5.0,0.122,3,5,High School,Business,Divorced,1,3,0
+64,125558.0,94537.0,60,482,17.0,0.536,2,5,High School,Business,Single,0,0,0
+56,147286.0,59004.0,24,306,,0.438,0,4,High School,Personal,Single,0,3,1
+48,54412.0,95313.0,36,518,14.0,0.431,2,4,High School,Home,Married,1,1,1
+59,139773.0,46447.0,48,549,29.0,0.256,5,1,Bachelor,Business,Single,1,2,0
+42,138727.0,44064.0,24,642,15.0,0.239,3,4,High School,Personal,Married,0,4,0
+64,120022.0,84468.0,24,486,12.0,0.053,4,6,Bachelor,Home,Married,1,2,0
+54,38207.0,68402.0,12,807,2.0,0.59,0,1,High School,Home,Married,0,1,0
+49,58924.0,54625.0,12,653,,0.384,1,1,High School,Home,Single,0,1,0
+60,108102.0,48390.0,36,842,26.0,0.271,1,5,High School,Home,Married,1,0,0
+43,149898.0,72032.0,60,501,13.0,0.349,2,7,Bachelor,Home,Married,1,4,0
+52,125881.0,76578.0,24,658,27.0,0.072,5,3,Bachelor,Business,Divorced,0,3,0
+33,74634.0,,36,500,15.0,0.146,2,6,Master,Home,Single,1,1,0
+63,50583.0,8000.0,60,684,16.0,0.393,3,1,High School,Education,Married,1,2,0
+48,144843.0,14674.0,48,710,12.0,0.333,3,4,Bachelor,Auto,Married,1,2,0
+55,55906.0,18694.0,12,477,16.0,0.483,2,7,Master,Home,Single,1,0,0
+41,,48898.0,36,815,2.0,0.412,5,3,Bachelor,Home,Married,1,4,1
+59,145387.0,63348.0,12,771,1.0,0.381,1,4,High School,Home,Married,1,3,0
+24,93016.0,81357.0,24,791,14.0,0.498,0,1,High School,Business,Single,0,2,0
+26,54397.0,27092.0,24,419,,0.088,4,4,High School,Personal,Married,1,3,1
+43,20694.0,79726.0,48,694,16.0,0.43,3,4,Master,Education,Married,0,0,0
+53,75894.0,68274.0,12,358,12.0,0.444,1,7,Bachelor,Auto,Married,1,4,0
+56,148180.0,9907.0,24,358,,0.201,5,1,Bachelor,Auto,Single,0,3,0
+40,76227.0,38366.0,24,835,21.0,0.158,0,2,Master,Home,Married,0,4,0
+49,,33752.0,24,384,18.0,0.168,1,5,Bachelor,Auto,Single,1,4,0
+45,52894.0,89231.0,48,775,1.0,0.159,0,7,Bachelor,Auto,Married,0,2,0
+63,120829.0,,24,536,13.0,0.338,1,1,High School,Auto,Married,0,1,0
+49,120852.0,,24,467,21.0,0.125,4,5,Bachelor,Personal,Married,0,3,0
+39,99079.0,55160.0,36,340,23.0,0.413,4,7,High School,Auto,Married,1,2,1
+63,120340.0,51819.0,48,671,8.0,0.108,3,5,High School,Home,Single,0,2,0
+25,95246.0,34591.0,12,696,27.0,0.065,5,3,High School,Auto,Single,0,3,0
+64,69181.0,78425.0,60,556,19.0,0.226,0,1,Bachelor,Home,Married,1,4,0
+27,115924.0,,60,745,13.0,0.156,3,2,Bachelor,Personal,Single,1,0,0
+33,128566.0,30758.0,48,477,18.0,0.594,0,0,Bachelor,Auto,Married,1,2,0
+57,129337.0,17844.0,36,603,,0.217,5,1,High School,Home,Married,0,3,0
+53,47699.0,51954.0,48,457,6.0,,3,3,PhD,Auto,Divorced,1,1,0
+63,107957.0,33476.0,36,620,4.0,0.158,4,1,High School,Auto,Single,1,1,0
+53,20559.0,23760.0,24,374,13.0,0.256,3,0,Master,Auto,Married,1,0,0
+49,94359.0,40759.0,24,561,2.0,0.383,2,5,Bachelor,Auto,Single,1,1,0
+36,94251.0,86784.0,12,602,25.0,0.48,4,0,Bachelor,Personal,Divorced,0,2,0
+21,67254.0,58010.0,60,606,29.0,0.251,5,1,Bachelor,Personal,Married,1,4,0
+26,149230.0,83191.0,24,545,18.0,0.394,1,4,Master,Auto,Married,1,2,0
+34,134784.0,91820.0,24,653,29.0,0.315,5,7,Bachelor,Personal,Married,0,1,0
+22,25023.0,90704.0,60,581,2.0,0.516,4,5,High School,Personal,Single,0,4,0
+43,47148.0,38345.0,36,455,18.0,0.363,0,0,Master,Personal,Married,0,0,0
+55,47039.0,88360.0,48,418,13.0,0.209,5,1,High School,Home,Married,1,0,1
+63,136682.0,91390.0,24,656,8.0,0.437,1,5,Bachelor,Education,Single,0,2,1
+42,87458.0,96161.0,24,816,9.0,0.501,3,5,Bachelor,Personal,Divorced,1,4,0
+59,114753.0,38345.0,48,714,16.0,0.306,0,3,Master,Home,Divorced,1,1,0
+64,125292.0,26691.0,36,651,19.0,0.593,1,7,Bachelor,Education,Divorced,0,0,0
+58,119790.0,60506.0,12,806,4.0,0.534,3,7,High School,Education,Married,0,3,1
+41,31575.0,93523.0,60,794,18.0,0.158,4,5,Bachelor,Personal,Single,0,2,1
+35,38243.0,90558.0,36,578,27.0,0.483,4,5,High School,Business,Married,0,3,0
+64,71380.0,59265.0,48,360,0.0,0.381,2,6,Bachelor,Personal,Single,1,1,1
+31,63989.0,19177.0,24,648,26.0,0.344,4,1,Bachelor,Business,Married,1,0,0
+39,117119.0,45137.0,36,642,18.0,0.333,0,5,Master,Personal,Single,1,1,0
+24,40310.0,72841.0,48,452,10.0,0.519,5,7,High School,Home,Divorced,1,2,0
+55,68300.0,58235.0,60,767,22.0,0.386,1,1,High School,Personal,Single,0,2,0
+49,,37819.0,24,778,18.0,0.346,3,0,Bachelor,Auto,Single,1,4,0
+24,44548.0,37547.0,48,482,23.0,0.077,5,2,High School,Personal,Single,1,1,0
+30,42464.0,10676.0,60,562,2.0,0.297,1,2,High School,Home,Married,1,1,0
+45,45414.0,32412.0,48,407,1.0,,2,7,Bachelor,Auto,Single,0,0,1
+44,93368.0,,12,398,19.0,0.441,4,3,Bachelor,Personal,Single,0,2,0
+56,73306.0,27924.0,12,445,,0.078,5,5,High School,Business,Single,1,4,0
+32,76587.0,99372.0,24,501,7.0,0.536,1,7,Bachelor,Home,Single,1,4,0
+61,82324.0,12830.0,12,450,12.0,0.505,3,6,Master,Personal,Divorced,0,1,0
+40,116337.0,60933.0,48,383,21.0,0.351,1,5,Bachelor,Personal,Married,0,2,0
+57,132035.0,52173.0,60,545,5.0,0.062,3,7,High School,Home,Single,1,3,1
+31,88436.0,84163.0,36,642,29.0,0.359,2,5,High School,Personal,Single,1,0,0
+22,103492.0,89337.0,36,479,12.0,0.08,0,1,High School,Home,Single,1,3,0
+23,116012.0,56630.0,48,593,4.0,0.226,5,5,Bachelor,Auto,Married,0,0,1
+37,109752.0,64864.0,36,449,2.0,0.396,3,2,Bachelor,Home,Single,0,0,0
+62,37454.0,71400.0,36,687,25.0,0.552,2,2,High School,Home,Single,1,0,0
+23,147788.0,54492.0,36,656,3.0,0.247,0,5,High School,Business,Single,1,4,0
+37,41425.0,22564.0,24,828,12.0,0.523,0,2,Bachelor,Home,Single,0,3,0
+25,73539.0,45716.0,12,329,20.0,0.555,2,0,Bachelor,Auto,Married,1,3,0
+61,,27947.0,36,769,15.0,0.062,3,7,PhD,Business,Single,0,3,1
+50,72436.0,49118.0,60,487,7.0,0.182,1,4,High School,Personal,Married,1,3,0
+54,51607.0,63439.0,12,336,3.0,0.44,4,5,High School,Auto,Married,0,2,1
+52,140035.0,24881.0,24,679,21.0,0.466,2,6,Bachelor,Education,Divorced,1,4,0
+49,29298.0,28695.0,24,394,14.0,0.266,0,5,High School,Home,Single,1,0,0
+55,51963.0,83178.0,60,396,1.0,0.411,3,4,High School,Education,Married,0,2,0
+21,149089.0,40884.0,36,838,5.0,0.387,1,6,Bachelor,Home,Divorced,0,3,0
+59,114875.0,23846.0,36,421,16.0,0.457,0,2,Bachelor,Auto,Divorced,0,4,0
+53,31306.0,72751.0,48,600,5.0,0.445,0,6,High School,Home,Married,0,1,1
+53,118094.0,73079.0,24,410,11.0,,1,5,Bachelor,Personal,Single,1,0,1
+38,146036.0,83485.0,48,368,3.0,0.137,3,1,Bachelor,Education,Divorced,1,3,1
+56,32712.0,77198.0,12,300,23.0,0.123,5,1,High School,Personal,Married,0,0,0
+37,73826.0,99236.0,12,308,18.0,0.563,1,7,Master,Education,Single,1,3,0
+23,80870.0,59612.0,60,560,23.0,0.552,0,7,High School,Auto,Single,0,3,0
+60,37031.0,32248.0,48,538,1.0,0.489,1,7,PhD,Education,Divorced,1,3,1
+31,46073.0,,12,321,11.0,0.114,1,0,PhD,Education,Single,1,1,0
+25,42588.0,,36,492,8.0,0.366,1,7,Bachelor,Auto,Married,0,0,1
+48,44098.0,32649.0,12,450,18.0,0.153,1,6,High School,Education,Married,1,3,1
+31,72458.0,83706.0,48,614,24.0,0.253,5,6,Master,Business,Married,1,1,0
+58,80297.0,88753.0,48,847,6.0,0.197,2,3,Bachelor,Home,Single,0,1,0
+40,50938.0,37237.0,24,680,23.0,0.506,3,4,High School,Auto,Married,1,0,0
+21,57625.0,74293.0,24,805,17.0,0.129,4,3,Bachelor,Personal,Married,0,1,0
+62,44990.0,92627.0,24,405,24.0,0.405,0,0,Bachelor,Personal,Divorced,0,4,0
+43,123487.0,80881.0,24,418,2.0,0.591,1,4,Master,Home,Single,1,4,0
+32,47528.0,5474.0,24,712,29.0,0.428,2,1,Bachelor,Home,Single,0,1,0
+50,137988.0,68135.0,24,470,13.0,0.094,2,1,Master,Personal,Single,0,0,0
+44,90051.0,21139.0,36,766,8.0,0.549,0,0,Bachelor,Home,Single,0,0,0
+22,124353.0,85402.0,60,555,5.0,,3,3,Bachelor,Auto,Divorced,0,0,0
+54,102731.0,11368.0,48,410,29.0,0.301,1,0,Bachelor,Auto,Single,0,0,0
+38,54584.0,99344.0,24,764,26.0,,1,6,PhD,Business,Single,0,3,0
+51,98177.0,21846.0,60,602,3.0,,3,7,PhD,Education,Married,1,3,0
+60,55637.0,44915.0,24,741,,0.312,5,6,Master,Business,Single,1,3,0
+47,35412.0,27238.0,60,548,22.0,0.342,5,2,Master,Auto,Single,1,1,0
+50,53114.0,82321.0,24,369,17.0,0.299,5,1,Bachelor,Personal,Married,1,4,0
+32,55833.0,42382.0,36,674,5.0,0.09,2,4,High School,Education,Married,0,0,0
+31,37554.0,75735.0,24,368,10.0,0.483,0,5,Master,Personal,Married,1,1,1
+39,23069.0,11385.0,48,664,11.0,0.12,1,0,High School,Personal,Married,1,4,0
+58,142693.0,48022.0,24,529,8.0,0.267,2,6,High School,Home,Single,1,4,0
+44,,91549.0,60,735,28.0,0.263,1,3,Bachelor,Auto,Married,1,2,0
+36,72266.0,93060.0,12,778,6.0,0.204,1,6,Bachelor,Auto,Divorced,0,3,0
+55,140893.0,24825.0,36,524,21.0,0.271,0,0,Bachelor,Personal,Married,0,3,0
+58,49209.0,42470.0,12,785,27.0,,1,3,High School,Business,Married,1,4,0
+60,72373.0,43865.0,60,360,23.0,0.221,3,3,High School,Personal,Married,1,1,0
+34,130067.0,58719.0,36,359,23.0,0.145,2,0,High School,Home,Married,1,0,1
+52,102164.0,56047.0,48,846,4.0,0.528,0,5,Bachelor,Home,Married,1,0,0
+46,71895.0,15064.0,60,615,3.0,0.584,3,7,High School,Home,Single,0,1,0
+40,53257.0,77453.0,36,547,23.0,0.302,5,4,Bachelor,Business,Married,0,1,0
+38,24565.0,26448.0,12,385,22.0,0.23,2,3,High School,Personal,Single,1,2,1
+26,31056.0,34919.0,24,458,22.0,0.076,1,5,Bachelor,Personal,Married,0,0,0
+33,41052.0,84866.0,24,677,12.0,0.07,1,2,Bachelor,Personal,Married,1,2,0
+45,122260.0,70516.0,60,751,15.0,0.266,2,2,Bachelor,Business,Single,1,3,0
+60,103102.0,42672.0,60,804,0.0,0.562,1,6,Master,Education,Single,0,0,0
+59,76350.0,91685.0,36,524,8.0,0.452,5,4,High School,Auto,Divorced,0,1,0
+29,121777.0,42437.0,60,550,15.0,0.242,5,2,Bachelor,Auto,Single,1,2,0
+50,40901.0,58722.0,24,389,3.0,0.582,2,3,Bachelor,Education,Single,1,0,0
+24,47421.0,28368.0,48,345,3.0,0.286,5,6,High School,Home,Single,1,3,0
+50,71054.0,22403.0,24,540,1.0,0.202,5,4,Master,Personal,Married,0,3,0
+36,139261.0,51702.0,24,618,6.0,0.284,0,0,PhD,Home,Single,0,1,0
+40,99850.0,58486.0,24,357,29.0,0.166,2,6,Bachelor,Home,Married,0,0,0
+52,130629.0,81552.0,36,524,20.0,0.537,3,5,PhD,Home,Married,0,2,0
+39,52261.0,42135.0,24,652,28.0,0.249,2,2,Bachelor,Home,Single,0,4,0
+56,130289.0,90040.0,24,745,7.0,0.412,2,7,Bachelor,Home,Married,1,1,0
+44,29422.0,62701.0,24,816,17.0,0.264,2,7,High School,Home,Single,0,4,0
+64,49595.0,11660.0,12,487,26.0,0.546,4,7,High School,Home,Single,1,4,0
+49,87993.0,75214.0,60,515,10.0,0.403,1,3,High School,Personal,Married,1,1,1
+34,26569.0,59607.0,24,781,19.0,0.319,3,7,Bachelor,Business,Single,1,2,0
+55,131574.0,41988.0,12,681,20.0,0.123,1,6,Bachelor,Auto,Divorced,1,0,0
+38,132765.0,49390.0,36,450,24.0,0.546,5,6,High School,Personal,Married,0,2,0
+44,90390.0,33670.0,60,676,29.0,0.351,0,4,Bachelor,Personal,Single,1,4,0
+27,59754.0,63356.0,24,386,,0.207,0,2,High School,Personal,Divorced,0,4,0
+26,32865.0,58860.0,60,546,17.0,0.533,0,1,Bachelor,Personal,Married,0,0,0
+46,100459.0,47491.0,48,468,26.0,0.08,2,7,High School,Personal,Single,1,3,0
+29,89897.0,32093.0,48,845,20.0,0.223,3,4,Bachelor,Personal,Married,0,0,0
+64,118795.0,42871.0,24,319,10.0,0.345,5,7,Bachelor,Business,Divorced,0,1,0
+58,98329.0,52294.0,12,771,18.0,0.237,2,4,Bachelor,Business,Married,1,4,0
+51,36678.0,49828.0,24,454,16.0,0.312,1,4,High School,Business,Married,1,3,1
+53,35829.0,34382.0,60,319,6.0,0.195,2,0,Bachelor,Auto,Married,0,1,0
+47,121508.0,60289.0,48,663,15.0,0.122,0,3,PhD,Auto,Single,0,4,0
+23,40673.0,26522.0,48,672,18.0,0.07,2,4,High School,Auto,Single,0,3,0
+38,142006.0,52593.0,60,378,27.0,0.137,4,0,Bachelor,Business,Married,1,0,0
+42,33773.0,16547.0,24,321,17.0,0.574,0,1,High School,Auto,Divorced,1,0,0
+61,114688.0,49853.0,24,361,4.0,0.366,4,4,High School,Auto,Married,0,3,1
+30,146780.0,79478.0,60,524,29.0,0.319,1,1,Bachelor,Business,Single,1,4,0
+42,77358.0,82694.0,36,372,17.0,0.261,4,5,High School,Auto,Married,1,0,1
+36,27372.0,70995.0,24,686,8.0,0.44,4,3,Bachelor,Personal,Single,1,2,0
+26,133968.0,75836.0,24,342,22.0,0.128,4,3,Master,Personal,Single,1,4,0
+25,44349.0,11265.0,60,733,11.0,0.202,4,0,High School,Home,Married,1,4,0
+37,88569.0,37430.0,12,781,11.0,0.411,4,3,High School,Personal,Single,1,3,0
+24,,67153.0,12,694,25.0,0.313,1,4,Master,Personal,Married,1,4,0
+23,116820.0,81054.0,48,819,26.0,0.474,0,4,Bachelor,Personal,Married,0,4,0
+36,26021.0,60370.0,12,816,15.0,0.543,2,2,Master,Home,Married,0,4,0
+29,126665.0,86096.0,12,325,,0.503,3,0,Bachelor,Education,Divorced,0,3,1
+45,40961.0,30941.0,60,488,25.0,0.151,3,7,Bachelor,Home,Married,1,4,1
+21,117415.0,19581.0,36,718,5.0,0.1,4,7,Master,Personal,Divorced,0,0,0
+34,100724.0,13206.0,48,486,22.0,0.143,1,7,High School,Home,Married,1,0,0
+40,57421.0,60354.0,36,705,17.0,0.481,5,2,Master,Home,Married,0,2,0
+63,75069.0,68192.0,12,725,25.0,,2,4,Bachelor,Auto,Single,1,3,0
+48,35319.0,32104.0,12,848,12.0,0.559,1,1,Master,Auto,Single,0,4,0
+59,148281.0,79447.0,48,481,24.0,0.214,4,7,High School,Personal,Divorced,1,3,1
+36,50984.0,75221.0,12,491,0.0,,0,0,Bachelor,Home,Single,0,1,0
+40,60128.0,39212.0,36,313,22.0,0.345,2,3,High School,Personal,Divorced,1,4,0
+39,85373.0,27684.0,24,457,2.0,0.503,4,6,PhD,Auto,Single,1,0,1
+60,107409.0,75520.0,24,454,19.0,0.352,4,5,High School,Education,Married,0,0,0
+63,85685.0,68783.0,60,549,5.0,0.13,1,6,High School,Education,Single,1,3,1
+63,85668.0,21224.0,48,531,28.0,0.094,0,3,Master,Personal,Divorced,1,4,0
+54,95743.0,29236.0,48,771,23.0,0.576,0,0,Bachelor,Auto,Single,1,2,0
+43,131500.0,51166.0,24,725,3.0,0.284,0,0,Bachelor,Business,Married,1,0,0
+44,71363.0,53558.0,24,700,26.0,0.243,4,1,High School,Business,Divorced,1,0,0
+64,128176.0,20766.0,48,302,7.0,0.246,4,0,Bachelor,Home,Single,1,4,0
+33,122295.0,95121.0,12,559,16.0,0.258,3,3,High School,Home,Single,1,1,0
+36,144930.0,41921.0,24,701,2.0,0.57,3,0,Bachelor,Personal,Divorced,1,3,0
+60,138709.0,41224.0,48,434,3.0,0.084,1,1,Bachelor,Personal,Married,1,1,0
+37,123763.0,10750.0,48,533,7.0,0.115,1,3,Bachelor,Auto,Single,0,1,0
+31,52074.0,,12,699,16.0,0.484,0,5,High School,Home,Married,0,3,0
+45,120658.0,27338.0,48,736,16.0,0.352,4,5,High School,Personal,Single,1,3,0
+35,,98759.0,36,769,25.0,0.121,0,0,Bachelor,Business,Single,1,2,0
+60,57635.0,52121.0,24,536,,0.069,0,7,High School,Home,Married,1,2,0
+60,108136.0,88110.0,48,519,22.0,0.173,4,4,High School,Education,Single,1,2,0
+34,52886.0,22016.0,60,510,0.0,0.193,3,2,Bachelor,Business,Married,1,2,0
+44,88001.0,20757.0,36,667,8.0,0.058,2,3,Bachelor,Business,Single,0,4,0
+64,123577.0,81105.0,24,530,,0.169,1,6,Bachelor,Business,Divorced,1,3,0
+53,44508.0,82867.0,24,520,3.0,0.456,0,3,Bachelor,Personal,Married,0,1,0
+30,63803.0,56593.0,36,392,17.0,0.52,2,1,Master,Personal,Single,1,1,0
+46,123380.0,8054.0,12,563,27.0,0.544,2,3,Bachelor,Education,Divorced,1,3,0
+48,,94653.0,36,430,20.0,0.264,3,0,Master,Personal,Married,0,3,0
+49,144881.0,42363.0,12,588,,0.226,0,1,Bachelor,Home,Single,1,1,0
+22,21034.0,93918.0,12,788,17.0,0.6,1,2,High School,Auto,Divorced,1,4,0
+34,113838.0,87719.0,36,726,1.0,0.473,0,1,PhD,Personal,Single,0,2,0
+58,125845.0,85891.0,48,562,10.0,0.346,2,2,Master,Personal,Single,1,1,0
+31,139321.0,70431.0,60,837,,0.19,1,0,Bachelor,Home,Married,1,2,0
+34,,68958.0,12,839,1.0,0.227,1,4,High School,Home,Single,1,0,0
+35,147944.0,55610.0,24,544,2.0,0.333,3,0,High School,Auto,Married,0,3,0
+28,70996.0,7353.0,36,719,25.0,0.348,2,1,Bachelor,Personal,Married,0,4,0
+27,65766.0,41847.0,36,488,1.0,0.058,1,7,Bachelor,Home,Divorced,1,4,0
+36,66220.0,74401.0,60,783,28.0,0.578,4,0,Bachelor,Personal,Single,0,2,0
+59,102969.0,82168.0,48,505,22.0,0.367,2,2,Bachelor,Auto,Single,0,1,0
+21,105708.0,58158.0,36,442,19.0,0.374,2,4,Bachelor,Personal,Married,1,2,0
+33,81611.0,72408.0,12,373,16.0,0.166,2,2,High School,Personal,Single,1,0,0
+23,,7065.0,12,763,2.0,0.471,0,2,High School,Business,Divorced,1,3,0
+45,148261.0,49498.0,12,463,12.0,0.455,2,1,High School,Personal,Married,1,2,0
+32,48873.0,53233.0,48,747,24.0,0.102,3,3,Master,Auto,Married,0,0,0
+55,32195.0,89786.0,24,347,27.0,0.377,0,6,Bachelor,Home,Married,0,2,1
+46,97659.0,34549.0,24,575,13.0,0.412,3,4,PhD,Personal,Single,1,3,0
+55,73608.0,26845.0,48,535,25.0,0.51,0,7,Bachelor,Home,Single,0,1,0
+48,100023.0,38475.0,60,541,23.0,0.163,3,5,Master,Business,Married,0,2,0
+40,133820.0,21187.0,36,392,1.0,0.533,0,6,Bachelor,Home,Married,1,4,1
+58,32652.0,,60,340,18.0,0.304,1,3,Master,Personal,Single,0,3,0
+41,56926.0,66066.0,48,490,18.0,,2,4,PhD,Home,Single,1,3,0
+62,87154.0,81106.0,48,558,16.0,0.108,3,4,Bachelor,Home,Married,1,2,1
+64,122413.0,97339.0,60,736,23.0,0.159,4,6,High School,Business,Single,1,2,0
+46,98083.0,11992.0,12,554,26.0,0.206,2,4,Bachelor,Education,Married,0,2,0
+50,69761.0,28489.0,48,435,16.0,0.323,0,3,High School,Home,Single,0,2,0
+32,99307.0,33567.0,60,444,9.0,0.462,2,0,High School,Home,Married,1,0,0
+56,147397.0,28718.0,60,636,29.0,0.153,4,6,Bachelor,Home,Married,1,0,0
+50,82406.0,83591.0,36,539,28.0,0.596,0,3,Master,Education,Divorced,1,4,0
+60,134858.0,18252.0,48,795,20.0,0.139,4,6,High School,Home,Married,0,2,0
+32,121394.0,7825.0,60,541,19.0,0.38,2,5,High School,Personal,Single,1,2,0
+55,,86753.0,60,611,3.0,0.561,0,0,Master,Education,Married,0,2,0
+41,52435.0,96344.0,60,335,12.0,0.508,4,5,High School,Education,Married,0,2,0
+29,120125.0,26507.0,60,406,5.0,0.406,0,3,High School,Home,Married,0,4,1
+28,46972.0,36621.0,24,767,15.0,0.444,2,1,Bachelor,Home,Divorced,0,2,0
+45,63791.0,52801.0,48,489,24.0,0.124,1,2,Master,Auto,Married,0,2,0
+35,50601.0,54965.0,36,531,6.0,0.055,3,5,Bachelor,Business,Single,0,2,0
+25,98827.0,99132.0,60,624,29.0,0.289,0,0,Bachelor,Home,Married,1,0,0
+39,58238.0,43394.0,60,331,3.0,,0,4,Bachelor,Home,Single,1,0,0
+49,105602.0,6153.0,60,578,2.0,0.247,3,6,High School,Home,Married,0,0,0
+35,141529.0,,36,490,29.0,0.173,5,0,Master,Home,Divorced,0,1,0
+63,,57866.0,36,381,3.0,0.554,0,0,Master,Personal,Married,1,0,0
+55,143234.0,,12,530,22.0,0.534,2,0,Bachelor,Business,Single,0,1,0
+43,23178.0,53667.0,48,545,22.0,0.5,4,5,High School,Personal,Divorced,0,4,0
+62,79209.0,92648.0,36,402,9.0,0.443,1,6,High School,Home,Married,1,1,1
+40,48620.0,81707.0,36,598,1.0,0.135,2,7,High School,Business,Single,1,3,1
+27,139322.0,28912.0,48,710,9.0,0.077,5,0,High School,Home,Divorced,1,1,0
+22,112549.0,38751.0,60,447,2.0,0.41,4,3,High School,Home,Single,0,4,0
+62,61628.0,68420.0,12,831,20.0,0.403,1,0,Master,Education,Married,0,3,0
+63,93258.0,43982.0,36,636,26.0,0.253,4,2,High School,Personal,Married,0,4,0
+53,98706.0,45698.0,48,725,29.0,0.31,4,2,Bachelor,Business,Divorced,1,1,0
+25,84428.0,20954.0,60,338,24.0,0.319,3,4,Bachelor,Personal,Single,0,0,0
+33,81665.0,29165.0,48,722,23.0,0.182,2,7,Master,Home,Single,0,1,0
+22,27177.0,75377.0,48,485,26.0,0.223,5,6,PhD,Auto,Married,0,3,0
+23,78820.0,,60,690,23.0,0.28,5,0,Bachelor,Home,Divorced,1,3,0
+31,65275.0,79547.0,60,742,19.0,,5,1,High School,Home,Single,0,3,0
+46,126372.0,34244.0,48,437,29.0,0.576,4,2,Bachelor,Personal,Single,0,4,0
+23,132463.0,17983.0,24,442,9.0,0.346,2,2,High School,Auto,Divorced,1,1,0
+64,117554.0,20170.0,36,332,12.0,0.452,0,2,High School,Personal,Married,1,2,0
+41,24016.0,42378.0,48,632,27.0,0.494,0,4,High School,Business,Single,1,2,0
+32,129359.0,,12,725,9.0,0.112,5,5,Master,Auto,Married,1,0,0
+43,71536.0,89825.0,48,525,8.0,0.409,2,7,High School,Home,Married,0,3,1
+55,74127.0,90388.0,36,388,4.0,0.315,0,5,Bachelor,Personal,Married,1,0,0
+34,142869.0,5257.0,60,474,,0.365,1,2,Bachelor,Home,Married,0,4,0
+23,132748.0,72218.0,24,521,17.0,0.071,0,1,Bachelor,Auto,Married,1,0,0
+23,26614.0,33382.0,60,803,,0.548,3,3,High School,Home,Single,0,0,0
+58,66778.0,23791.0,36,368,4.0,0.574,3,6,Master,Auto,Married,1,0,1
+25,117461.0,57729.0,36,488,20.0,0.052,2,7,Bachelor,Personal,Single,1,4,1
+48,90050.0,8221.0,48,650,,0.167,4,3,Bachelor,Personal,Divorced,0,4,0
+37,53489.0,,36,430,26.0,0.149,2,1,Bachelor,Auto,Single,0,4,0
+55,88220.0,57461.0,60,786,22.0,,5,0,Master,Personal,Single,1,4,0
+23,132659.0,30844.0,12,800,4.0,0.379,4,0,Master,Personal,Single,0,4,0
+60,49027.0,61372.0,48,509,14.0,0.148,0,5,Bachelor,Auto,Single,1,2,0
+51,116988.0,48703.0,60,710,28.0,0.498,1,4,Bachelor,Auto,Married,0,0,0
+40,115518.0,80943.0,24,715,27.0,0.244,4,5,High School,Personal,Married,1,2,0
+30,135141.0,22244.0,24,674,18.0,0.303,3,0,High School,Personal,Divorced,1,1,0
+63,58732.0,10424.0,36,402,28.0,0.263,4,3,High School,Home,Married,1,1,0
+34,48070.0,55314.0,48,327,20.0,0.337,2,1,High School,Auto,Married,1,3,0
+42,91195.0,29405.0,60,490,1.0,0.314,0,2,High School,Home,Single,1,0,0
+38,89068.0,72136.0,48,372,27.0,0.201,4,4,Master,Auto,Married,1,1,0
+31,73239.0,13862.0,48,460,5.0,0.284,4,2,Master,Business,Single,1,1,1
+39,121305.0,59653.0,36,651,11.0,0.55,3,5,Master,Education,Single,1,0,0
+27,123876.0,99034.0,48,623,7.0,0.327,2,2,Bachelor,Home,Single,0,3,0
+21,51940.0,13845.0,24,415,21.0,0.554,0,4,Bachelor,Personal,Single,0,3,0
+33,123418.0,33672.0,36,309,0.0,0.353,4,3,High School,Home,Married,0,2,1
+25,49997.0,85218.0,12,424,19.0,0.473,3,3,Bachelor,Personal,Single,1,0,0
+39,72992.0,55688.0,12,550,25.0,0.211,4,1,High School,Home,Single,1,3,0
+58,23533.0,21622.0,60,728,23.0,,1,4,Bachelor,Business,Married,0,2,0
+28,64251.0,25247.0,60,500,9.0,0.195,4,7,PhD,Home,Single,1,1,0
+21,144606.0,77657.0,36,457,26.0,0.061,4,5,Master,Personal,Married,0,4,0
+25,77533.0,86785.0,12,603,10.0,0.138,5,5,High School,Home,Married,1,4,0
+43,112302.0,39253.0,12,339,20.0,0.062,3,6,Bachelor,Education,Divorced,1,2,0
+33,34030.0,50014.0,12,423,15.0,,4,0,High School,Personal,Married,1,2,0
+42,102622.0,,48,320,2.0,0.6,2,6,High School,Business,Single,1,4,0
+22,68304.0,21808.0,24,589,0.0,0.469,4,1,High School,Business,Divorced,1,0,0
+35,116719.0,24595.0,24,543,5.0,0.109,4,5,High School,Home,Married,0,2,1
+39,140642.0,78571.0,60,620,28.0,0.544,4,7,Bachelor,Auto,Single,1,2,0
+39,89109.0,22732.0,60,639,28.0,0.459,5,7,Bachelor,Home,Married,0,1,0
+45,33367.0,78227.0,48,517,12.0,0.233,0,3,High School,Home,Married,1,1,0
+55,81897.0,52217.0,24,777,29.0,0.326,4,6,PhD,Home,Single,1,0,0
+41,36004.0,99053.0,36,805,1.0,0.414,4,4,Bachelor,Personal,Married,0,1,0
+58,78439.0,8128.0,24,360,29.0,0.063,3,1,Bachelor,Auto,Single,0,1,0
+44,27949.0,94865.0,60,806,6.0,0.326,3,1,Bachelor,Business,Married,1,4,0
+32,103257.0,26403.0,12,408,1.0,0.453,4,7,Bachelor,Home,Divorced,1,1,0
+31,60358.0,8332.0,48,436,22.0,0.154,2,7,Bachelor,Auto,Married,0,0,0
+35,46199.0,73781.0,36,591,11.0,,2,7,Bachelor,Personal,Divorced,1,4,0
+47,22249.0,55590.0,48,316,8.0,0.343,4,3,Master,Personal,Single,0,1,0
+31,135447.0,84551.0,36,500,22.0,0.455,4,2,Bachelor,Auto,Married,1,4,0
+61,128835.0,15293.0,12,407,9.0,0.58,1,6,Bachelor,Personal,Divorced,1,0,0
+42,125527.0,12674.0,48,565,22.0,0.517,4,0,High School,Business,Married,0,0,0
+58,27557.0,58888.0,48,748,5.0,0.392,1,7,Master,Home,Single,1,4,0
+51,65443.0,88797.0,36,808,2.0,0.371,0,4,Bachelor,Business,Single,0,0,0
+35,146275.0,43547.0,24,416,9.0,0.382,5,5,High School,Home,Single,1,0,0
+31,,80764.0,24,599,18.0,0.35,1,3,PhD,Home,Married,0,3,0
+53,36704.0,91089.0,36,560,6.0,0.083,1,7,Bachelor,Business,Divorced,1,1,0
+35,38333.0,87620.0,24,528,4.0,0.434,1,5,High School,Home,Married,0,2,0
+31,54204.0,53323.0,24,647,22.0,0.444,2,0,High School,Personal,Single,1,2,1
+61,146405.0,71350.0,24,844,14.0,0.332,0,4,Bachelor,Business,Single,0,1,0
+42,42049.0,54938.0,12,522,12.0,0.529,0,6,PhD,Home,Married,1,2,1
+23,137376.0,69044.0,60,335,7.0,0.42,2,0,Bachelor,Personal,Married,0,1,0
+42,108141.0,58873.0,24,803,0.0,0.249,1,5,High School,Home,Single,0,1,0
+41,139846.0,54883.0,12,812,1.0,0.061,1,1,Bachelor,Auto,Married,1,1,0
+59,127381.0,46496.0,12,477,20.0,0.083,5,4,Bachelor,Auto,Single,1,0,0
+52,63181.0,67014.0,60,575,2.0,0.243,3,7,High School,Business,Married,1,2,0
+29,127626.0,76354.0,36,774,7.0,0.304,0,3,Master,Home,Married,1,2,0
+27,41987.0,92315.0,24,577,27.0,0.142,0,0,High School,Personal,Single,0,0,0
+47,57826.0,63256.0,36,564,10.0,,4,0,Master,Home,Married,1,2,0
+23,47530.0,14549.0,12,807,22.0,0.177,1,5,Master,Personal,Married,0,3,0
+35,37311.0,60810.0,24,755,10.0,0.479,0,7,High School,Auto,Married,1,0,0
+27,,34997.0,24,579,27.0,0.474,3,2,Bachelor,Personal,Married,1,1,0
+21,44361.0,7547.0,60,388,24.0,0.261,5,7,Master,Auto,Married,0,4,0
+61,35614.0,11883.0,12,541,14.0,0.145,2,3,Bachelor,Auto,Single,0,2,0
+24,69455.0,61173.0,36,672,20.0,0.111,4,0,Bachelor,Business,Divorced,1,0,0
+21,29269.0,94756.0,48,449,12.0,0.098,2,4,High School,Personal,Divorced,1,2,1
+62,27965.0,53029.0,60,595,28.0,0.265,0,7,High School,Personal,Single,0,2,0
+29,148676.0,,36,662,10.0,0.075,4,2,Bachelor,Education,Divorced,0,1,0
+56,31400.0,13422.0,24,346,25.0,0.233,5,7,High School,Auto,Married,0,0,0
+22,29627.0,69157.0,24,613,18.0,,5,5,High School,Home,Single,1,4,0
+27,23913.0,10269.0,24,705,19.0,0.329,0,3,Bachelor,Auto,Married,1,4,0
+25,37230.0,84906.0,48,417,10.0,0.502,3,5,High School,Education,Single,0,3,0
+52,88629.0,82558.0,24,601,24.0,0.121,3,3,Master,Home,Married,1,0,0
+48,,99145.0,48,690,22.0,0.197,0,0,Master,Education,Divorced,1,4,0
+41,115536.0,32006.0,48,324,24.0,0.571,5,6,Master,Personal,Married,1,2,1
+31,95431.0,20369.0,60,654,24.0,0.261,0,2,High School,Education,Married,0,2,0
+24,31053.0,33455.0,24,442,4.0,0.407,1,4,Bachelor,Personal,Single,0,4,0
+46,120674.0,80953.0,60,518,26.0,0.587,5,5,Master,Home,Married,0,2,0
+31,24842.0,25788.0,36,656,25.0,0.353,3,0,Bachelor,Personal,Married,1,1,0
+46,102018.0,89305.0,48,302,7.0,0.218,4,5,Bachelor,Business,Single,0,1,1
+51,73213.0,19647.0,48,309,29.0,0.343,2,2,Bachelor,Education,Married,0,4,0
+58,134682.0,,60,545,15.0,0.08,4,4,Bachelor,Home,Married,1,2,0
+42,59979.0,25838.0,36,822,9.0,0.112,0,3,High School,Home,Married,1,2,0
+21,103000.0,76638.0,48,303,6.0,0.054,4,6,Bachelor,Home,Married,0,2,1
+33,77199.0,62216.0,24,733,,0.536,0,1,High School,Personal,Married,0,1,0
+58,87876.0,38698.0,36,341,1.0,0.419,1,0,Master,Business,Married,0,2,1
+44,142043.0,67323.0,36,568,20.0,0.214,3,3,Bachelor,Personal,Married,0,4,0
+48,112657.0,66616.0,48,536,21.0,0.172,2,0,High School,Education,Married,0,0,1
+41,73892.0,,48,557,20.0,0.426,0,1,Bachelor,Education,Married,0,4,0
+28,78161.0,53834.0,12,345,16.0,0.556,4,5,Bachelor,Personal,Married,0,1,1
+60,,14641.0,60,714,10.0,0.215,1,6,High School,Home,Divorced,1,1,0
+55,64988.0,29675.0,48,451,21.0,0.227,5,5,PhD,Education,Single,1,0,0
+64,41821.0,55131.0,12,724,26.0,0.52,0,2,Bachelor,Business,Single,0,3,0
+58,80794.0,17846.0,60,660,2.0,0.541,1,6,Bachelor,Auto,Divorced,1,1,0
+33,28869.0,50204.0,48,603,11.0,0.553,1,3,Master,Personal,Single,0,2,0
+32,42062.0,16109.0,12,469,29.0,0.211,3,1,Bachelor,Personal,Divorced,1,2,0
+31,74692.0,79787.0,36,658,25.0,0.116,2,6,Bachelor,Business,Married,1,3,0
+61,123554.0,14815.0,60,848,29.0,0.292,0,4,High School,Home,Divorced,1,4,0
+45,121584.0,13791.0,24,807,5.0,0.213,3,2,High School,Auto,Married,1,2,0
+40,53891.0,65590.0,60,803,,0.536,5,5,Bachelor,Auto,Married,0,0,0
+63,74850.0,25950.0,36,420,3.0,0.07,0,5,Bachelor,Home,Married,0,3,0
+47,39959.0,38384.0,24,621,25.0,0.399,1,1,Bachelor,Personal,Married,1,0,0
+61,118181.0,34854.0,24,518,15.0,0.548,2,0,Bachelor,Home,Married,0,4,0
+64,52025.0,25580.0,36,831,7.0,0.587,4,4,Bachelor,Business,Single,1,1,0
+24,123938.0,77369.0,48,822,2.0,0.408,0,0,Master,Home,Single,1,3,0
+36,129469.0,70729.0,60,777,,0.572,1,5,PhD,Personal,Divorced,0,0,0
+53,109581.0,27683.0,12,389,24.0,,1,3,Bachelor,Education,Single,1,2,0
+56,62926.0,70250.0,60,475,26.0,0.248,3,1,Master,Auto,Married,1,3,0
+27,143878.0,72779.0,36,691,29.0,0.055,0,4,Master,Home,Married,1,3,0
+35,,56220.0,12,712,24.0,0.59,3,3,High School,Business,Single,1,0,0
+45,103959.0,59946.0,60,492,23.0,0.546,2,3,Bachelor,Home,Divorced,1,0,0
+56,131333.0,93820.0,24,375,24.0,0.065,1,1,High School,Education,Single,0,4,0
+25,134590.0,,48,375,29.0,0.06,5,5,Bachelor,Business,Married,1,2,1
+47,30106.0,41614.0,48,676,13.0,0.252,4,7,Bachelor,Home,Married,0,4,0
+34,134601.0,56205.0,12,549,22.0,0.192,4,4,Bachelor,Home,Single,0,0,0
+30,119453.0,84406.0,24,570,24.0,0.516,5,1,Master,Home,Single,1,2,0
+43,46847.0,72410.0,48,748,3.0,0.138,1,6,Bachelor,Auto,Married,0,2,0
+39,59996.0,12138.0,24,309,20.0,,5,0,Bachelor,Auto,Single,0,4,0
+48,117846.0,,12,714,10.0,0.355,1,2,Master,Home,Married,0,3,0
+34,48160.0,75283.0,12,450,3.0,0.258,1,0,PhD,Education,Married,1,3,0
+57,78813.0,26272.0,60,812,5.0,0.13,3,6,Master,Home,Single,1,1,0
+24,109557.0,98902.0,12,825,3.0,0.599,4,0,High School,Business,Single,0,4,0
+58,,81770.0,12,576,,0.39,3,4,High School,Auto,Single,1,1,0
+22,,85426.0,36,473,23.0,0.292,3,1,High School,Home,Married,0,1,0
+53,34499.0,12763.0,12,428,3.0,0.254,2,1,Bachelor,Personal,Married,1,3,0
+36,58352.0,60068.0,48,399,18.0,0.548,3,4,High School,Auto,Single,1,4,0
+37,148034.0,,36,849,19.0,0.502,2,6,Master,Auto,Married,0,4,0
+21,93948.0,64542.0,48,403,15.0,0.496,2,0,Bachelor,Personal,Married,1,0,0
+51,52331.0,85774.0,36,545,18.0,0.389,3,1,Bachelor,Business,Married,1,4,0
+28,57678.0,38562.0,48,563,27.0,0.538,3,2,High School,Home,Single,0,1,1
+50,64097.0,,48,673,15.0,0.215,1,7,Bachelor,Home,Single,0,1,0
+52,92057.0,69551.0,36,763,19.0,0.437,0,0,Bachelor,Business,Single,1,4,0
+58,56990.0,76552.0,12,606,17.0,0.272,1,1,Bachelor,Home,Married,0,4,0
+52,100842.0,78187.0,24,716,11.0,0.38,2,3,High School,Auto,Married,1,1,1
+34,77884.0,37008.0,12,611,26.0,0.599,0,2,Master,Auto,Single,1,0,0
+53,99343.0,99831.0,12,540,12.0,0.591,1,0,High School,Personal,Single,0,1,0
+57,,5914.0,24,386,23.0,0.332,5,4,High School,Home,Married,0,2,1
+34,101061.0,51783.0,24,414,18.0,,1,4,PhD,Personal,Single,0,0,0
+26,140216.0,62832.0,12,537,20.0,,4,1,High School,Personal,Married,0,1,0
+60,37560.0,10823.0,24,325,22.0,0.592,0,5,High School,Auto,Married,1,0,0
+27,62567.0,47860.0,36,473,22.0,0.478,5,0,Bachelor,Personal,Single,1,4,0
+47,110160.0,61606.0,12,554,16.0,0.086,1,5,Bachelor,Education,Married,0,1,0
+31,100262.0,62723.0,24,559,18.0,0.227,2,2,High School,Home,Single,1,1,0
+26,107717.0,16307.0,12,748,15.0,0.543,4,1,High School,Home,Married,0,2,0
+55,92743.0,31363.0,12,832,10.0,0.473,1,1,High School,Education,Single,0,0,0
+27,108736.0,28252.0,12,701,21.0,0.458,3,6,Bachelor,Home,Married,1,2,0
+50,99220.0,65792.0,36,343,26.0,0.417,4,4,High School,Auto,Married,0,4,0
+51,29629.0,36234.0,48,524,21.0,0.278,0,5,Master,Auto,Single,1,4,0
+23,117666.0,59287.0,48,701,23.0,0.272,0,1,Master,Business,Married,0,1,0
+28,78089.0,74447.0,48,627,24.0,0.495,4,0,High School,Personal,Married,1,0,0
+55,26688.0,80741.0,48,551,11.0,0.212,1,0,Bachelor,Personal,Divorced,1,3,0
+43,73174.0,22461.0,60,539,1.0,0.427,5,3,High School,Education,Single,0,4,1
+26,76573.0,,24,523,10.0,0.449,5,2,High School,Personal,Single,1,4,0
+64,31272.0,20746.0,48,618,22.0,0.515,5,6,High School,Auto,Single,0,2,0
+32,149491.0,7078.0,60,398,24.0,0.226,5,6,Master,Auto,Divorced,0,2,0
+21,48907.0,,36,584,15.0,0.458,4,2,Bachelor,Auto,Married,0,3,0
+61,62985.0,24098.0,60,413,23.0,0.109,2,3,Bachelor,Business,Single,1,3,0
+21,77325.0,,12,674,2.0,0.126,5,3,Bachelor,Education,Married,1,3,0
+45,128225.0,24748.0,60,775,19.0,0.28,2,5,Master,Personal,Single,1,1,0
+64,,,36,579,20.0,0.08,3,5,Bachelor,Auto,Married,1,4,1
+46,120225.0,44756.0,24,513,15.0,0.571,0,5,High School,Auto,Married,0,0,1
+46,50818.0,8794.0,12,817,21.0,0.546,5,0,PhD,Home,Married,1,0,0
+38,129906.0,47193.0,48,662,14.0,0.077,3,2,Bachelor,Business,Married,1,3,0
+26,127867.0,7687.0,36,535,,0.511,5,7,Bachelor,Home,Single,1,2,1
+46,80301.0,50236.0,24,315,18.0,0.33,2,2,Bachelor,Personal,Married,1,2,0
+60,90953.0,58074.0,24,308,23.0,0.436,1,1,Bachelor,Business,Married,1,4,1
+25,24828.0,54529.0,60,421,7.0,0.538,3,1,High School,Education,Single,0,4,0
+59,118854.0,31840.0,36,430,9.0,0.367,5,0,High School,Personal,Divorced,1,3,0
+39,144919.0,77824.0,12,696,12.0,0.114,3,6,Bachelor,Business,Married,1,0,0
+44,81432.0,61689.0,24,575,6.0,0.051,4,0,Bachelor,Personal,Divorced,1,0,0
+28,90265.0,29204.0,12,849,10.0,0.323,1,4,Master,Personal,Married,0,0,0
+48,84895.0,46287.0,48,597,10.0,0.572,4,3,Bachelor,Home,Single,0,3,0
+29,30743.0,15308.0,60,796,9.0,0.365,4,0,Master,Business,Married,1,3,0
+33,100563.0,92714.0,60,603,12.0,0.255,5,7,PhD,Personal,Married,1,3,1
+52,113787.0,76539.0,48,496,15.0,0.067,0,5,Bachelor,Personal,Single,1,0,0
+23,140636.0,32341.0,48,693,20.0,0.553,2,6,High School,Auto,Married,1,1,0
+40,140872.0,69117.0,36,547,9.0,0.23,0,7,Bachelor,Home,Single,1,1,0
+47,83935.0,69518.0,48,451,25.0,0.438,2,7,Bachelor,Personal,Single,1,3,0
+26,144667.0,62919.0,12,560,14.0,0.432,4,5,Bachelor,Personal,Married,0,0,1
+33,88725.0,10135.0,36,665,21.0,0.19,3,4,High School,Business,Single,0,4,0
+36,103465.0,88459.0,36,506,3.0,0.085,4,5,Bachelor,Auto,Married,1,0,0
+50,98259.0,95806.0,12,687,5.0,0.262,4,3,Bachelor,Business,Married,0,2,0
+63,149828.0,97543.0,36,839,13.0,0.224,5,1,Bachelor,Personal,Married,0,4,0
+57,,98171.0,48,526,10.0,0.435,5,3,Master,Home,Single,1,0,0
+29,35600.0,93238.0,24,462,14.0,0.501,3,3,Bachelor,Business,Married,0,3,1
+21,29340.0,75212.0,36,521,4.0,0.172,5,0,Bachelor,Home,Married,1,2,0
+23,73284.0,10403.0,24,761,14.0,0.341,0,6,Bachelor,Personal,Divorced,0,4,1
+47,87039.0,49195.0,24,398,20.0,0.072,4,7,Bachelor,Home,Single,1,2,0
+27,106921.0,28289.0,12,835,21.0,0.168,3,3,High School,Home,Single,0,4,0
+31,82606.0,25899.0,24,527,7.0,0.469,5,3,Bachelor,Personal,Married,1,2,0
+58,86903.0,83908.0,60,762,10.0,0.486,3,6,Bachelor,Education,Single,1,0,0
+59,139819.0,82189.0,60,732,15.0,0.477,1,3,Bachelor,Home,Married,0,3,0
+57,63534.0,54596.0,48,730,15.0,0.128,4,5,High School,Auto,Married,0,4,0
+32,84155.0,74953.0,48,799,23.0,0.353,5,4,PhD,Personal,Married,0,2,0
+48,92460.0,17289.0,48,401,11.0,0.282,0,2,Master,Auto,Divorced,0,4,1
+47,80881.0,26085.0,36,626,20.0,0.595,0,6,Bachelor,Auto,Married,0,4,0
+29,145855.0,86745.0,36,354,26.0,0.41,3,1,Bachelor,Education,Divorced,0,3,0
+45,145085.0,47865.0,48,464,,0.564,3,1,Bachelor,Home,Married,1,3,0
+44,86705.0,56929.0,48,322,24.0,0.13,3,5,Bachelor,Business,Single,0,2,0
+38,78574.0,48965.0,36,675,,0.298,0,5,Bachelor,Home,Married,0,4,0
+54,96565.0,24205.0,36,634,10.0,0.474,3,7,Bachelor,Auto,Married,0,1,0
+50,43514.0,83509.0,36,707,19.0,0.252,3,5,Master,Education,Divorced,1,2,0
+44,75377.0,77038.0,24,396,18.0,0.398,5,0,Bachelor,Auto,Single,1,0,0
+52,48199.0,69965.0,24,482,16.0,0.331,2,6,Bachelor,Auto,Single,1,0,0
+54,38726.0,38553.0,12,671,6.0,0.596,2,3,Bachelor,Business,Married,1,2,0
+45,,66100.0,36,754,2.0,0.146,0,0,Bachelor,Education,Single,1,3,0
+32,96318.0,95559.0,48,787,27.0,0.564,3,4,Bachelor,Personal,Married,0,0,0
+54,,66733.0,48,340,26.0,0.271,3,1,Master,Personal,Married,0,0,0
+52,104002.0,51955.0,60,521,26.0,0.307,1,3,High School,Auto,Single,1,0,0
+64,76152.0,30694.0,12,305,15.0,0.341,4,3,High School,Education,Single,0,2,0
+27,67642.0,54666.0,48,750,26.0,0.196,5,0,High School,Home,Married,1,1,0
+39,120001.0,40312.0,48,367,14.0,0.58,1,6,PhD,Home,Single,1,0,0
+61,90037.0,63070.0,36,752,2.0,0.551,3,4,Bachelor,Home,Married,1,3,0
+43,115350.0,9337.0,24,385,5.0,0.585,4,7,Bachelor,Personal,Married,1,2,1
+62,112231.0,23065.0,24,308,8.0,0.598,0,3,Bachelor,Personal,Married,1,0,1
+21,24179.0,79759.0,48,783,11.0,0.418,1,4,Bachelor,Personal,Married,0,3,0
+22,48014.0,41168.0,60,541,28.0,0.298,2,6,Master,Personal,Single,0,4,0
+56,94097.0,46134.0,48,533,9.0,0.518,0,1,PhD,Auto,Married,1,2,0
+36,146820.0,56670.0,36,655,18.0,0.063,2,7,Master,Home,Single,1,4,0
+43,40056.0,46632.0,48,451,8.0,0.509,0,1,Master,Personal,Single,0,2,0
+39,33722.0,77070.0,12,679,19.0,0.324,5,7,High School,Home,Divorced,0,0,0
+38,142339.0,28308.0,48,535,17.0,0.42,3,5,High School,Home,Single,0,0,0
+62,145684.0,77051.0,12,449,4.0,0.256,1,4,Bachelor,Home,Single,1,0,0
+25,41757.0,24895.0,60,517,13.0,0.253,4,1,Bachelor,Home,Divorced,0,1,0
+54,72222.0,40206.0,60,303,3.0,0.067,0,4,High School,Personal,Single,0,1,1
+60,101463.0,60843.0,36,465,26.0,0.283,3,4,Bachelor,Auto,Single,0,2,0
+49,45379.0,89167.0,24,625,21.0,0.275,4,7,High School,Personal,Married,1,2,0
+38,62410.0,,48,375,28.0,0.174,4,6,High School,Personal,Married,1,4,0
+28,71387.0,60801.0,48,365,26.0,0.186,1,3,Bachelor,Personal,Divorced,1,0,0
+51,103402.0,11099.0,48,660,6.0,0.371,3,3,Master,Home,Married,1,4,0
+41,60048.0,12165.0,36,535,21.0,0.225,4,3,Bachelor,Personal,Divorced,0,1,0
+27,73593.0,77913.0,24,375,3.0,0.507,4,3,Bachelor,Home,Single,1,4,0
+36,57645.0,73301.0,12,711,,0.111,1,0,Master,Personal,Married,1,0,0
+63,118753.0,40764.0,24,726,23.0,0.368,5,0,Master,Personal,Single,1,0,0
+32,39894.0,64182.0,36,319,20.0,0.138,1,6,Bachelor,Business,Divorced,1,0,0
+28,49988.0,41122.0,36,410,29.0,0.341,2,2,Master,Home,Divorced,1,1,0
+51,52498.0,31338.0,36,503,25.0,0.354,1,3,High School,Personal,Single,0,4,0
+29,137752.0,45975.0,24,702,25.0,0.403,0,5,Bachelor,Home,Married,0,2,0
+61,142781.0,34626.0,60,340,3.0,0.285,1,4,High School,Personal,Married,1,0,1
+58,85027.0,82429.0,24,743,,0.33,0,2,Bachelor,Business,Single,0,3,0
+64,40332.0,44108.0,60,475,28.0,0.15,4,6,Bachelor,Personal,Married,1,2,0
+61,118292.0,35479.0,24,368,7.0,0.305,3,1,High School,Home,Divorced,0,3,0
+31,83971.0,55934.0,36,774,12.0,0.255,2,3,Bachelor,Education,Single,1,3,0
+30,130464.0,77013.0,48,347,1.0,0.416,3,0,Bachelor,Personal,Single,1,3,0
+36,66799.0,30998.0,24,371,18.0,0.289,3,4,Bachelor,Personal,Divorced,1,0,0
+41,149847.0,94256.0,24,822,24.0,0.479,1,0,High School,Auto,Married,1,2,0
+59,124910.0,49035.0,24,585,25.0,0.284,1,7,High School,Education,Married,1,3,1
+53,49112.0,67782.0,60,554,17.0,0.18,5,5,Bachelor,Home,Married,1,2,0
+49,114320.0,95938.0,12,678,19.0,0.201,0,1,Master,Auto,Married,1,4,0
+59,57296.0,46009.0,36,646,15.0,0.075,5,4,Master,Personal,Single,1,4,0
+49,65472.0,23982.0,48,637,13.0,0.347,5,2,Bachelor,Auto,Single,1,4,0
+37,52556.0,76040.0,48,312,16.0,,1,4,Bachelor,Home,Married,1,1,0
+39,108688.0,5628.0,36,603,28.0,0.473,1,1,Bachelor,Auto,Married,0,2,0
+43,,48500.0,12,453,7.0,0.291,1,4,PhD,Personal,Married,0,4,0
+24,103043.0,98099.0,12,744,14.0,0.158,3,0,High School,Home,Divorced,1,1,0
+53,95717.0,44370.0,36,577,18.0,,1,1,Bachelor,Personal,Single,0,3,1
+49,117603.0,69988.0,60,368,17.0,0.081,4,4,Bachelor,Auto,Divorced,1,1,0
+53,,54901.0,12,787,0.0,0.27,2,4,Bachelor,Auto,Married,0,0,0
+44,21146.0,25394.0,60,456,8.0,0.521,5,2,High School,Business,Divorced,0,1,0
+55,148736.0,35183.0,48,449,19.0,0.266,5,0,High School,Education,Single,1,4,0
+62,34215.0,54735.0,12,814,20.0,0.115,2,3,Bachelor,Home,Single,0,4,0
+46,88480.0,14903.0,24,726,22.0,0.196,3,7,Bachelor,Auto,Married,1,4,0
+40,64315.0,44414.0,24,772,29.0,0.38,0,5,Bachelor,Personal,Divorced,1,1,0
+25,103073.0,44410.0,60,664,20.0,0.134,0,0,High School,Education,Divorced,1,3,0
+55,113825.0,84316.0,36,800,17.0,0.41,3,7,Master,Auto,Married,0,1,0
+60,131796.0,16766.0,24,363,9.0,0.291,2,3,Bachelor,Home,Married,0,0,0
+51,72257.0,85055.0,24,629,11.0,0.234,2,4,PhD,Home,Single,1,1,0
+59,141281.0,43991.0,36,461,24.0,0.183,0,0,High School,Business,Married,0,0,0
+58,61916.0,66878.0,12,519,14.0,0.503,5,2,Master,Business,Married,1,3,0
+56,46501.0,57908.0,24,430,21.0,0.268,2,6,Master,Business,Married,1,3,0
+43,69287.0,33479.0,12,412,3.0,0.456,2,2,Master,Home,Single,0,0,0
+25,88710.0,,48,543,,0.292,2,1,Master,Home,Divorced,1,0,1
+21,106860.0,,48,805,6.0,0.101,2,0,Bachelor,Education,Single,1,2,0
+29,128268.0,8441.0,36,649,5.0,0.292,3,7,Bachelor,Auto,Married,1,0,0
+39,49231.0,76261.0,12,492,18.0,0.329,4,6,Bachelor,Home,Married,0,4,0
+53,59416.0,64038.0,24,538,19.0,0.302,3,0,Bachelor,Auto,Married,1,2,0
+41,142028.0,89601.0,60,591,16.0,,0,7,PhD,Auto,Married,0,2,0
+22,77175.0,48484.0,24,434,8.0,0.551,5,6,High School,Auto,Married,1,0,0
+30,51404.0,6599.0,12,586,17.0,0.483,1,2,Bachelor,Auto,Single,1,3,0
+64,148130.0,6924.0,12,682,3.0,0.371,0,5,Master,Business,Single,1,3,0
+64,78366.0,46159.0,60,433,,0.348,0,2,High School,Business,Married,1,3,0
+37,148056.0,28707.0,12,621,4.0,0.405,4,1,High School,Home,Married,1,2,0
+56,139511.0,92607.0,36,689,2.0,0.208,2,5,Bachelor,Personal,Married,1,1,0
+52,137793.0,16256.0,60,585,,0.497,0,1,Master,Auto,Married,0,0,0
+61,95639.0,88677.0,48,460,3.0,0.521,4,2,Master,Auto,Single,1,1,0
+60,123798.0,25595.0,36,604,14.0,0.197,1,2,High School,Home,Married,0,2,1
+48,,16343.0,24,736,16.0,0.547,5,1,Bachelor,Business,Married,1,0,0
+38,54986.0,31084.0,12,422,18.0,0.517,5,6,Bachelor,Personal,Married,0,0,0
+48,24907.0,18693.0,12,616,13.0,0.283,0,5,Bachelor,Home,Married,0,1,0
+35,61710.0,43124.0,60,674,5.0,0.55,4,6,Bachelor,Business,Single,1,0,0
+36,102796.0,36393.0,12,476,0.0,0.116,3,4,PhD,Education,Single,0,0,0
+47,91146.0,55258.0,12,513,21.0,0.065,1,1,Bachelor,Home,Single,1,2,0
+46,30476.0,56021.0,60,788,29.0,0.241,2,2,High School,Personal,Married,0,3,0
+46,92901.0,5094.0,36,499,8.0,0.361,2,2,Bachelor,Home,Single,0,2,0
+37,42671.0,16862.0,24,629,6.0,0.243,0,7,Bachelor,Home,Single,1,0,1
+39,85715.0,20377.0,48,382,9.0,0.568,4,1,Bachelor,Home,Divorced,1,1,0
+21,94841.0,23498.0,36,809,,0.19,1,5,High School,Home,Married,1,0,0
+47,102767.0,13888.0,60,628,6.0,0.205,5,0,High School,Home,Married,0,3,0
+46,73632.0,34890.0,36,718,14.0,0.399,4,7,PhD,Auto,Married,0,1,0
+62,73081.0,57218.0,48,631,23.0,0.052,3,5,High School,Auto,Single,0,1,0
+43,108214.0,34344.0,60,495,21.0,0.45,0,3,Bachelor,Auto,Single,0,4,0
+41,117392.0,36262.0,36,487,28.0,0.258,0,2,Master,Home,Divorced,1,2,0
+23,125006.0,49607.0,24,685,10.0,0.588,0,2,High School,Home,Married,0,3,0
+29,63361.0,57097.0,60,772,14.0,0.43,2,1,High School,Home,Married,1,1,0
+35,75129.0,36441.0,24,370,11.0,0.079,4,4,Bachelor,Education,Divorced,1,4,0
+37,62988.0,26073.0,12,765,1.0,0.101,0,6,Bachelor,Home,Single,0,3,0
+36,88580.0,43891.0,36,756,11.0,0.098,4,1,Bachelor,Auto,Married,1,2,0
+38,36539.0,,60,359,,0.574,0,5,Bachelor,Home,Single,0,2,0
+54,75911.0,51794.0,12,359,14.0,0.426,1,4,High School,Business,Married,1,3,0
+26,44532.0,94429.0,60,682,4.0,0.285,3,6,High School,Home,Married,0,0,0
+35,89212.0,42803.0,60,763,22.0,0.16,4,6,High School,Home,Single,1,1,0
+28,130567.0,15289.0,60,516,25.0,0.531,4,0,Bachelor,Business,Divorced,0,3,0
+34,148101.0,72172.0,36,652,28.0,0.161,3,0,Bachelor,Personal,Married,0,2,0
+51,78016.0,17051.0,24,849,2.0,0.439,0,7,PhD,Auto,Married,0,3,0
+23,27322.0,23395.0,36,477,3.0,0.47,1,1,High School,Home,Single,0,2,0
+35,49622.0,,12,423,28.0,0.212,4,4,Bachelor,Education,Married,1,0,0
+22,33626.0,88948.0,60,845,25.0,0.328,0,6,Bachelor,Auto,Married,0,3,0
+63,118714.0,,48,454,17.0,0.173,4,4,Bachelor,Personal,Single,1,3,0
+52,148007.0,59115.0,36,559,9.0,0.258,4,0,Bachelor,Business,Married,1,1,0
+31,92017.0,63677.0,36,543,15.0,0.581,4,0,High School,Auto,Single,0,3,0
+29,42990.0,66318.0,48,587,16.0,,1,5,Bachelor,Auto,Divorced,0,1,1
+25,22750.0,62977.0,36,447,25.0,0.516,1,7,Bachelor,Personal,Single,0,0,0
+41,146891.0,56689.0,60,673,15.0,0.347,1,2,Master,Personal,Married,1,0,0
+54,61126.0,98736.0,60,680,0.0,0.181,2,4,High School,Auto,Married,0,4,1
+46,34561.0,74647.0,60,410,20.0,0.442,3,7,Bachelor,Home,Married,1,1,1
+59,43010.0,13401.0,48,564,23.0,0.325,0,6,Bachelor,Business,Divorced,0,2,0
+36,53183.0,42234.0,48,331,8.0,0.147,3,4,Bachelor,Home,Divorced,0,1,0
+33,105263.0,97577.0,24,421,3.0,0.277,1,5,High School,Auto,Single,0,3,0
+42,135931.0,43347.0,12,842,4.0,0.399,3,7,Bachelor,Personal,Married,1,3,0
+29,55754.0,,36,578,25.0,0.454,1,6,Bachelor,Auto,Married,1,4,1
+63,109341.0,87506.0,60,642,13.0,0.184,5,3,Bachelor,Personal,Single,1,4,0
+29,28443.0,64191.0,12,788,15.0,,1,5,Bachelor,Home,Married,0,4,0
+42,21313.0,58444.0,36,692,28.0,0.259,5,2,High School,Personal,Single,0,1,0
+43,27141.0,44907.0,12,735,1.0,0.199,1,7,High School,Auto,Divorced,1,2,1
+23,140006.0,16815.0,36,691,6.0,0.157,0,0,Master,Home,Married,1,1,0
+41,95624.0,41475.0,12,574,24.0,0.492,1,1,Bachelor,Business,Married,1,3,0
+41,124672.0,46560.0,48,647,16.0,,2,2,Bachelor,Personal,Married,0,3,0
+32,22824.0,93468.0,60,458,0.0,0.316,5,1,Bachelor,Auto,Divorced,1,1,1
+26,22890.0,34190.0,48,789,,0.173,1,4,Bachelor,Auto,Married,0,4,0
+22,130342.0,19176.0,48,398,4.0,,4,5,Bachelor,Personal,Married,1,1,1
+21,33339.0,45615.0,24,786,23.0,0.48,4,7,Bachelor,Personal,Married,0,4,0
+42,40201.0,99721.0,36,783,23.0,0.237,2,4,Bachelor,Home,Single,1,4,0
+24,,50809.0,12,378,24.0,0.57,2,4,High School,Auto,Single,0,0,0
+63,98853.0,41016.0,24,690,13.0,0.067,5,4,Master,Education,Single,1,1,0
+31,49755.0,68354.0,36,844,8.0,0.123,4,0,PhD,Personal,Married,1,1,0
+49,77809.0,66633.0,48,614,26.0,0.374,1,5,Bachelor,Auto,Married,1,4,0
+50,107733.0,33432.0,12,487,16.0,,5,0,PhD,Auto,Single,1,3,0
+42,77570.0,96951.0,60,783,19.0,,2,4,PhD,Auto,Divorced,0,0,0
+59,69744.0,61329.0,36,581,4.0,0.355,0,7,Bachelor,Home,Single,1,4,0
+25,29333.0,10472.0,60,366,,0.225,4,6,Bachelor,Education,Married,1,1,0
+31,78743.0,43719.0,36,437,17.0,0.355,5,4,Bachelor,Home,Married,1,1,0
+32,124357.0,92672.0,36,675,8.0,0.413,2,2,High School,Business,Married,0,0,0
+26,101478.0,42368.0,48,550,23.0,0.585,4,6,High School,Home,Single,0,0,1
+33,136096.0,58942.0,60,419,4.0,0.301,1,6,Bachelor,Business,Married,0,2,0
+34,36402.0,63199.0,12,739,21.0,0.407,5,2,Master,Education,Married,1,0,0
+54,21432.0,71917.0,36,366,28.0,0.368,2,0,Bachelor,Education,Single,0,0,0
+34,91260.0,87870.0,12,420,17.0,0.225,1,4,Master,Home,Married,0,3,1
+59,43218.0,19172.0,36,556,3.0,0.189,3,5,Bachelor,Business,Married,1,1,0
+54,97218.0,54090.0,60,321,16.0,0.593,1,7,Bachelor,Personal,Married,1,3,1
+60,137507.0,55671.0,60,513,15.0,0.164,3,7,High School,Auto,Married,1,4,0
+25,63827.0,19477.0,24,800,16.0,0.485,4,1,Bachelor,Home,Married,0,0,0
+64,91434.0,68983.0,24,817,8.0,0.131,2,2,High School,Auto,Divorced,0,3,0
+48,108620.0,16224.0,36,779,18.0,0.492,4,7,High School,Home,Married,1,0,0
+64,39505.0,,24,478,7.0,0.152,2,2,High School,Personal,Single,0,3,0
+36,136658.0,36373.0,12,335,16.0,0.582,5,3,High School,Personal,Married,1,1,0
+62,46362.0,19723.0,24,748,17.0,0.427,1,2,High School,Personal,Single,0,0,0
+46,125075.0,83120.0,36,505,19.0,,4,3,Bachelor,Home,Divorced,1,1,0
+24,105798.0,28191.0,36,711,23.0,,3,4,Bachelor,Business,Married,0,1,0
+39,38325.0,29247.0,60,365,26.0,0.382,5,2,High School,Auto,Single,1,3,0
+27,114226.0,86167.0,36,667,23.0,0.236,1,3,Master,Business,Married,1,3,0
+62,45541.0,88349.0,24,622,,0.193,1,2,Bachelor,Business,Single,0,3,0
+34,97925.0,8274.0,48,806,26.0,0.445,5,0,Master,Home,Divorced,1,0,0
+30,144758.0,,48,356,7.0,0.458,5,6,Bachelor,Home,Divorced,1,4,1
+45,143909.0,72341.0,36,524,8.0,0.23,4,7,High School,Home,Married,1,2,0
+39,133261.0,78923.0,36,844,15.0,0.532,2,3,Master,Personal,Married,0,0,0
+25,84228.0,99942.0,24,514,13.0,0.198,2,1,Master,Auto,Married,0,4,0
+56,92739.0,57692.0,60,661,21.0,0.088,3,5,Bachelor,Auto,Married,1,3,0
+58,59035.0,5710.0,60,388,0.0,0.38,4,4,Bachelor,Auto,Single,1,0,0
+53,139724.0,87994.0,12,700,4.0,0.109,1,4,Bachelor,Auto,Divorced,1,2,0
+48,82040.0,20299.0,24,451,22.0,0.202,0,4,Bachelor,Personal,Single,0,4,1
+38,120311.0,16475.0,24,614,24.0,0.329,0,5,Master,Business,Single,1,3,0
+44,66756.0,69043.0,60,783,9.0,0.207,2,0,Bachelor,Personal,Single,0,0,0
+43,116255.0,62362.0,12,663,9.0,0.168,4,0,High School,Business,Divorced,0,3,0
+28,49174.0,10699.0,24,560,16.0,0.437,2,0,High School,Personal,Divorced,1,0,0
+24,115393.0,21081.0,24,404,14.0,0.351,3,1,High School,Home,Single,1,1,0
+32,25975.0,61030.0,36,487,5.0,0.512,2,7,High School,Home,Single,1,0,1
+40,33626.0,29258.0,24,767,15.0,0.37,1,5,Bachelor,Home,Married,0,3,0
+28,65787.0,69980.0,36,418,24.0,0.316,4,5,Master,Home,Married,0,4,1
+25,82664.0,44117.0,48,660,21.0,0.194,4,5,High School,Personal,Divorced,1,0,0
+58,112483.0,60873.0,60,566,24.0,0.486,5,0,Bachelor,Auto,Divorced,0,3,0
+37,,50120.0,12,476,19.0,0.158,4,1,High School,Education,Married,1,1,0
+46,22396.0,39692.0,12,694,26.0,0.183,2,6,Bachelor,Home,Single,1,3,0
+44,62301.0,37528.0,12,499,7.0,0.513,4,3,Bachelor,Home,Married,0,0,0
+53,77093.0,71241.0,60,457,1.0,0.458,2,4,Bachelor,Business,Divorced,1,1,0
+53,90683.0,53866.0,48,591,3.0,0.387,5,6,PhD,Home,Married,1,1,0
+34,103721.0,61457.0,36,716,29.0,0.071,3,0,PhD,Business,Divorced,1,4,0
+58,52196.0,59844.0,48,775,19.0,0.12,5,6,Master,Home,Married,0,0,0
+37,99352.0,,36,646,7.0,0.325,1,5,Master,Home,Divorced,1,2,1
+57,102106.0,91756.0,24,664,25.0,0.46,0,3,Bachelor,Personal,Married,1,0,0
+38,120964.0,58497.0,36,733,9.0,0.305,0,3,Bachelor,Personal,Single,1,2,0
+25,87866.0,73216.0,48,448,17.0,0.06,3,0,Bachelor,Auto,Married,0,3,0
+54,,88781.0,12,438,7.0,0.151,5,1,Master,Business,Single,0,3,0
+22,48808.0,92847.0,48,566,2.0,0.374,3,1,High School,Personal,Married,1,0,0
+54,112521.0,68349.0,36,647,8.0,0.432,4,7,High School,Education,Divorced,1,3,0
+22,25959.0,79775.0,12,655,6.0,0.068,2,0,High School,Home,Single,1,1,0
+30,33363.0,49820.0,24,384,16.0,0.074,5,2,Bachelor,Home,Divorced,1,3,1
+47,132413.0,75090.0,36,729,0.0,0.194,5,1,Bachelor,Business,Single,0,4,0
+62,81752.0,35550.0,24,500,7.0,0.096,1,2,High School,Business,Married,1,0,0
+38,100709.0,72619.0,24,782,17.0,0.348,5,0,Bachelor,Home,Divorced,0,1,0
+26,98442.0,13159.0,48,698,11.0,0.118,0,2,Bachelor,Home,Married,0,4,0
+31,110332.0,91856.0,36,840,19.0,0.407,3,5,Master,Personal,Divorced,0,0,0
+60,51923.0,28239.0,36,647,19.0,0.477,2,6,High School,Home,Divorced,1,1,0
+52,43173.0,67373.0,48,590,28.0,0.584,1,3,High School,Business,Married,0,2,0
+25,25531.0,6062.0,12,403,25.0,,5,5,Bachelor,Home,Married,1,4,1
+37,132419.0,19792.0,24,519,6.0,0.2,3,4,Bachelor,Auto,Single,0,1,0
+32,49066.0,98729.0,12,772,20.0,0.066,0,7,Master,Personal,Married,0,1,0
+28,94772.0,84169.0,60,510,18.0,0.231,0,6,Bachelor,Home,Single,1,3,0
+58,,26135.0,12,329,17.0,0.44,0,1,PhD,Home,Married,0,0,0
+48,41106.0,17430.0,60,434,23.0,0.083,1,4,Bachelor,Home,Married,0,1,0
+28,73810.0,82413.0,12,627,4.0,0.248,0,6,Bachelor,Auto,Married,1,1,0
+49,30816.0,99066.0,24,646,11.0,0.214,1,2,PhD,Education,Divorced,1,2,0
+39,42966.0,21021.0,48,841,24.0,0.171,4,4,High School,Business,Single,1,2,0
+23,38160.0,68074.0,60,813,26.0,0.438,5,3,Master,Auto,Divorced,1,1,0
+40,127174.0,31942.0,12,592,,0.413,4,2,High School,Personal,Single,0,1,0
+29,93764.0,75716.0,24,604,14.0,0.345,2,1,Bachelor,Education,Single,0,4,0
+31,140339.0,44736.0,60,740,7.0,0.551,4,0,High School,Business,Married,0,4,0
+59,,16908.0,24,326,5.0,0.107,5,5,Bachelor,Business,Single,1,4,0
+52,46175.0,35818.0,24,627,1.0,0.132,0,6,Master,Home,Married,0,3,0
+26,99116.0,56169.0,48,560,16.0,0.261,5,5,High School,Personal,Married,0,2,0
+58,140844.0,80843.0,12,730,20.0,0.411,4,1,High School,Business,Married,1,1,0
+46,89237.0,6997.0,60,740,,0.371,2,0,Bachelor,Home,Single,1,0,0
+59,22321.0,95980.0,60,660,11.0,,2,5,High School,Home,Single,0,2,1
+53,59471.0,66712.0,60,661,23.0,0.577,2,1,Bachelor,Home,Single,1,2,0
+35,,88152.0,24,680,19.0,0.218,0,4,PhD,Auto,Married,0,3,0
+44,87385.0,93355.0,12,619,27.0,0.247,1,7,High School,Home,Single,1,0,0
+44,143750.0,19589.0,36,425,10.0,0.393,1,0,Bachelor,Auto,Single,1,4,0
+52,86205.0,13904.0,24,456,7.0,0.57,0,4,Bachelor,Auto,Married,1,0,0
+31,21566.0,78785.0,60,708,13.0,0.414,3,7,High School,Home,Divorced,0,1,1
+35,133496.0,22848.0,48,640,15.0,0.575,2,2,High School,Personal,Married,1,1,0
+31,119192.0,19054.0,60,430,13.0,0.153,1,6,Bachelor,Education,Single,0,4,0
+34,112982.0,49509.0,48,782,24.0,0.39,1,6,Bachelor,Home,Married,1,3,0
+28,146126.0,91771.0,48,839,1.0,0.506,5,3,Master,Home,Single,1,0,0
+22,45505.0,80582.0,12,644,15.0,0.33,4,2,Bachelor,Home,Married,1,4,0
+62,137767.0,54198.0,12,425,12.0,0.249,2,5,Bachelor,Home,Married,1,3,0
+24,,23662.0,12,816,6.0,0.592,4,4,Master,Auto,Divorced,1,0,0
+60,146192.0,36956.0,36,430,19.0,0.128,2,3,Master,Personal,Married,1,3,0
+21,44886.0,70406.0,24,537,24.0,0.276,1,1,Master,Business,Single,0,0,0
+55,91542.0,19917.0,60,772,16.0,0.53,4,5,High School,Personal,Married,1,2,0
+35,122614.0,54818.0,12,586,2.0,0.545,4,1,PhD,Education,Divorced,1,0,0
+43,30160.0,6121.0,60,433,2.0,0.589,3,1,Master,Auto,Single,0,0,0
+33,28671.0,35883.0,48,344,12.0,0.537,3,0,Master,Personal,Married,1,2,0
+42,,28554.0,12,498,20.0,0.078,0,3,Bachelor,Auto,Single,0,3,0
+40,27855.0,69703.0,12,669,9.0,0.561,3,0,PhD,Home,Single,1,2,0
+44,99797.0,91831.0,24,693,9.0,0.285,3,2,Bachelor,Education,Divorced,0,1,0
+38,141968.0,18915.0,24,422,,0.408,2,1,Bachelor,Business,Single,0,2,0
+44,,80739.0,24,387,0.0,0.267,1,3,Bachelor,Home,Married,1,0,0
+57,82530.0,67312.0,36,685,2.0,0.498,5,6,Bachelor,Home,Single,1,0,0
+40,74242.0,97130.0,12,387,4.0,0.367,2,3,Master,Education,Married,1,0,0
+36,102961.0,91593.0,12,335,29.0,0.515,1,4,High School,Auto,Married,1,0,0
+26,94339.0,14572.0,48,567,14.0,0.157,4,1,Bachelor,Home,Divorced,0,3,0
+36,85229.0,75606.0,60,614,,0.152,2,0,Bachelor,Home,Married,0,3,0
+26,39965.0,61256.0,24,434,9.0,,3,7,Bachelor,Home,Married,1,0,1
+29,106146.0,15742.0,60,416,,0.053,3,4,Bachelor,Auto,Married,1,2,0
+62,116170.0,29429.0,24,429,20.0,0.431,2,0,Master,Auto,Single,1,2,0
+24,112151.0,93059.0,24,488,6.0,0.213,0,4,Master,Business,Married,0,0,0
+42,29752.0,56579.0,12,305,7.0,0.357,1,0,Bachelor,Auto,Married,0,4,0
+57,111374.0,37153.0,36,306,,0.089,5,0,High School,Auto,Single,0,4,0
+62,114871.0,35443.0,36,503,23.0,0.144,3,2,Bachelor,Home,Divorced,1,3,0
+27,43843.0,84597.0,48,310,4.0,0.393,2,5,Master,Business,Single,0,4,1
+28,130367.0,31929.0,12,475,8.0,0.218,1,4,Bachelor,Home,Single,1,2,1
+37,88099.0,20094.0,12,619,10.0,0.168,4,6,Master,Business,Divorced,0,4,0
+45,81420.0,59515.0,36,317,18.0,0.176,5,1,PhD,Home,Married,1,2,0
+63,113955.0,99288.0,12,639,18.0,0.168,4,1,Bachelor,Auto,Married,0,0,1
+30,86277.0,,12,641,23.0,0.393,3,4,Bachelor,Business,Single,1,0,0
+28,90816.0,,48,615,8.0,0.142,2,6,Bachelor,Business,Married,1,4,0
+32,60587.0,,60,644,11.0,0.249,5,5,Bachelor,Home,Married,0,2,1
+59,140623.0,23982.0,36,745,11.0,0.428,5,5,High School,Auto,Single,0,3,0
+22,146029.0,66827.0,12,338,,0.333,2,0,High School,Personal,Married,0,0,0
+37,36956.0,29094.0,60,392,22.0,0.379,5,7,High School,Personal,Single,1,2,1
+26,115306.0,17177.0,36,474,16.0,0.188,4,7,Bachelor,Business,Single,1,0,0
+27,23033.0,29820.0,48,678,14.0,0.563,5,4,High School,Business,Single,0,1,0
+61,67968.0,93406.0,12,780,29.0,0.278,0,2,Bachelor,Personal,Single,1,0,0
+21,146099.0,93815.0,36,805,5.0,0.208,0,5,Bachelor,Education,Single,0,1,0
+35,42724.0,53043.0,12,620,29.0,0.547,1,5,Bachelor,Home,Married,1,3,0
+61,69009.0,43043.0,48,525,20.0,0.41,4,7,Master,Education,Married,1,0,0
+47,48545.0,82855.0,24,526,6.0,0.388,0,0,Bachelor,Business,Single,1,0,0
+24,114668.0,23455.0,60,332,20.0,0.538,0,4,High School,Education,Married,0,3,1
+41,80309.0,67121.0,12,555,22.0,,0,5,PhD,Business,Single,0,0,0
+63,97105.0,69604.0,48,582,10.0,0.511,1,2,Master,Education,Married,1,2,0
+38,142533.0,72450.0,12,414,10.0,0.423,5,6,Bachelor,Auto,Divorced,0,4,0
+44,87736.0,25704.0,48,722,25.0,0.248,4,0,Master,Personal,Married,1,3,0
+44,115439.0,73032.0,36,746,4.0,0.191,4,0,High School,Home,Married,1,0,0
+50,32728.0,63139.0,60,466,0.0,0.108,1,6,Master,Business,Single,1,0,0
+29,47981.0,88134.0,48,802,,0.568,3,1,High School,Personal,Single,1,3,0
+57,143091.0,21567.0,24,358,27.0,0.128,4,3,Bachelor,Education,Married,1,1,0
+64,131742.0,63292.0,12,800,15.0,0.193,3,2,High School,Personal,Married,1,2,0
+27,105367.0,83815.0,36,722,4.0,0.43,5,5,Master,Business,Married,0,2,0
+57,69166.0,31430.0,36,423,16.0,0.441,3,0,High School,Home,Divorced,1,2,0
+56,45974.0,75658.0,12,657,7.0,0.138,1,2,High School,Business,Single,0,2,0
+53,130723.0,14453.0,36,470,24.0,0.498,3,7,High School,Education,Married,1,0,0
+37,122089.0,73219.0,24,739,,0.331,5,2,Bachelor,Home,Married,1,0,0
+41,51420.0,62593.0,24,388,10.0,0.517,4,4,High School,Auto,Single,1,0,0
+57,96678.0,,12,434,18.0,,2,7,Bachelor,Personal,Single,0,1,0
+27,100425.0,11303.0,24,468,20.0,0.074,3,4,Bachelor,Business,Married,0,4,0
+57,82070.0,,24,409,20.0,0.4,5,6,Master,Business,Single,1,4,1
+61,140467.0,27922.0,12,483,10.0,0.133,4,7,High School,Home,Married,1,2,1
+51,36133.0,52257.0,36,631,17.0,0.339,3,4,PhD,Personal,Married,0,0,0
+36,53526.0,10767.0,24,648,1.0,0.058,1,6,Bachelor,Home,Married,1,0,1
+45,32353.0,96532.0,12,604,12.0,0.479,5,4,High School,Personal,Married,1,4,1
+23,110080.0,57144.0,36,404,11.0,0.545,5,6,High School,Business,Married,1,1,0
+61,103721.0,93500.0,12,411,16.0,0.511,0,5,High School,Home,Married,1,4,0
+36,148350.0,20232.0,60,805,28.0,0.577,0,2,Bachelor,Education,Divorced,1,2,0
+23,90500.0,24550.0,36,438,28.0,0.547,0,4,High School,Education,Single,1,4,0
+55,39577.0,,60,356,14.0,0.294,2,2,Master,Education,Divorced,0,0,0
+49,78614.0,62427.0,60,549,19.0,,0,3,Bachelor,Auto,Single,1,4,0
+48,31492.0,80132.0,60,303,3.0,0.543,5,2,High School,Home,Single,1,2,1
+23,107218.0,93165.0,36,488,14.0,0.56,5,3,Bachelor,Business,Married,1,2,1
+54,107645.0,83078.0,36,770,20.0,0.585,1,2,High School,Auto,Single,1,2,0
+49,131494.0,18320.0,48,447,20.0,0.473,4,5,High School,Education,Single,1,1,0
+55,64165.0,34406.0,12,687,28.0,0.161,0,2,Bachelor,Home,Single,0,3,0
+57,60315.0,91813.0,60,569,13.0,0.57,4,3,High School,Personal,Married,0,3,1
+30,29261.0,57150.0,24,495,27.0,0.571,2,1,High School,Education,Married,0,4,0
+30,73969.0,87366.0,12,663,29.0,0.416,0,3,PhD,Business,Single,1,4,0
+61,81789.0,58486.0,24,627,,0.522,2,2,Bachelor,Personal,Married,1,2,0
+44,118082.0,9725.0,24,475,2.0,0.359,4,7,Master,Auto,Single,0,3,0
+40,117990.0,49924.0,12,422,11.0,0.569,5,3,High School,Personal,Divorced,0,4,0
+33,38232.0,83342.0,48,804,22.0,0.102,0,0,Master,Auto,Single,1,0,0
+49,57065.0,,12,392,,0.525,5,2,Bachelor,Home,Married,0,2,0
+54,86491.0,17614.0,60,827,28.0,0.081,1,5,High School,Home,Married,0,3,1
+21,63556.0,24958.0,36,559,,0.237,2,1,Master,Personal,Married,0,2,0
+45,23321.0,,48,848,1.0,0.124,0,1,High School,Home,Divorced,1,0,0
+64,129940.0,98028.0,24,494,25.0,0.314,5,2,Bachelor,Home,Single,1,3,0
+33,115065.0,76524.0,12,611,10.0,0.178,4,2,Master,Personal,Married,1,2,0
+33,87609.0,14317.0,12,638,24.0,0.574,3,3,Bachelor,Home,Married,0,3,0

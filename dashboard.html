@@ -1,0 +1,206 @@
+{% extends "base.html" %}
+{% block title %}LoanIQ — Dashboard{% endblock %}
+{% block content %}
+
+<style>
+  .page-header { margin-bottom: 2rem; }
+  .page-header h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem; margin-bottom: 2rem;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.2rem 1rem;
+  }
+  .stat-card .s-label {
+    font-size: 0.72rem; text-transform: uppercase;
+    letter-spacing: 1px; color: var(--muted); margin-bottom: 0.4rem;
+  }
+  .stat-card .s-val {
+    font-family: var(--mono);
+    font-size: 1.7rem; font-weight: 700;
+    color: var(--accent);
+  }
+  .stat-card .s-sub { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+
+  .charts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  @media (max-width: 760px) { .charts-grid { grid-template-columns: 1fr; } }
+
+  .chart-wrap img {
+    width: 100%; border-radius: 8px;
+    filter: brightness(0.95);
+  }
+
+  /* Model comparison table */
+  .model-row td:nth-child(1) { font-family: var(--mono); font-weight: 600; }
+
+  .progress-bar-sm {
+    height: 6px; border-radius: 4px;
+    background: rgba(255,255,255,0.07);
+    margin-top: 4px; overflow: hidden;
+  }
+  .progress-fill { height: 100%; border-radius: 4px; background: var(--accent); }
+
+  .fi-list { display: flex; flex-direction: column; gap: 0.6rem; }
+  .fi-item { display: flex; align-items: center; gap: 0.75rem; }
+  .fi-name { font-size: 0.8rem; color: var(--muted); width: 180px; flex-shrink: 0; font-family: var(--mono); }
+  .fi-bar-wrap { flex: 1; height: 8px; background: rgba(255,255,255,0.06); border-radius: 4px; overflow: hidden; }
+  .fi-bar { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--accent), var(--green)); }
+  .fi-val { font-size: 0.78rem; font-family: var(--mono); color: var(--muted); width: 50px; text-align: right; }
+</style>
+
+<div class="page-header">
+  <h1>ML Analytics Dashboard</h1>
+  <p class="muted">Best model: <span style="color:var(--green); font-family:var(--mono);">{{ best_model }}</span></p>
+</div>
+
+<!-- KPI Row -->
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="s-label">Total Loans</div>
+    <div class="s-val">{{ stats.total_loans }}</div>
+    <div class="s-sub">in dataset</div>
+  </div>
+  <div class="stat-card">
+    <div class="s-label">Default Rate</div>
+    <div class="s-val" style="color:var(--red);">{{ stats.default_rate }}%</div>
+    <div class="s-sub">of all loans</div>
+  </div>
+  <div class="stat-card">
+    <div class="s-label">Avg Credit Score</div>
+    <div class="s-val">{{ stats.avg_credit|int }}</div>
+    <div class="s-sub">out of 850</div>
+  </div>
+  <div class="stat-card">
+    <div class="s-label">Avg Loan Amount</div>
+    <div class="s-val" style="font-size:1.3rem;">₹{{ "{:,}".format(stats.avg_loan|int) }}</div>
+    <div class="s-sub">mean value</div>
+  </div>
+  <div class="stat-card">
+    <div class="s-label">Avg Income</div>
+    <div class="s-val" style="font-size:1.3rem;">₹{{ "{:,}".format(stats.avg_income|int) }}</div>
+    <div class="s-sub">per annum</div>
+  </div>
+  <div class="stat-card">
+    <div class="s-label">Avg DTI</div>
+    <div class="s-val">{{ stats.avg_dti }}%</div>
+    <div class="s-sub">debt-to-income</div>
+  </div>
+</div>
+
+<!-- Plots -->
+<div class="charts-grid">
+  <div class="card">
+    <p class="section-title">Default Distribution</p>
+    <div class="chart-wrap"><img src="/static/plots/default_dist.png" alt="Default Distribution"></div>
+  </div>
+  <div class="card">
+    <p class="section-title">Credit Score by Default Status</p>
+    <div class="chart-wrap"><img src="/static/plots/credit_score_dist.png" alt="Credit Score"></div>
+  </div>
+  <div class="card" style="grid-column: 1 / -1;">
+    <p class="section-title">Model Performance Comparison</p>
+    <div class="chart-wrap"><img src="/static/plots/model_comparison.png" alt="Model Comparison"></div>
+  </div>
+  <div class="card" style="grid-column: 1 / -1;">
+    <p class="section-title">Feature Correlation Heatmap</p>
+    <div class="chart-wrap"><img src="/static/plots/correlation_heatmap.png" alt="Correlation Heatmap"></div>
+  </div>
+</div>
+
+<!-- Model Metrics Table -->
+<div class="card" style="margin-bottom:1.5rem;">
+  <p class="section-title">All Model Metrics</p>
+  <div style="overflow-x:auto;">
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th><th>Accuracy</th><th>F1</th>
+          <th>Precision</th><th>Recall</th><th>ROC-AUC</th><th>CV Mean</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for name, m in model_metrics.items() %}
+        <tr class="model-row">
+          <td>{{ name }}</td>
+          <td>
+            {{ m.accuracy }}
+            <div class="progress-bar-sm">
+              <div class="progress-fill" style="width:{{ (m.accuracy * 100)|int }}%"></div>
+            </div>
+          </td>
+          <td>{{ m.f1 }}</td>
+          <td>{{ m.precision }}</td>
+          <td>{{ m.recall }}</td>
+          <td>
+            <span class="badge badge-blue">{{ m.roc_auc }}</span>
+          </td>
+          <td>{{ m.cv_mean }} ± {{ m.cv_std }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Feature Importance -->
+<div class="card" style="margin-bottom:1.5rem;">
+  <p class="section-title">Top Feature Importances (Random Forest)</p>
+  {% set max_fi = feature_importance.values() | max %}
+  <div class="fi-list">
+    {% for feat, val in feature_importance.items() %}
+    <div class="fi-item">
+      <span class="fi-name">{{ feat }}</span>
+      <div class="fi-bar-wrap">
+        <div class="fi-bar" style="width:{{ ((val / max_fi) * 100)|int }}%"></div>
+      </div>
+      <span class="fi-val">{{ val }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- Recent Predictions -->
+{% if preds %}
+<div class="card">
+  <p class="section-title">Recent Predictions</p>
+  <div style="overflow-x:auto;">
+    <table>
+      <thead>
+        <tr><th>Time</th><th>Age</th><th>Income</th><th>Loan Amt</th><th>Credit</th><th>Result</th><th>Probability</th></tr>
+      </thead>
+      <tbody>
+        {% for p in preds %}
+        <tr>
+          <td class="mono" style="font-size:0.78rem; color:var(--muted);">{{ p.timestamp[:16] }}</td>
+          <td>{{ p.age }}</td>
+          <td>₹{{ "{:,}".format(p.income|int) if p.income else '—' }}</td>
+          <td>₹{{ "{:,}".format(p.loan_amount|int) if p.loan_amount else '—' }}</td>
+          <td>{{ p.credit_score }}</td>
+          <td>
+            {% if p.prediction == 0 %}
+              <span class="badge badge-green">No Default</span>
+            {% else %}
+              <span class="badge badge-red">Default</span>
+            {% endif %}
+          </td>
+          <td class="mono">{{ (p.probability * 100)|round(1) }}%</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+
+{% endblock %}
